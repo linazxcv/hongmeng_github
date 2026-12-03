@@ -1,0 +1,92 @@
+<project simtimesystem="1" simtimetype="0" simstarttime="0" projectGuid="{7654b575-fdcf-4ae6-b082-b03e9f61eee8}" anotherName="" gckreqFile="" gckreqSelectPath="" simsteptime="0.001" simendtime="10" timeunit="0" samapletime="0.001" simsteptimetext="0.001" samapletimetext="0.001" version="11.0.0" dataLabelstate="1" labelClass="0" roundMode="0">
+    <cvodeSettingExport>
+        <cvodeSetting dMaxTime="0.001" dMinTime="1e-9" absTol="1e-5" relTol="1e-5" cvodeMethod="0" solverType="0" baumgarteAlpha="5" baumgarteBeta="5" baumgarteStepSize="1e-5" />
+    </cvodeSettingExport>
+    <resultpage />
+    <simDataPath datapath="" filename="" PhyOrInt="1" IsExpCsv="1" IsExpTxt="0" IsExpDat="0" />
+    <codeGen codeCoverage="false" btobTest="false" A2L="false" includeA2LComments="true" typeOfReal="double" gjbCode="false" litSuffix="0" codeType="C" multiplyImplementation="default" trigonometricImplementation="lut" verilogClk="" codeOptimization="speed" HDLTarget="{0000}" overflowDiagnosis="0" overflowMode="2" ignoreFixCalcul="false" getSetFuncForGenCode="true" autosar="false" safe="false" gccCompiler="gcc" includePath="" macroDefine="" isProductLevel="false" bkbType="0" isStateCFileToMain="f" isNoteInCode="t" deleteZeroInit="false" enableC89="true">
+        <dataTypeMapping enable="false">
+            <dataType viewName="double" codeName="float64_T" mappingName="" />
+            <dataType viewName="single" codeName="float32_T" mappingName="" />
+            <dataType viewName="int8" codeName="int8_T" mappingName="" />
+            <dataType viewName="uint8" codeName="uint8_T" mappingName="" />
+            <dataType viewName="int16" codeName="int16_T" mappingName="" />
+            <dataType viewName="uint16" codeName="uint16_T" mappingName="" />
+            <dataType viewName="int32" codeName="int32_T" mappingName="" />
+            <dataType viewName="uint32" codeName="uint32_T" mappingName="" />
+            <dataType viewName="int64" codeName="int64_T" mappingName="" />
+            <dataType viewName="uint64" codeName="uint64_T" mappingName="" />
+            <dataType viewName="bool" codeName="bool_T" mappingName="" />
+        </dataTypeMapping>
+    </codeGen>
+    <rcpConfig chipFamily="" chipModel="" makefilePath="" idePath="" codeGenOutputPath="" mode="0" customScript="" />
+    <fmuExport>
+        <SelectedVars />
+    </fmuExport>
+    <sfcnExport>
+        <SelectedVars />
+    </sfcnExport>
+    <varQuote />
+    <breakpoints />
+    <trimSettingExport />
+    <loopSetting>
+        <AlgebraicLoopSetting loopIsError="1" />
+    </loopSetting>
+    <linearization disturbance="" exportPath="" currentShowID="" isAutoExport="false" isAddAlias="false" />
+    <DoeConfig />
+    <MemSecDictionary />
+    <MemClassDictionary />
+    <FunMemSec>
+        <FunMemSecItem FunName="model init" MemSecName="" />
+        <FunMemSecItem FunName="model step" MemSecName="" />
+        <FunMemSecItem FunName="module memsec" MemSecName="" />
+        <FunMemSecItem FunName="other model functions" MemSecName="" />
+    </FunMemSec>
+    <ModuleMemSec />
+    <FunName>
+        <FunNameItem FunName="model init" NewFunName="$A_init" />
+        <FunNameItem FunName="model step" NewFunName="$A_step" />
+    </FunName>
+    <FileName>
+        <FileNameItem FileName="GCodeLink.c" NewFileName="GCodeLink_$A" />
+        <FileNameItem FileName="GCodeLink.h" NewFileName="GCodeLink_$A" />
+        <FileNameItem FileName="GCodeLink_interface.h" NewFileName="GCodeLink_$A_interface" />
+        <FileNameItem FileName="GCodeLink_stubs.c" NewFileName="GCodeLink_$A_stubs" />
+    </FileName>
+    <meta projectGuid="{0000}" guid="{0000}" metaName="DefaultProject" classifyName="Default" classID="" libMetaId="{0000}" isRefrence="false" displayName="DefaultProject" displayNameEn="DefaultProject" camp="" metaModelType="2" category="" description="" descriptionEn="" note="" noteEn="" libName="" metaType="" image="" imagetype="" requirementsLinks="" imageName="" helpDocPath="" backgroundColor="FFFFFF" realImagePath="" imageRotate="" subSystemType="" isbuiltin="false" DependLibType="0" isMasked="false" isCommented="false" stepNumber="1" subEnableType="0" subSolverType="0" subSolverStepType="0" subContinuousMethod="2" subIsHaveEventInCvode="false" dlkOperType="0" package="内联" location="工程文件" funcname="" keyword="" reuseDataDict="false" autosar="false" isVariant="0" triggerIsFuncCall="false" runEntity="" addrMethod="" innerDataAddrMethod="" genServerFunc="false" genServerSignatureMark="" stateCFuncParamInfo="">
+        <listSubMeta />
+        <dataDictionary />
+        <listFmu>
+            <fmu name="constant" moduleType="1" requirementsLinks="" nameDisplayMode="0" isbuiltin="false" type="21" DependLibType="0" description="" fmuguid="{f831c65a-26b1-4d0f-a5af-b9ebfc305f34}" subId="{0000}" isCalibration="0" isCalibType="1" outType="-1" enumType="" busType="" aliasType="" isGlobalVar="0" isDataDicType="0" isUseInterpolation="0" interpolationSource="2" interpolationName="" dataDictName="" subsystemInterpolationName="" isCommented="false" isMatrix="0">
+                <var name="out1" type="0" enumType="" busType="" aliasType="" startvalue="1" currentvalue="1" globalparastr="" causality="1" variability="4" operator="1" description="" descriptionForCompile="" id="0" guid="out1" valueReference="0" isDelay="0" matrixDataInfo="[0]" gain="0" offset="0" minValue="0" maxValue="0" storageType="0" keyWords="0" memClassName="" isGlobalVar="0" aliasName="" dataDicName="" measurementName="" isShowAllLabel="-1" dataLabelType="0" dataLabelSysInPortType="0" initOutputValue="0.0" outputMode="0" dimension="-1" verilogUsing="0" verilogSigned="1" verilogTotal="8" verilogFractional="0" displayName="" varAliasName="" userDataType="" />
+                <var name="ParamVal" type="0" enumType="" busType="" aliasType="" startvalue="1" currentvalue="1" globalparastr="1" causality="2" variability="2" operator="1" description="常量参数,控制常量输出值" descriptionForCompile="" id="0" guid="ParamVal" valueReference="0" isDelay="0" matrixDataInfo="[0]" dataLabelType="0" dataLabelSysInPortType="0" initOutputValue="0.0" outputMode="0" dimension="-1" verilogUsing="0" verilogSigned="1" verilogTotal="8" verilogFractional="0" displayName="" varAliasName="" userDataType="" />
+                <var name="para" type="6" enumType="" busType="" aliasType="" startvalue="[0]" currentvalue="[0]" globalparastr="[0]" causality="3" variability="2" operator="14" description="常量矩阵参数,控制矩阵输出值" descriptionForCompile="" id="0" guid="para" valueReference="0" isDelay="0" matrixDataInfo="[0]" dataLabelType="0" dataLabelSysInPortType="0" initOutputValue="0.0" outputMode="0" dimension="-1" verilogUsing="0" verilogSigned="1" verilogTotal="8" verilogFractional="0" displayName="" varAliasName="" userDataType="" />
+                <requireFiles />
+            </fmu>
+        </listFmu>
+        <listSateFlowSubSystem />
+        <listMux />
+        <listDeMux />
+        <listGoFrom />
+        <listGoTo />
+        <ModifiedVar />
+        <markVarList />
+        <listPort />
+        <listBus />
+        <connections />
+        <listFault />
+        <listGroup />
+    </meta>
+    <Scene metaId="{0000}">
+        <SceneInfo subSystemId="" Leftlinesite="0" RightLinesite="1610" SceneRectWidth="1610" SceneRectHeight="700" Scale="1" />
+        <nodelist>
+            <nodeInfo nodename="constant" index="0" width="92" high="52" x="395" y="246" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
+        </nodelist>
+        <backgroundBlockItemList />
+        <textItemList />
+        <portList />
+        <portIdAndPosInfoLst>
+            <portIdAndPosInfo inputPortIdInOrderInfo="" outputPortIdInOrderInfo="" />
+        </portIdAndPosInfoLst>
+    </Scene>
+</project>

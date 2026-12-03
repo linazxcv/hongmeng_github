@@ -1,0 +1,139 @@
+{
+    "blockLibraries": [
+        "core"
+    ],
+    "metadata": {
+        "author": "GCKontrol-11.0.0",
+        "createdAt": "2026-12-03T09:49:34",
+        "name": "winPro",
+        "version": "1.0.0"
+    },
+    "model": {
+        "annotations": [
+        ],
+        "blockInstances": [
+            {
+                "description": "",
+                "displayName": "constant",
+                "flip": "none",
+                "gckontrolExt": {
+                    "dataDictName": "",
+                    "interpolationName": "",
+                    "interpolationSource": 2,
+                    "isGlobalVar": false,
+                    "isUseInterpolation": false,
+                    "outType": -1,
+                    "subsystemInterpolationName": "",
+                    "variables": [
+                        {
+                            "causality": 1,
+                            "currentValue": "1",
+                            "gain": 0,
+                            "guid": "out1",
+                            "id": "0",
+                            "isGlobalVar": false,
+                            "matrixDataInfo": "[0]",
+                            "name": "out1",
+                            "operator": 1,
+                            "startValue": "1",
+                            "type": 0,
+                            "valueReference": 0
+                        },
+                        {
+                            "causality": 2,
+                            "currentValue": "1",
+                            "description": "常量参数,控制常量输出值",
+                            "gain": 0,
+                            "globalParaStr": "1",
+                            "guid": "ParamVal",
+                            "id": "0",
+                            "isGlobalVar": false,
+                            "matrixDataInfo": "[0]",
+                            "name": "ParamVal",
+                            "operator": 1,
+                            "startValue": "1",
+                            "type": 0,
+                            "valueReference": 0,
+                            "variability": 2
+                        },
+                        {
+                            "causality": 3,
+                            "currentValue": "[0]",
+                            "description": "常量矩阵参数,控制矩阵输出值",
+                            "gain": 0,
+                            "globalParaStr": "[0]",
+                            "guid": "para",
+                            "id": "0",
+                            "isGlobalVar": false,
+                            "matrixDataInfo": "[0]",
+                            "name": "para",
+                            "operator": 14,
+                            "startValue": "[0]",
+                            "type": 6,
+                            "valueReference": 0,
+                            "variability": 2
+                        }
+                    ]
+                },
+                "index": 0,
+                "instanceId": "f831c65a-26b1-4d0f-a5af-b9ebfc305f34",
+                "orientation": "right",
+                "parameters": {
+                    "constValue": "1",
+                    "isMatrixConstant": false
+                },
+                "ports": [
+                    {
+                        "causality": "output",
+                        "name": "out"
+                    }
+                ],
+                "position": {
+                    "x": 396,
+                    "y": 248
+                },
+                "showName": true,
+                "signalAttr": {
+                    "attrSource": "user",
+                    "calibration": 0,
+                    "fixptMode": "none",
+                    "offset": 0
+                },
+                "size": {
+                    "height": 52,
+                    "width": 92
+                },
+                "typeId": "Constant"
+            }
+        ],
+        "canvasSize": {
+            "height": 705,
+            "width": 1615
+        },
+        "connections": [
+        ],
+        "displayName": "DefaultProject",
+        "gckontrolExt": {
+            "projectGuid": "{7654b575-fdcf-4ae6-b082-b03e9f61eee8}",
+            "resultExport": {
+                "csv": true,
+                "dat": false,
+                "directory": "",
+                "fileName": "",
+                "physical": true,
+                "txt": false,
+                "variables": [
+                ]
+            }
+        },
+        "regions": [
+        ],
+        "subsystemPorts": [
+        ],
+        "view": {
+            "scale": 1,
+            "scrollX": 0,
+            "scrollY": 0
+        }
+    }
+}
