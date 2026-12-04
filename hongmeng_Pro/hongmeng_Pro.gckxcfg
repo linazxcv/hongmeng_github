@@ -46,7 +46,7 @@
                                     "0": {
                                         "attrs": {
                                             "title": "ASWC",
-                                            "uuid": "20c5ebae-48ac-4523-bcc2-2afad68a70a3"
+                                            "uuid": "b266e98c-687d-44a9-adcc-8b34d1479a41"
                                         },
                                         "children": {
                                             "InnerEntityVars": {
@@ -122,7 +122,7 @@
                                             "runnables": {
                                                 "0": {
                                                     "attrs": {
-                                                        "interBehaviorUuid": "acd03a9d-115b-4d84-b48f-5c93dd1564b0",
+                                                        "interBehaviorUuid": "f90769fa-f389-462c-942f-864180053733",
                                                         "title": "运行实体(Runables)"
                                                     }
                                                 }
@@ -306,7 +306,7 @@
                 "typeSemantics": {
                     "attrs": {
                         "baselineArxml": "",
-                        "internalBehaviorId": "acd03a9d-115b-4d84-b48f-5c93dd1564b0",
+                        "internalBehaviorId": "f90769fa-f389-462c-942f-864180053733",
                         "version": "1"
                     },
                     "children": {
