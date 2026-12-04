@@ -2,9 +2,16 @@
     "blockLibraries": [
         "core"
     ],
+    "externalLibraries": [
+        {
+            "displayName": "Libtest",
+            "instanceId": "49646209-c093-4e4e-b56e-08d1a03584a9",
+            "relPath": "./Libtest/Libtest.gckxlib"
+        }
+    ],
     "metadata": {
         "author": "GCKontrol-11.0.0",
-        "createdAt": "2026-12-04T13:55:55",
+        "createdAt": "2026-12-04T15:20:38",
         "name": "hongmeng_Pro",
         "version": "1.0.0"
     },
@@ -14,101 +21,74 @@
         "blockInstances": [
             {
                 "description": "",
-                "displayName": "constant",
+                "displayName": "Subsystem1_1",
                 "flip": "none",
                 "gckontrolExt": {
-                    "dataDictName": "",
-                    "interpolationName": "",
-                    "interpolationSource": 2,
-                    "isGlobalVar": false,
-                    "isUseInterpolation": false,
-                    "outType": -1,
-                    "subsystemInterpolationName": "",
-                    "variables": [
-                        {
-                            "causality": 1,
-                            "currentValue": "1",
-                            "gain": 0,
-                            "guid": "out1",
-                            "id": "1",
-                            "isGlobalVar": false,
-                            "matrixDataInfo": "[0]",
-                            "name": "out1",
-                            "operator": 1,
-                            "startValue": "1",
-                            "type": 0,
-                            "valueReference": 0
-                        },
-                        {
-                            "causality": 2,
-                            "currentValue": "1",
-                            "description": "常量参数,控制常量输出值",
-                            "gain": 0,
-                            "globalParaStr": "1",
-                            "guid": "ParamVal",
-                            "id": "0",
-                            "isGlobalVar": false,
-                            "matrixDataInfo": "[0]",
-                            "name": "ParamVal",
-                            "operator": 1,
-                            "startValue": "1",
-                            "type": 0,
-                            "valueReference": 0,
-                            "variability": 2
-                        },
-                        {
-                            "causality": 3,
-                            "currentValue": "[0]",
-                            "description": "常量矩阵参数,控制矩阵输出值",
-                            "gain": 0,
-                            "globalParaStr": "[0]",
-                            "guid": "para",
-                            "id": "0",
-                            "isGlobalVar": false,
-                            "matrixDataInfo": "[0]",
-                            "name": "para",
-                            "operator": 14,
-                            "startValue": "[0]",
-                            "type": 6,
-                            "valueReference": 0,
-                            "variability": 2
-                        }
-                    ]
+                    "bAutosar": false,
+                    "backgroundColor": "FFFFFF",
+                    "camp": "",
+                    "category": "",
+                    "descriptionEn": "",
+                    "displayNameEn": "Subsystem1",
+                    "isRefrence": true,
+                    "libMetaId": "{9ec12b11-f90d-48fb-ab00-652bc2a73cfb}",
+                    "libName": "Libtest",
+                    "metaModelType": 2,
+                    "metaType": "",
+                    "moduleHorizonFlip": false,
+                    "moduleRotation": 0,
+                    "moduleSize": {
+                        "h": 76,
+                        "w": 108
+                    },
+                    "moduleVerticalFlip": false,
+                    "note": "",
+                    "subsystemAttribute": {
+                        "bAutosar": false,
+                        "callerInLibName": "",
+                        "continuousMethod": 2,
+                        "dlkOperType": 0,
+                        "enableStateValue": 0,
+                        "funcName": "",
+                        "initialTriggerSignalState": 0,
+                        "isForIterator": false,
+                        "isHaveEventInCvode": false,
+                        "isVariant": false,
+                        "isWhileIterator": false,
+                        "keyword": "",
+                        "location": "工程文件",
+                        "package": "内联",
+                        "resetTriggerEdgeType": 0,
+                        "reuseDataDict": false,
+                        "stepMultiple": "1",
+                        "stepTime": "0.01",
+                        "subEnableType": 0,
+                        "subSolverStep": 0,
+                        "subSolverType": 2,
+                        "triggerEdgeType": 0,
+                        "triggerIsFuncCall": false
+                    }
                 },
                 "index": 0,
-                "instanceId": "6a2bf6bf-120d-496e-881e-b0795bdc85dd",
+                "instanceId": "4c535d20-2b85-4812-9cb2-2285fdab8824",
                 "orientation": "right",
-                "parameters": {
-                    "constValue": "1",
-                    "isMatrixConstant": false
-                },
-                "ports": [
-                    {
-                        "causality": "output",
-                        "name": "out"
-                    }
-                ],
+                "packaging": "inline",
                 "position": {
-                    "x": 391,
-                    "y": 133
+                    "x": 112,
+                    "y": 100
                 },
                 "showName": true,
-                "signalAttr": {
-                    "attrSource": "user",
-                    "calibration": 0,
-                    "fixptMode": "none",
-                    "offset": 0
-                },
                 "size": {
-                    "height": 52,
-                    "width": 92
+                    "height": 76,
+                    "width": 108
                 },
-                "typeId": "Constant"
+                "subsystemRef": "Libtest/Subsystem1",
+                "typeId": "Subsystem"
             }
         ],
         "canvasSize": {
-            "height": 703,
-            "width": 896
+            "height": 702,
+            "width": 895
         },
         "connections": [
         ],
@@ -123,7 +103,7 @@
                 "physical": true,
                 "txt": true,
                 "variables": [
-                    "{0000}.constant|out1"
+                    "{c8b9d281-39eb-4ad1-94bd-9f0ee6bdc8f0}.constant|out1"
                 ]
             }
         },
