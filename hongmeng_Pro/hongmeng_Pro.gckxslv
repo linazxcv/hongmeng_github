@@ -1,0 +1,55 @@
+{
+    "baseSolver": {
+        "fixedStep": {
+            "solverMode": "discrete"
+        },
+        "mode": "fixed-step"
+    },
+    "gckontrolExt": {
+        "algebraicLoop": {
+            "diagIsError": true,
+            "loops": [
+            ]
+        },
+        "cvodeBackup": {
+            "absTol": "1e-5",
+            "baumgarteAlpha": "5",
+            "baumgarteBeta": "5",
+            "baumgarteStepSize": "1e-5",
+            "dMaxStep": "0.001",
+            "dMinStep": "1e-9",
+            "relTol": "1e-5",
+            "solverMethod": 0,
+            "solverType": 0
+        },
+        "formatVersion": 1,
+        "projectTime": {
+            "beforeSimulationStartSystemTimeCheck": true,
+            "sampleTimeText": "0.001",
+            "simStartTime": "0",
+            "simStartTimeGD": "",
+            "simStartTimeGPST": "",
+            "simStartTimeJD": 0,
+            "simStartTimeMJD": 51544.5,
+            "simStepTimeText": "0.001",
+            "simTimeType": 0,
+            "systemTimeCheck": true,
+            "timeUnit": 0
+        },
+        "rootSolver": {
+            "continuousMethod": 2,
+            "dlkOperType": 0,
+            "isHaveEventInCvode": false,
+            "solverStep": 0,
+            "solverType": 0,
+            "stepList": "1",
+            "stepMultiple": "1",
+            "subEnableType": 0
+        },
+        "trimSettings": [
+        ]
+    },
+    "sampleTime": 0.001,
+    "stopTime": 10,
+    "timeStep": 0.001
+}
