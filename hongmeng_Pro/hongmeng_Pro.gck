@@ -143,12 +143,12 @@
         <listGroup />
     </meta>
     <Scene metaId="{0000}">
-        <SceneInfo subSystemId="" Leftlinesite="0" RightLinesite="1138" SceneRectWidth="1138" SceneRectHeight="703" Scale="1" />
+        <SceneInfo subSystemId="" Leftlinesite="-5" RightLinesite="1138" SceneRectWidth="1143" SceneRectHeight="708" Scale="1" />
         <nodelist>
-            <nodeInfo nodename="Subsystem1_1" index="0" width="108" high="76" x="122" y="106" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
-            <nodeInfo nodename="Subsystem1_2" index="0" width="108" high="76" x="442" y="110" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
             <nodeInfo nodename="constant" index="0" width="92" high="52" x="520" y="276" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
             <nodeInfo nodename="Step" index="0" width="92" high="52" x="504" y="372" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
+            <nodeInfo nodename="Subsystem1_1" index="0" width="108" high="76" x="183" y="159" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
+            <nodeInfo nodename="Subsystem1_2" index="0" width="108" high="76" x="646" y="98" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
         </nodelist>
         <backgroundBlockItemList />
         <textItemList />
