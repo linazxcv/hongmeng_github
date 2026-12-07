@@ -66,6 +66,25 @@
                         <var name="out1" type="0" enumType="" busType="" aliasType="" startvalue="1" currentvalue="1" globalparastr="" causality="1" variability="4" operator="1" description="" descriptionForCompile="" id="0" guid="out1" valueReference="0" isDelay="0" matrixDataInfo="[0]" gain="0" offset="0" minValue="0" maxValue="0" storageType="0" keyWords="0" memClassName="" isGlobalVar="0" aliasName="" dataDicName="" measurementName="" isShowAllLabel="-1" dataLabelType="0" dataLabelSysInPortType="0" initOutputValue="0.0" outputMode="0" dimension="-1" verilogUsing="0" verilogSigned="1" verilogTotal="8" verilogFractional="0" displayName="" varAliasName="" userDataType="" />
                         <requireFiles />
                     </fmu>
+                    <fmu name="constant_2" moduleType="1" requirementsLinks="" nameDisplayMode="0">
+                        <var name="out1" type="0" enumType="" busType="" aliasType="" startvalue="1" currentvalue="1" globalparastr="" causality="1" variability="4" operator="1" description="" descriptionForCompile="" id="0" guid="out1" valueReference="0" isDelay="0" matrixDataInfo="[0]" gain="0" offset="0" minValue="0" maxValue="0" storageType="0" keyWords="0" memClassName="" isGlobalVar="0" aliasName="" dataDicName="" measurementName="" isShowAllLabel="-1" dataLabelType="0" dataLabelSysInPortType="0" initOutputValue="0.0" outputMode="0" dimension="-1" verilogUsing="0" verilogSigned="1" verilogTotal="8" verilogFractional="0" displayName="" varAliasName="" userDataType="" />
+                        <requireFiles />
+                    </fmu>
+                </listFmu>
+                <listSateFlowSubSystem />
+            </meta>
+            <meta projectGuid="{75eea648-3ce7-4a0e-a228-3559e6ce9ad9}" guid="{75eea648-3ce7-4a0e-a228-3559e6ce9ad9}" metaName="Subsystem1" classifyName="Default" classID="" libMetaId="{9ec12b11-f90d-48fb-ab00-652bc2a73cfb}" isRefrence="true" displayName="Subsystem1_2" displayNameEn="Subsystem1" camp="" metaModelType="2" category="" description="" descriptionEn="" note="" noteEn="" libName="Libtest" metaType="" image="" imagetype="" requirementsLinks="" imageName="" helpDocPath="" backgroundColor="FFFFFF" realImagePath="" imageRotate="" w="108" h="76" rotation="0" horizonFlip="0" verticalFlip="0" subSystemType="" isbuiltin="false" DependLibType="0" isMasked="false" isCommented="false" stepNumber="1" subEnableType="0" subSolverType="2" subSolverStepType="0" subContinuousMethod="2" subIsHaveEventInCvode="false" dlkOperType="0" package="内联" location="工程文件" funcname="" keyword="" reuseDataDict="false" autosar="false" isVariant="0" triggerIsFuncCall="false" runEntity="" addrMethod="" innerDataAddrMethod="" genServerFunc="false" genServerSignatureMark="" stateCFuncParamInfo="">
+                <listSubMeta />
+                <listParameter />
+                <listFmu>
+                    <fmu name="constant" moduleType="1" requirementsLinks="" nameDisplayMode="0">
+                        <var name="out1" type="0" enumType="" busType="" aliasType="" startvalue="1" currentvalue="1" globalparastr="" causality="1" variability="4" operator="1" description="" descriptionForCompile="" id="0" guid="out1" valueReference="0" isDelay="0" matrixDataInfo="[0]" gain="0" offset="0" minValue="0" maxValue="0" storageType="0" keyWords="0" memClassName="" isGlobalVar="0" aliasName="" dataDicName="" measurementName="" isShowAllLabel="-1" dataLabelType="0" dataLabelSysInPortType="0" initOutputValue="0.0" outputMode="0" dimension="-1" verilogUsing="0" verilogSigned="1" verilogTotal="8" verilogFractional="0" displayName="" varAliasName="" userDataType="" />
+                        <requireFiles />
+                    </fmu>
+                    <fmu name="constant_2" moduleType="1" requirementsLinks="" nameDisplayMode="0">
+                        <var name="out1" type="0" enumType="" busType="" aliasType="" startvalue="1" currentvalue="1" globalparastr="" causality="1" variability="4" operator="1" description="" descriptionForCompile="" id="0" guid="out1" valueReference="0" isDelay="0" matrixDataInfo="[0]" gain="0" offset="0" minValue="0" maxValue="0" storageType="0" keyWords="0" memClassName="" isGlobalVar="0" aliasName="" dataDicName="" measurementName="" isShowAllLabel="-1" dataLabelType="0" dataLabelSysInPortType="0" initOutputValue="0.0" outputMode="0" dimension="-1" verilogUsing="0" verilogSigned="1" verilogTotal="8" verilogFractional="0" displayName="" varAliasName="" userDataType="" />
+                        <requireFiles />
+                    </fmu>
                 </listFmu>
                 <listSateFlowSubSystem />
             </meta>
@@ -86,9 +105,10 @@
         <listGroup />
     </meta>
     <Scene metaId="{0000}">
-        <SceneInfo subSystemId="" Leftlinesite="0" RightLinesite="895" SceneRectWidth="895" SceneRectHeight="702" Scale="1" />
+        <SceneInfo subSystemId="" Leftlinesite="-5" RightLinesite="895" SceneRectWidth="900" SceneRectHeight="707" Scale="1" />
         <nodelist>
-            <nodeInfo nodename="Subsystem1_1" index="0" width="108" high="76" x="112" y="100" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
+            <nodeInfo nodename="Subsystem1_1" index="0" width="108" high="76" x="108" y="136" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
+            <nodeInfo nodename="Subsystem1_2" index="0" width="108" high="76" x="428" y="140" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
         </nodelist>
         <backgroundBlockItemList />
         <textItemList />
@@ -98,9 +118,25 @@
         </portIdAndPosInfoLst>
     </Scene>
     <Scene metaId="{4c535d20-2b85-4812-9cb2-2285fdab8824}">
-        <SceneInfo subSystemId="" Leftlinesite="0" RightLinesite="0" SceneRectWidth="1135" SceneRectHeight="686" Scale="1" />
+        <SceneInfo subSystemId="" Leftlinesite="-5" RightLinesite="1297" SceneRectWidth="1302" SceneRectHeight="705" Scale="1" />
         <nodelist>
-            <nodeInfo nodename="constant" index="0" width="92" high="52" x="567" y="343" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
+            <nodeInfo nodename="constant" index="0" width="92" high="52" x="492" y="232" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
+            <nodeInfo nodename="constant_out1" index="0" width="32" high="32" x="720" y="344" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
+            <nodeInfo nodename="constant_2" index="0" width="92" high="52" x="538" y="86" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
+        </nodelist>
+        <backgroundBlockItemList />
+        <textItemList />
+        <portList />
+        <portIdAndPosInfoLst>
+            <portIdAndPosInfo inputPortIdInOrderInfo="" outputPortIdInOrderInfo="" />
+        </portIdAndPosInfoLst>
+    </Scene>
+    <Scene metaId="{75eea648-3ce7-4a0e-a228-3559e6ce9ad9}">
+        <SceneInfo subSystemId="" Leftlinesite="-5" RightLinesite="1297" SceneRectWidth="1302" SceneRectHeight="705" Scale="1" />
+        <nodelist>
+            <nodeInfo nodename="constant" index="0" width="92" high="52" x="492" y="232" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
+            <nodeInfo nodename="constant_out1" index="0" width="32" high="32" x="720" y="344" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
+            <nodeInfo nodename="constant_2" index="0" width="92" high="52" x="538" y="86" rotation="0" horizonFlip="0" verticalFlip="0" displayName="" nameDisplayMode="0" />
         </nodelist>
         <backgroundBlockItemList />
         <textItemList />

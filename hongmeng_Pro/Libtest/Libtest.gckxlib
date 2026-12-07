@@ -100,8 +100,101 @@
                                 }
                             ],
                             "position": {
-                                "x": 567.5,
-                                "y": 343
+                                "x": 492,
+                                "y": 232
+                            },
+                            "showName": true,
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 52,
+                                "width": 92
+                            },
+                            "typeId": "Constant"
+                        },
+                        {
+                            "description": "",
+                            "displayName": "constant_2",
+                            "flip": "none",
+                            "gckontrolExt": {
+                                "dataDictName": "",
+                                "interpolationName": "",
+                                "interpolationSource": 2,
+                                "isGlobalVar": false,
+                                "isUseInterpolation": false,
+                                "outType": -1,
+                                "subsystemInterpolationName": "",
+                                "variables": [
+                                    {
+                                        "causality": 1,
+                                        "currentValue": "1",
+                                        "gain": 0,
+                                        "guid": "out1",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "out1",
+                                        "operator": 1,
+                                        "startValue": "1",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    },
+                                    {
+                                        "causality": 2,
+                                        "currentValue": "1",
+                                        "description": "常量参数,控制常量输出值",
+                                        "gain": 0,
+                                        "globalParaStr": "1",
+                                        "guid": "ParamVal",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "ParamVal",
+                                        "operator": 1,
+                                        "startValue": "1",
+                                        "type": 0,
+                                        "valueReference": 0,
+                                        "variability": 2
+                                    },
+                                    {
+                                        "causality": 3,
+                                        "currentValue": "[0]",
+                                        "description": "常量矩阵参数,控制矩阵输出值",
+                                        "gain": 0,
+                                        "globalParaStr": "[0]",
+                                        "guid": "para",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "para",
+                                        "operator": 14,
+                                        "startValue": "[0]",
+                                        "type": 6,
+                                        "valueReference": 0,
+                                        "variability": 2
+                                    }
+                                ]
+                            },
+                            "index": 0,
+                            "instanceId": "107f5765-5520-416c-b32b-ca6d6abe34c5",
+                            "orientation": "right",
+                            "parameters": {
+                                "constValue": "1",
+                                "isMatrixConstant": false
+                            },
+                            "ports": [
+                                {
+                                    "causality": "output",
+                                    "name": "out"
+                                }
+                            ],
+                            "position": {
+                                "x": 538,
+                                "y": 86
                             },
                             "showName": true,
                             "signalAttr": {
@@ -118,12 +211,38 @@
                         }
                     ],
                     "canvasSize": {
-                        "height": 686,
-                        "width": 1135
+                        "height": 705,
+                        "width": 1302
                     },
                     "connections": [
                         {
                             "displayName": "{1d1aee8c-7b93-494d-8541-0e48d8000d39}",
+                            "routingPoints": [
+                                {
+                                    "x": 538,
+                                    "y": 232
+                                },
+                                {
+                                    "x": 578,
+                                    "y": 232
+                                },
+                                {
+                                    "x": 617,
+                                    "y": 232
+                                },
+                                {
+                                    "x": 617,
+                                    "y": 344
+                                },
+                                {
+                                    "x": 654,
+                                    "y": 344
+                                },
+                                {
+                                    "x": 694,
+                                    "y": 344
+                                }
+                            ],
                             "source": {
                                 "connItemType": "fmu",
                                 "gckontrolOrigPortName": "out1",
@@ -198,6 +317,8 @@
                             "displayName": "constant_out1",
                             "gckontrolExt": {
                                 "dataDictName": "",
+                                "flip": "none",
+                                "index": 0,
                                 "interpolationName": "",
                                 "interpolationSource": 2,
                                 "isAutoSarOutBusType": "",
@@ -208,7 +329,13 @@
                                 "isAutoSarOutType": -1,
                                 "isGlobalVar": true,
                                 "isUseInterpolation": false,
+                                "orientation": "right",
                                 "outType": -1,
+                                "showName": true,
+                                "size": {
+                                    "height": 32,
+                                    "width": 32
+                                },
                                 "subsystemInterpolationName": "",
                                 "variables": [
                                     {
@@ -245,6 +372,10 @@
                             },
                             "portName": "constant_out1",
                             "portNumber": 1,
+                            "position": {
+                                "x": 720,
+                                "y": 344
+                            },
                             "signalAttr": {
                                 "attrSource": "user",
                                 "calibration": 0,

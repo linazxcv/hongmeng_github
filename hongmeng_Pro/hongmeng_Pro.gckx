@@ -11,7 +11,7 @@
     ],
     "metadata": {
         "author": "GCKontrol-11.0.0",
-        "createdAt": "2026-12-04T15:20:38",
+        "createdAt": "2026-12-04T15:24:18",
         "name": "hongmeng_Pro",
         "version": "1.0.0"
     },
@@ -74,8 +74,74 @@
                 "orientation": "right",
                 "packaging": "inline",
                 "position": {
-                    "x": 112,
-                    "y": 100
+                    "x": 108,
+                    "y": 136
+                },
+                "showName": true,
+                "size": {
+                    "height": 76,
+                    "width": 108
+                },
+                "subsystemRef": "Libtest/Subsystem1",
+                "typeId": "Subsystem"
+            },
+            {
+                "description": "",
+                "displayName": "Subsystem1_2",
+                "flip": "none",
+                "gckontrolExt": {
+                    "bAutosar": false,
+                    "backgroundColor": "FFFFFF",
+                    "camp": "",
+                    "category": "",
+                    "descriptionEn": "",
+                    "displayNameEn": "Subsystem1",
+                    "isRefrence": true,
+                    "libMetaId": "{9ec12b11-f90d-48fb-ab00-652bc2a73cfb}",
+                    "libName": "Libtest",
+                    "metaModelType": 2,
+                    "metaType": "",
+                    "moduleHorizonFlip": false,
+                    "moduleRotation": 0,
+                    "moduleSize": {
+                        "h": 76,
+                        "w": 108
+                    },
+                    "moduleVerticalFlip": false,
+                    "note": "",
+                    "subsystemAttribute": {
+                        "bAutosar": false,
+                        "callerInLibName": "",
+                        "continuousMethod": 2,
+                        "dlkOperType": 0,
+                        "enableStateValue": 0,
+                        "funcName": "",
+                        "initialTriggerSignalState": 0,
+                        "isForIterator": false,
+                        "isHaveEventInCvode": false,
+                        "isVariant": false,
+                        "isWhileIterator": false,
+                        "keyword": "",
+                        "location": "工程文件",
+                        "package": "内联",
+                        "resetTriggerEdgeType": 0,
+                        "reuseDataDict": false,
+                        "stepMultiple": "1",
+                        "stepTime": "0.01",
+                        "subEnableType": 0,
+                        "subSolverStep": 0,
+                        "subSolverType": 2,
+                        "triggerEdgeType": 0,
+                        "triggerIsFuncCall": false
+                    }
+                },
+                "index": 0,
+                "instanceId": "75eea648-3ce7-4a0e-a228-3559e6ce9ad9",
+                "orientation": "right",
+                "packaging": "inline",
+                "position": {
+                    "x": 428,
+                    "y": 140
                 },
                 "showName": true,
                 "size": {
@@ -87,8 +153,8 @@
             }
         ],
         "canvasSize": {
-            "height": 702,
-            "width": 895
+            "height": 707,
+            "width": 900
         },
         "connections": [
         ],
