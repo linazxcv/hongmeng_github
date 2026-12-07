@@ -1,0 +1,698 @@
+{
+    "assets": [
+        {
+            "assetId": "gckontrolLibraryMetadata",
+            "data": "{\"libraries\":{\"Libtest_副本\":{\"descriptionEn\":\"\",\"encrypted\":false,\"hasUnpublishedChanges\":false,\"libAlias\":\"Libtest_副本\",\"libAliasEn\":\"\",\"libClasses\":[],\"libCreateDate\":\"2026-12-04 15:19:09\",\"libHelpDocPath\":\"\",\"libSortIndex\":\"100001\",\"libVersion\":\"1.0\",\"libraryName\":\"Libtest_副本\",\"source\":\"GCKontrol\"}}}",
+            "encoding": "utf-8",
+            "hash": {
+                "algorithm": "sha256",
+                "value": "51149b08d35bda76be7bb5786cb05c15ab6fed6eb54116e93228fd25f0ca3c47"
+            },
+            "mimeType": "text/plain",
+            "usage": "other"
+        }
+    ],
+    "blockLibraries": [
+        "core"
+    ],
+    "libraries": [
+        {
+            "description": "Libtest的副本",
+            "displayName": "Libtest_副本",
+            "subsystems": [
+                {
+                    "annotations": [
+                    ],
+                    "blockInstances": [
+                        {
+                            "description": "",
+                            "displayName": "constant",
+                            "flip": "none",
+                            "gckontrolExt": {
+                                "dataDictName": "",
+                                "interpolationName": "",
+                                "interpolationSource": 2,
+                                "isGlobalVar": false,
+                                "isUseInterpolation": false,
+                                "outType": -1,
+                                "subsystemInterpolationName": "",
+                                "variables": [
+                                    {
+                                        "causality": 1,
+                                        "currentValue": "1",
+                                        "gain": 0,
+                                        "guid": "out1",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "out1",
+                                        "operator": 1,
+                                        "startValue": "1",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    },
+                                    {
+                                        "causality": 2,
+                                        "currentValue": "1",
+                                        "description": "常量参数,控制常量输出值",
+                                        "gain": 0,
+                                        "globalParaStr": "1",
+                                        "guid": "ParamVal",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "ParamVal",
+                                        "operator": 1,
+                                        "startValue": "1",
+                                        "type": 0,
+                                        "valueReference": 0,
+                                        "variability": 2
+                                    },
+                                    {
+                                        "causality": 3,
+                                        "currentValue": "[0]",
+                                        "description": "常量矩阵参数,控制矩阵输出值",
+                                        "gain": 0,
+                                        "globalParaStr": "[0]",
+                                        "guid": "para",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "para",
+                                        "operator": 14,
+                                        "startValue": "[0]",
+                                        "type": 6,
+                                        "valueReference": 0,
+                                        "variability": 2
+                                    }
+                                ]
+                            },
+                            "index": 0,
+                            "instanceId": "d9ed3619-4332-48cb-9077-0c24000039a5",
+                            "orientation": "right",
+                            "parameters": {
+                                "constValue": "1",
+                                "isMatrixConstant": false
+                            },
+                            "ports": [
+                                {
+                                    "causality": "output",
+                                    "name": "out"
+                                }
+                            ],
+                            "position": {
+                                "x": 492,
+                                "y": 232
+                            },
+                            "showName": true,
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 52,
+                                "width": 92
+                            },
+                            "typeId": "Constant"
+                        },
+                        {
+                            "description": "",
+                            "displayName": "constant_2",
+                            "flip": "none",
+                            "gckontrolExt": {
+                                "dataDictName": "",
+                                "interpolationName": "",
+                                "interpolationSource": 2,
+                                "isGlobalVar": false,
+                                "isUseInterpolation": false,
+                                "outType": -1,
+                                "subsystemInterpolationName": "",
+                                "variables": [
+                                    {
+                                        "causality": 1,
+                                        "currentValue": "1",
+                                        "gain": 0,
+                                        "guid": "out1",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "out1",
+                                        "operator": 1,
+                                        "startValue": "1",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    },
+                                    {
+                                        "causality": 2,
+                                        "currentValue": "1",
+                                        "description": "常量参数,控制常量输出值",
+                                        "gain": 0,
+                                        "globalParaStr": "1",
+                                        "guid": "ParamVal",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "ParamVal",
+                                        "operator": 1,
+                                        "startValue": "1",
+                                        "type": 0,
+                                        "valueReference": 0,
+                                        "variability": 2
+                                    },
+                                    {
+                                        "causality": 3,
+                                        "currentValue": "[0]",
+                                        "description": "常量矩阵参数,控制矩阵输出值",
+                                        "gain": 0,
+                                        "globalParaStr": "[0]",
+                                        "guid": "para",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "para",
+                                        "operator": 14,
+                                        "startValue": "[0]",
+                                        "type": 6,
+                                        "valueReference": 0,
+                                        "variability": 2
+                                    }
+                                ]
+                            },
+                            "index": 0,
+                            "instanceId": "f8a4dc21-b1c9-4731-9288-7bdd1fac7acf",
+                            "orientation": "right",
+                            "parameters": {
+                                "constValue": "1",
+                                "isMatrixConstant": false
+                            },
+                            "ports": [
+                                {
+                                    "causality": "output",
+                                    "name": "out"
+                                }
+                            ],
+                            "position": {
+                                "x": 540,
+                                "y": 88
+                            },
+                            "showName": true,
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 52,
+                                "width": 92
+                            },
+                            "typeId": "Constant"
+                        },
+                        {
+                            "description": "",
+                            "displayName": "Add_Sub",
+                            "flip": "none",
+                            "gckontrolExt": {
+                                "dataDictName": "",
+                                "interpolationName": "",
+                                "interpolationSource": 2,
+                                "isGlobalVar": false,
+                                "isUseInterpolation": false,
+                                "outType": -1,
+                                "subsystemInterpolationName": "",
+                                "variables": [
+                                    {
+                                        "causality": 1,
+                                        "currentValue": "",
+                                        "gain": 0,
+                                        "guid": "out",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "out",
+                                        "operator": 14,
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    },
+                                    {
+                                        "causality": 0,
+                                        "currentValue": "",
+                                        "gain": 0,
+                                        "guid": "in0",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "in0",
+                                        "operator": 3,
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    },
+                                    {
+                                        "causality": 0,
+                                        "currentValue": "",
+                                        "gain": 0,
+                                        "guid": "in1",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "in1",
+                                        "operator": 4,
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    }
+                                ]
+                            },
+                            "index": 0,
+                            "instanceId": "dcd4a002-c929-472c-a14f-04da34633212",
+                            "orientation": "right",
+                            "parameters": {
+                                "operator": "+-"
+                            },
+                            "ports": [
+                                {
+                                    "causality": "output",
+                                    "name": "out"
+                                },
+                                {
+                                    "causality": "input",
+                                    "name": "in0"
+                                },
+                                {
+                                    "causality": "input",
+                                    "name": "in1"
+                                }
+                            ],
+                            "position": {
+                                "x": 212,
+                                "y": 384
+                            },
+                            "showName": true,
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 52,
+                                "width": 92
+                            },
+                            "typeId": "SumBlock"
+                        },
+                        {
+                            "description": "",
+                            "displayName": "Mul_Div",
+                            "flip": "none",
+                            "gckontrolExt": {
+                                "dataDictName": "",
+                                "interpolationName": "",
+                                "interpolationSource": 2,
+                                "isGlobalVar": false,
+                                "isUseInterpolation": false,
+                                "outType": -1,
+                                "subsystemInterpolationName": "",
+                                "variables": [
+                                    {
+                                        "causality": 1,
+                                        "currentValue": "",
+                                        "gain": 0,
+                                        "guid": "out",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "out",
+                                        "operator": 14,
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    },
+                                    {
+                                        "causality": 0,
+                                        "currentValue": "",
+                                        "gain": 0,
+                                        "guid": "in0",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "in0",
+                                        "operator": 5,
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    },
+                                    {
+                                        "causality": 0,
+                                        "currentValue": "",
+                                        "gain": 0,
+                                        "guid": "in1",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "in1",
+                                        "operator": 6,
+                                        "startValue": "1",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    }
+                                ]
+                            },
+                            "index": 0,
+                            "instanceId": "366ce1e4-db5c-495a-91b5-49dad6adbd81",
+                            "orientation": "right",
+                            "parameters": {
+                                "operationType": "scalarElementWise",
+                                "operator": "*/"
+                            },
+                            "ports": [
+                                {
+                                    "causality": "output",
+                                    "name": "y"
+                                },
+                                {
+                                    "causality": "input",
+                                    "name": "in0"
+                                },
+                                {
+                                    "causality": "input",
+                                    "name": "in1"
+                                }
+                            ],
+                            "position": {
+                                "x": 212,
+                                "y": 264
+                            },
+                            "showName": true,
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 52,
+                                "width": 92
+                            },
+                            "typeId": "MulBlock"
+                        },
+                        {
+                            "description": "",
+                            "displayName": "Gain",
+                            "flip": "none",
+                            "gckontrolExt": {
+                                "dataDictName": "",
+                                "interpolationName": "",
+                                "interpolationSource": 2,
+                                "isGlobalVar": false,
+                                "isUseInterpolation": false,
+                                "outType": -1,
+                                "subsystemInterpolationName": "",
+                                "variables": [
+                                    {
+                                        "causality": 0,
+                                        "currentValue": "0",
+                                        "gain": 0,
+                                        "guid": "in",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "in",
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    },
+                                    {
+                                        "causality": 1,
+                                        "currentValue": "0",
+                                        "gain": 0,
+                                        "guid": "out",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "out",
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    },
+                                    {
+                                        "causality": 2,
+                                        "currentValue": "1",
+                                        "gain": 0,
+                                        "globalParaStr": "1",
+                                        "guid": "GainVal",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "GainVal",
+                                        "startValue": "1",
+                                        "type": 0,
+                                        "valueReference": 0,
+                                        "variability": 2
+                                    },
+                                    {
+                                        "causality": 2,
+                                        "currentValue": "0",
+                                        "gain": 0,
+                                        "globalParaStr": "0",
+                                        "guid": "OperationType",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "OperationType",
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0,
+                                        "variability": 1
+                                    }
+                                ]
+                            },
+                            "index": 0,
+                            "instanceId": "9b0735b0-47dd-432b-ae95-a11f7af45129",
+                            "orientation": "right",
+                            "parameters": {
+                                "gainValue": "1",
+                                "operationType": "element"
+                            },
+                            "ports": [
+                                {
+                                    "causality": "input",
+                                    "name": "u"
+                                },
+                                {
+                                    "causality": "output",
+                                    "name": "y"
+                                }
+                            ],
+                            "position": {
+                                "x": 245,
+                                "y": 482
+                            },
+                            "showName": true,
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 52,
+                                "width": 92
+                            },
+                            "typeId": "GainBlock"
+                        }
+                    ],
+                    "canvasSize": {
+                        "height": 705,
+                        "width": 898
+                    },
+                    "connections": [
+                        {
+                            "displayName": "{63f82141-067e-4144-b89a-13687799e2fa}",
+                            "routingPoints": [
+                                {
+                                    "x": 538,
+                                    "y": 232
+                                },
+                                {
+                                    "x": 578,
+                                    "y": 232
+                                },
+                                {
+                                    "x": 617,
+                                    "y": 232
+                                },
+                                {
+                                    "x": 617,
+                                    "y": 344
+                                },
+                                {
+                                    "x": 654,
+                                    "y": 344
+                                },
+                                {
+                                    "x": 694,
+                                    "y": 344
+                                }
+                            ],
+                            "source": {
+                                "connItemType": "fmu",
+                                "gckontrolOrigPortName": "out1",
+                                "instanceId": "d9ed3619-4332-48cb-9077-0c24000039a5",
+                                "itemName": "constant",
+                                "portName": "out",
+                                "varId": "out1"
+                            },
+                            "target": {
+                                "connItemType": "fmu",
+                                "instanceId": "195d8048-6aa0-454d-add7-4e8193142b52",
+                                "itemName": "constant_out1",
+                                "portName": "u",
+                                "varId": "in0"
+                            }
+                        }
+                    ],
+                    "displayName": "Subsystem1",
+                    "gckontrolExt": {
+                        "bAutosar": false,
+                        "backgroundColor": "FFFFFF",
+                        "camp": "",
+                        "category": "",
+                        "descriptionEn": "",
+                        "displayNameEn": "Subsystem1",
+                        "libName": "Libtest_副本",
+                        "metaModelType": 2,
+                        "metaType": "",
+                        "moduleHorizonFlip": false,
+                        "moduleRotation": 0,
+                        "moduleSize": {
+                            "h": 76,
+                            "w": 108
+                        },
+                        "moduleVerticalFlip": false,
+                        "note": "",
+                        "subsystemAttribute": {
+                            "bAutosar": false,
+                            "callerInLibName": "",
+                            "continuousMethod": 2,
+                            "dlkOperType": 0,
+                            "enableStateValue": 0,
+                            "funcName": "",
+                            "initialTriggerSignalState": 0,
+                            "isForIterator": false,
+                            "isHaveEventInCvode": false,
+                            "isVariant": false,
+                            "isWhileIterator": false,
+                            "keyword": "",
+                            "location": "工程文件",
+                            "package": "内联",
+                            "resetTriggerEdgeType": 0,
+                            "reuseDataDict": false,
+                            "stepMultiple": "1",
+                            "stepTime": "0.01",
+                            "subEnableType": 0,
+                            "subSolverStep": 0,
+                            "subSolverType": 2,
+                            "triggerEdgeType": 0,
+                            "triggerIsFuncCall": false
+                        }
+                    },
+                    "instanceId": "{63f9fa63-8401-4f31-98dd-652bd118d7b6}",
+                    "kind": "virtual",
+                    "packaging": "inline",
+                    "regions": [
+                    ],
+                    "subsystemPorts": [
+                        {
+                            "description": "",
+                            "direction": "output",
+                            "displayName": "constant_out1",
+                            "gckontrolExt": {
+                                "dataDictName": "",
+                                "flip": "none",
+                                "index": 0,
+                                "interpolationName": "",
+                                "interpolationSource": 2,
+                                "isAutoSarOutBusType": "",
+                                "isAutoSarOutCheck": 0,
+                                "isAutoSarOutDimCol": 1,
+                                "isAutoSarOutDimRow": 1,
+                                "isAutoSarOutEnumType": "",
+                                "isAutoSarOutType": -1,
+                                "isGlobalVar": true,
+                                "isUseInterpolation": false,
+                                "orientation": "right",
+                                "outType": -1,
+                                "showName": true,
+                                "size": {
+                                    "height": 32,
+                                    "width": 32
+                                },
+                                "subsystemInterpolationName": "",
+                                "variables": [
+                                    {
+                                        "causality": 0,
+                                        "currentValue": "",
+                                        "gain": 0,
+                                        "guid": "in0",
+                                        "id": "0",
+                                        "initOutputValue": "",
+                                        "isGlobalVar": true,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "in0",
+                                        "operator": 13,
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    }
+                                ]
+                            },
+                            "instanceId": "195d8048-6aa0-454d-add7-4e8193142b52",
+                            "parameters": {
+                                "autoSar": {
+                                    "accessMode": "explicit",
+                                    "elemType": "请选择...",
+                                    "irvMode": "",
+                                    "irvName": "",
+                                    "portType": "请选择..."
+                                },
+                                "column": 0,
+                                "keepValue": true,
+                                "port": 0,
+                                "row": 0,
+                                "typeCheck": false
+                            },
+                            "portName": "constant_out1",
+                            "portNumber": 1,
+                            "position": {
+                                "x": 720,
+                                "y": 344
+                            },
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "typeId": "Outport"
+                        }
+                    ],
+                    "view": {
+                        "scale": 1,
+                        "scrollX": 0,
+                        "scrollY": 0
+                    }
+                }
+            ]
+        }
+    ],
+    "metadata": {
+        "author": "GCKontrol-11.0.0",
+        "description": "Libtest的副本",
+        "name": "Libtest_副本",
+        "version": "1.0.0"
+    }
+}
