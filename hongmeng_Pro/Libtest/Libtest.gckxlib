@@ -2,11 +2,11 @@
     "assets": [
         {
             "assetId": "gckontrolLibraryMetadata",
-            "data": "{\"libraries\":{\"Libtest\":{\"descriptionEn\":\"\",\"encrypted\":false,\"hasUnpublishedChanges\":true,\"libAlias\":\"\",\"libAliasEn\":\"\",\"libClasses\":[],\"libCreateDate\":\"2026-12-04 15:19:09\",\"libHelpDocPath\":\"\",\"libSortIndex\":\"100000\",\"libVersion\":\"1.0\",\"libraryName\":\"Libtest\",\"source\":\"GCKontrol\"}}}",
+            "data": "{\"libraries\":{\"Libtest\":{\"descriptionEn\":\"\",\"encrypted\":false,\"hasUnpublishedChanges\":true,\"libAlias\":\"Libtest\",\"libAliasEn\":\"Libtest\",\"libClasses\":[],\"libCreateDate\":\"2026-12-04 15:19:09\",\"libHelpDocPath\":\"\",\"libSortIndex\":\"100000\",\"libVersion\":\"1.0\",\"libraryName\":\"Libtest\",\"source\":\"GCKontrol\"}}}",
             "encoding": "utf-8",
             "hash": {
                 "algorithm": "sha256",
-                "value": "628cef06087051020b7619ffbee76ed0723599d04abbb407f1aa6b1a2685b0ca"
+                "value": "6c282faec7e3eb2c0b52bd74195c273bf60b55d3af3064a23772945efc2cf552"
             },
             "mimeType": "text/plain",
             "usage": "other"
@@ -193,8 +193,8 @@
                                 }
                             ],
                             "position": {
-                                "x": 538,
-                                "y": 86
+                                "x": 540,
+                                "y": 88
                             },
                             "showName": true,
                             "signalAttr": {
@@ -208,11 +208,305 @@
                                 "width": 92
                             },
                             "typeId": "Constant"
+                        },
+                        {
+                            "description": "",
+                            "displayName": "Add_Sub",
+                            "flip": "none",
+                            "gckontrolExt": {
+                                "dataDictName": "",
+                                "interpolationName": "",
+                                "interpolationSource": 2,
+                                "isGlobalVar": false,
+                                "isUseInterpolation": false,
+                                "outType": -1,
+                                "subsystemInterpolationName": "",
+                                "variables": [
+                                    {
+                                        "causality": 1,
+                                        "currentValue": "",
+                                        "gain": 0,
+                                        "guid": "out",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "out",
+                                        "operator": 14,
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    },
+                                    {
+                                        "causality": 0,
+                                        "currentValue": "",
+                                        "gain": 0,
+                                        "guid": "in0",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "in0",
+                                        "operator": 3,
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    },
+                                    {
+                                        "causality": 0,
+                                        "currentValue": "",
+                                        "gain": 0,
+                                        "guid": "in1",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "in1",
+                                        "operator": 4,
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    }
+                                ]
+                            },
+                            "index": 0,
+                            "instanceId": "d74ee560-058f-4b78-81c9-8a7689cf376c",
+                            "orientation": "right",
+                            "parameters": {
+                                "operator": "+-"
+                            },
+                            "ports": [
+                                {
+                                    "causality": "output",
+                                    "name": "out"
+                                },
+                                {
+                                    "causality": "input",
+                                    "name": "in0"
+                                },
+                                {
+                                    "causality": "input",
+                                    "name": "in1"
+                                }
+                            ],
+                            "position": {
+                                "x": 212,
+                                "y": 384
+                            },
+                            "showName": true,
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 52,
+                                "width": 92
+                            },
+                            "typeId": "SumBlock"
+                        },
+                        {
+                            "description": "",
+                            "displayName": "Mul_Div",
+                            "flip": "none",
+                            "gckontrolExt": {
+                                "dataDictName": "",
+                                "interpolationName": "",
+                                "interpolationSource": 2,
+                                "isGlobalVar": false,
+                                "isUseInterpolation": false,
+                                "outType": -1,
+                                "subsystemInterpolationName": "",
+                                "variables": [
+                                    {
+                                        "causality": 1,
+                                        "currentValue": "",
+                                        "gain": 0,
+                                        "guid": "out",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "out",
+                                        "operator": 14,
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    },
+                                    {
+                                        "causality": 0,
+                                        "currentValue": "",
+                                        "gain": 0,
+                                        "guid": "in0",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "in0",
+                                        "operator": 5,
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    },
+                                    {
+                                        "causality": 0,
+                                        "currentValue": "",
+                                        "gain": 0,
+                                        "guid": "in1",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "in1",
+                                        "operator": 6,
+                                        "startValue": "1",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    }
+                                ]
+                            },
+                            "index": 0,
+                            "instanceId": "87e1bc2e-52e5-40bf-913a-d973e18bc9d7",
+                            "orientation": "right",
+                            "parameters": {
+                                "operationType": "scalarElementWise",
+                                "operator": "*/"
+                            },
+                            "ports": [
+                                {
+                                    "causality": "output",
+                                    "name": "y"
+                                },
+                                {
+                                    "causality": "input",
+                                    "name": "in0"
+                                },
+                                {
+                                    "causality": "input",
+                                    "name": "in1"
+                                }
+                            ],
+                            "position": {
+                                "x": 212,
+                                "y": 264
+                            },
+                            "showName": true,
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 52,
+                                "width": 92
+                            },
+                            "typeId": "MulBlock"
+                        },
+                        {
+                            "description": "",
+                            "displayName": "Gain",
+                            "flip": "none",
+                            "gckontrolExt": {
+                                "dataDictName": "",
+                                "interpolationName": "",
+                                "interpolationSource": 2,
+                                "isGlobalVar": false,
+                                "isUseInterpolation": false,
+                                "outType": -1,
+                                "subsystemInterpolationName": "",
+                                "variables": [
+                                    {
+                                        "causality": 0,
+                                        "currentValue": "0",
+                                        "gain": 0,
+                                        "guid": "in",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "in",
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    },
+                                    {
+                                        "causality": 1,
+                                        "currentValue": "0",
+                                        "gain": 0,
+                                        "guid": "out",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "out",
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0
+                                    },
+                                    {
+                                        "causality": 2,
+                                        "currentValue": "1",
+                                        "gain": 0,
+                                        "globalParaStr": "1",
+                                        "guid": "GainVal",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "GainVal",
+                                        "startValue": "1",
+                                        "type": 0,
+                                        "valueReference": 0,
+                                        "variability": 2
+                                    },
+                                    {
+                                        "causality": 2,
+                                        "currentValue": "0",
+                                        "gain": 0,
+                                        "globalParaStr": "0",
+                                        "guid": "OperationType",
+                                        "id": "0",
+                                        "isGlobalVar": false,
+                                        "matrixDataInfo": "[0]",
+                                        "name": "OperationType",
+                                        "startValue": "0",
+                                        "type": 0,
+                                        "valueReference": 0,
+                                        "variability": 1
+                                    }
+                                ]
+                            },
+                            "index": 0,
+                            "instanceId": "1969d54c-7a9b-41fa-91a9-6a98d7c2d917",
+                            "orientation": "right",
+                            "parameters": {
+                                "gainValue": "1",
+                                "operationType": "element"
+                            },
+                            "ports": [
+                                {
+                                    "causality": "input",
+                                    "name": "u"
+                                },
+                                {
+                                    "causality": "output",
+                                    "name": "y"
+                                }
+                            ],
+                            "position": {
+                                "x": 245,
+                                "y": 482
+                            },
+                            "showName": true,
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 52,
+                                "width": 92
+                            },
+                            "typeId": "GainBlock"
                         }
                     ],
                     "canvasSize": {
                         "height": 705,
-                        "width": 1302
+                        "width": 898
                     },
                     "connections": [
                         {

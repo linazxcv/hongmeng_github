@@ -11,7 +11,7 @@
     ],
     "metadata": {
         "author": "GCKontrol-11.0.0",
-        "createdAt": "2026-12-04T15:24:18",
+        "createdAt": "2026-12-07T10:38:11",
         "name": "hongmeng_Pro",
         "version": "1.0.0"
     },
@@ -19,6 +19,210 @@
         "annotations": [
         ],
         "blockInstances": [
+            {
+                "description": "",
+                "displayName": "constant",
+                "flip": "none",
+                "gckontrolExt": {
+                    "dataDictName": "",
+                    "interpolationName": "",
+                    "interpolationSource": 2,
+                    "isGlobalVar": false,
+                    "isUseInterpolation": false,
+                    "outType": -1,
+                    "subsystemInterpolationName": "",
+                    "variables": [
+                        {
+                            "causality": 1,
+                            "currentValue": "1",
+                            "gain": 0,
+                            "guid": "out1",
+                            "id": "0",
+                            "isGlobalVar": false,
+                            "matrixDataInfo": "[0]",
+                            "name": "out1",
+                            "operator": 1,
+                            "startValue": "1",
+                            "type": 0,
+                            "valueReference": 0
+                        },
+                        {
+                            "causality": 2,
+                            "currentValue": "1",
+                            "description": "常量参数,控制常量输出值",
+                            "gain": 0,
+                            "globalParaStr": "1",
+                            "guid": "ParamVal",
+                            "id": "0",
+                            "isGlobalVar": false,
+                            "matrixDataInfo": "[0]",
+                            "name": "ParamVal",
+                            "operator": 1,
+                            "startValue": "1",
+                            "type": 0,
+                            "valueReference": 0,
+                            "variability": 2
+                        },
+                        {
+                            "causality": 3,
+                            "currentValue": "[0]",
+                            "description": "常量矩阵参数,控制矩阵输出值",
+                            "gain": 0,
+                            "globalParaStr": "[0]",
+                            "guid": "para",
+                            "id": "0",
+                            "isGlobalVar": false,
+                            "matrixDataInfo": "[0]",
+                            "name": "para",
+                            "operator": 14,
+                            "startValue": "[0]",
+                            "type": 6,
+                            "valueReference": 0,
+                            "variability": 2
+                        }
+                    ]
+                },
+                "index": 0,
+                "instanceId": "f68b37c5-c0bc-49e6-bd8e-b76c4a3ac28e",
+                "orientation": "right",
+                "parameters": {
+                    "constValue": "1",
+                    "isMatrixConstant": false
+                },
+                "ports": [
+                    {
+                        "causality": "output",
+                        "name": "out"
+                    }
+                ],
+                "position": {
+                    "x": 520,
+                    "y": 276
+                },
+                "showName": true,
+                "signalAttr": {
+                    "attrSource": "user",
+                    "calibration": 0,
+                    "fixptMode": "none",
+                    "offset": 0
+                },
+                "size": {
+                    "height": 52,
+                    "width": 92
+                },
+                "typeId": "Constant"
+            },
+            {
+                "description": "",
+                "displayName": "Step",
+                "flip": "none",
+                "gckontrolExt": {
+                    "dataDictName": "",
+                    "interpolationName": "",
+                    "interpolationSource": 2,
+                    "isGlobalVar": false,
+                    "isUseInterpolation": false,
+                    "outType": -1,
+                    "subsystemInterpolationName": "",
+                    "variables": [
+                        {
+                            "causality": 1,
+                            "currentValue": "0",
+                            "gain": 0,
+                            "guid": "out",
+                            "id": "0",
+                            "isGlobalVar": false,
+                            "matrixDataInfo": "[0]",
+                            "name": "out",
+                            "operator": 14,
+                            "startValue": "0",
+                            "type": 0,
+                            "valueReference": 0
+                        },
+                        {
+                            "causality": 2,
+                            "currentValue": "0",
+                            "description": "起始值",
+                            "gain": 0,
+                            "globalParaStr": "0",
+                            "guid": "StartVal",
+                            "id": "0",
+                            "isGlobalVar": false,
+                            "matrixDataInfo": "[0]",
+                            "name": "StartVal",
+                            "operator": 14,
+                            "startValue": "0",
+                            "type": 0,
+                            "valueReference": 0,
+                            "variability": 2
+                        },
+                        {
+                            "causality": 2,
+                            "currentValue": "1",
+                            "description": "输出终值",
+                            "gain": 0,
+                            "globalParaStr": "1",
+                            "guid": "EndVal",
+                            "id": "0",
+                            "isGlobalVar": false,
+                            "matrixDataInfo": "[0]",
+                            "name": "EndVal",
+                            "operator": 14,
+                            "startValue": "1",
+                            "type": 0,
+                            "valueReference": 0,
+                            "variability": 2
+                        },
+                        {
+                            "causality": 2,
+                            "currentValue": "1",
+                            "description": "阶跃时间",
+                            "gain": 0,
+                            "globalParaStr": "1",
+                            "guid": "TimePoint",
+                            "id": "0",
+                            "isGlobalVar": false,
+                            "matrixDataInfo": "[0]",
+                            "name": "TimePoint",
+                            "operator": 14,
+                            "startValue": "1",
+                            "type": 0,
+                            "valueReference": 0,
+                            "variability": 2
+                        }
+                    ]
+                },
+                "index": 0,
+                "instanceId": "8022d375-da80-48ff-812f-0cafe55e907f",
+                "orientation": "right",
+                "parameters": {
+                    "finalValue": "1",
+                    "initValue": "0",
+                    "stepTime": "1"
+                },
+                "ports": [
+                    {
+                        "causality": "output",
+                        "name": "out"
+                    }
+                ],
+                "position": {
+                    "x": 504,
+                    "y": 372
+                },
+                "showName": true,
+                "signalAttr": {
+                    "attrSource": "user",
+                    "calibration": 0,
+                    "fixptMode": "none",
+                    "offset": 0
+                },
+                "size": {
+                    "height": 52,
+                    "width": 92
+                },
+                "typeId": "Step"
+            },
             {
                 "description": "",
                 "displayName": "Subsystem1_1",
@@ -74,8 +278,8 @@
                 "orientation": "right",
                 "packaging": "inline",
                 "position": {
-                    "x": 108,
-                    "y": 136
+                    "x": 122,
+                    "y": 106
                 },
                 "showName": true,
                 "size": {
@@ -140,8 +344,8 @@
                 "orientation": "right",
                 "packaging": "inline",
                 "position": {
-                    "x": 428,
-                    "y": 140
+                    "x": 442,
+                    "y": 110
                 },
                 "showName": true,
                 "size": {
@@ -153,8 +357,8 @@
             }
         ],
         "canvasSize": {
-            "height": 707,
-            "width": 900
+            "height": 703,
+            "width": 1138
         },
         "connections": [
         ],
