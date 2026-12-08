@@ -1,0 +1,543 @@
+{
+    "autosar": {
+        "autosarDict": {
+            "component": {
+                "category": "应用层",
+                "implementationName": "/Components/SwcImplementations/inout_Impl",
+                "internalBehavior": "/Components/inout_IB",
+                "name": "ASWC",
+                "package": "/Components"
+            },
+            "xmlOptions": {
+                "compuMethodDirection": "InternalToPhys",
+                "exportLookupTableAVS": true,
+                "exportPackage": "single",
+                "implementationTypeReference": "Allowed",
+                "internalDataConstraintExport": false,
+                "nativeDeclaration": "PlatformTypeName",
+                "optionVersion": 1,
+                "packages": {
+                    "applicationDataType": "/DataTypes/ApplDataTypes",
+                    "compuMethod": "",
+                    "constantSpec": "/DataTypes/Constants",
+                    "dataTypeMappingSet": "/DataTypes/DataTypeMappings",
+                    "implementationDataType": "/DataTypes",
+                    "interface": "/Interfaces",
+                    "internalDataConstraint": "",
+                    "modeDeclarationGroup": "",
+                    "physicalDataConstraints": "/DataTypes/ApplDataTypes/DataConstrs",
+                    "platformDataType": "",
+                    "postBuildCriterion": "",
+                    "swAddressMethod": "",
+                    "swBaseType": "/DataTypes/SwBaseTypes",
+                    "swRecordLayout": "",
+                    "systemConstant": "",
+                    "unit": ""
+                },
+                "source": "Inlined",
+                "swCalibrationAccessDefault": "ReadWrite",
+                "usePlatformTypeReferences": "BaseTypeReference"
+            }
+        },
+        "enabled": false,
+        "gckontrolExt": {
+            "createA2L": false,
+            "formatVersion": 1,
+            "includeA2LComments": true,
+            "residual": {
+                "children": {
+                    "addressmethod": {
+                        "0": {
+                            "attrs": {
+                                "selectall": "0",
+                                "title": "地址方法"
+                            }
+                        }
+                    },
+                    "atomiccomponent": {
+                        "0": {
+                            "attrs": {
+                                "icon": "",
+                                "title": "原子组件(AtomicComponents)"
+                            },
+                            "children": {
+                                "components": {
+                                    "0": {
+                                        "attrs": {
+                                            "title": "ASWC",
+                                            "uuid": "f1fef881-7365-4bfa-8ec2-4e95bf975f19"
+                                        },
+                                        "children": {
+                                            "InnerEntityVars": {
+                                                "0": {
+                                                    "attrs": {
+                                                        "title": "运行实体间变量(IRV)"
+                                                    }
+                                                }
+                                            },
+                                            "clientports": {
+                                                "0": {
+                                                    "attrs": {
+                                                        "title": "客户端端口(ClientPorts)"
+                                                    }
+                                                }
+                                            },
+                                            "modereceiverports": {
+                                                "0": {
+                                                    "attrs": {
+                                                        "title": "模式接收端口(ModeReceiverPorts)"
+                                                    }
+                                                }
+                                            },
+                                            "modesenderports": {
+                                                "0": {
+                                                    "attrs": {
+                                                        "title": "模式发送端口(ModeSenderPorts)"
+                                                    }
+                                                }
+                                            },
+                                            "nvreceiverports": {
+                                                "0": {
+                                                    "attrs": {
+                                                        "title": "Nv接收端口(NvReceiverPorts)"
+                                                    }
+                                                }
+                                            },
+                                            "nvsenderports": {
+                                                "0": {
+                                                    "attrs": {
+                                                        "title": "Nv发送端口(NvSenderPorts)"
+                                                    }
+                                                }
+                                            },
+                                            "nvsenderreceiverports": {
+                                                "0": {
+                                                    "attrs": {
+                                                        "title": "Nv发送接收端口(NvSenderReceiverPorts)"
+                                                    }
+                                                }
+                                            },
+                                            "parameter": {
+                                                "0": {
+                                                    "attrs": {
+                                                        "title": "参数(Parameters)"
+                                                    }
+                                                }
+                                            },
+                                            "parameterReceiverPorts": {
+                                                "0": {
+                                                    "attrs": {
+                                                        "title": "参数接收端口(ParamterReceiverPorts)"
+                                                    }
+                                                }
+                                            },
+                                            "receiverports": {
+                                                "0": {
+                                                    "attrs": {
+                                                        "title": "接收端口(ReceiverPorts)"
+                                                    }
+                                                }
+                                            },
+                                            "runnables": {
+                                                "0": {
+                                                    "attrs": {
+                                                        "interBehaviorUuid": "6c5a5371-4bc2-47b1-97ac-6eea2249d1c9",
+                                                        "title": "运行实体(Runables)"
+                                                    }
+                                                }
+                                            },
+                                            "senderports": {
+                                                "0": {
+                                                    "attrs": {
+                                                        "title": "发送端口(SenderPorts)"
+                                                    }
+                                                }
+                                            },
+                                            "senderreceiverports": {
+                                                "0": {
+                                                    "attrs": {
+                                                        "title": "发送接收端口(SenderReceiverPorts)"
+                                                    }
+                                                }
+                                            },
+                                            "serverports": {
+                                                "0": {
+                                                    "attrs": {
+                                                        "title": "服务端端口(ServerPorts)"
+                                                    }
+                                                }
+                                            },
+                                            "triggerreceiverports": {
+                                                "0": {
+                                                    "attrs": {
+                                                        "title": "触发接收端口(TriggerReceiverPorts)"
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "compumethods": {
+                        "0": {
+                            "attrs": {
+                                "title": "计算方法"
+                            }
+                        }
+                    },
+                    "cs": {
+                        "0": {
+                            "attrs": {
+                                "title": "C-S接口"
+                            }
+                        }
+                    },
+                    "ms": {
+                        "0": {
+                            "attrs": {
+                                "title": "M-S接口"
+                            }
+                        }
+                    },
+                    "nv": {
+                        "0": {
+                            "attrs": {
+                                "title": "NV接口"
+                            }
+                        }
+                    },
+                    "params": {
+                        "0": {
+                            "attrs": {
+                                "title": "参数接口"
+                            }
+                        }
+                    },
+                    "sr": {
+                        "0": {
+                            "attrs": {
+                                "title": "S-R接口"
+                            }
+                        }
+                    },
+                    "timing": {
+                        "0": {
+                            "attrs": {
+                                "orderUuid": "",
+                                "uuid": ""
+                            }
+                        }
+                    },
+                    "trigger": {
+                        "0": {
+                            "attrs": {
+                                "title": "触发接口"
+                            }
+                        }
+                    },
+                    "xmloption": {
+                        "0": {
+                            "attrs": {
+                                "title": "XML选项"
+                            }
+                        }
+                    }
+                }
+            },
+            "sections": {
+                "Packages": {
+                    "children": {
+                        "Components": {
+                            "0": {
+                            }
+                        },
+                        "DataTypes": {
+                            "0": {
+                                "children": {
+                                    "AppIDataTypes": {
+                                        "0": {
+                                        }
+                                    },
+                                    "CompuMethods": {
+                                        "0": {
+                                        }
+                                    },
+                                    "Constants": {
+                                        "0": {
+                                        }
+                                    },
+                                    "DataConstrs": {
+                                        "0": {
+                                        }
+                                    },
+                                    "Ground": {
+                                        "0": {
+                                        }
+                                    },
+                                    "SwAddrMethods": {
+                                        "0": {
+                                        }
+                                    },
+                                    "SwBaseTypes": {
+                                        "0": {
+                                        }
+                                    },
+                                    "SystemConstants": {
+                                        "0": {
+                                        }
+                                    },
+                                    "Units": {
+                                        "0": {
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        "Interfaces": {
+                            "0": {
+                            }
+                        },
+                        "SwcImplementations": {
+                            "0": {
+                            }
+                        }
+                    }
+                },
+                "compoundType": {
+                    "children": {
+                        "impldatatype": {
+                            "0": {
+                            }
+                        },
+                        "swdatatype": {
+                            "0": {
+                            }
+                        }
+                    }
+                },
+                "typeSemantics": {
+                    "attrs": {
+                        "baselineArxml": "",
+                        "internalBehaviorId": "6c5a5371-4bc2-47b1-97ac-6eea2249d1c9",
+                        "version": "1"
+                    },
+                    "children": {
+                        "applicationCompuMethods": {
+                            "0": {
+                            }
+                        },
+                        "applicationRecordMembers": {
+                            "0": {
+                            }
+                        },
+                        "applicationTypes": {
+                            "0": {
+                            }
+                        },
+                        "baseStorageTypes": {
+                            "0": {
+                            }
+                        },
+                        "baseTypeDefinitions": {
+                            "0": {
+                            }
+                        },
+                        "baseTypes": {
+                            "0": {
+                            }
+                        },
+                        "csTypes": {
+                            "0": {
+                            }
+                        },
+                        "dataTypeMappings": {
+                            "0": {
+                            }
+                        },
+                        "elementPackages": {
+                            "0": {
+                            }
+                        },
+                        "implementationCompuMethods": {
+                            "0": {
+                            }
+                        },
+                        "implementationConstraints": {
+                            "0": {
+                            }
+                        },
+                        "implementationTypes": {
+                            "0": {
+                            }
+                        },
+                        "modeInterfaces": {
+                            "0": {
+                            }
+                        },
+                        "modeRequestMappings": {
+                            "0": {
+                            }
+                        },
+                        "nvTypes": {
+                            "0": {
+                            }
+                        },
+                        "sourceManifest": {
+                            "0": {
+                                "attrs": {
+                                    "version": "1"
+                                }
+                            }
+                        },
+                        "srTypes": {
+                            "0": {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "codeFlags": {
+        "backToBackTesting": false,
+        "includeModelComments": false,
+        "includeRequirementsInfo": false
+    },
+    "fileNaming": {
+        "entries": [
+            {
+                "outputName": "GCodeLink_$A",
+                "templateFile": "GCodeLink.c"
+            },
+            {
+                "outputName": "GCodeLink_$A",
+                "templateFile": "GCodeLink.h"
+            },
+            {
+                "outputName": "GCodeLink_$A_interface",
+                "templateFile": "GCodeLink_interface.h"
+            },
+            {
+                "outputName": "GCodeLink_$A_stubs",
+                "templateFile": "GCodeLink_stubs.c"
+            }
+        ]
+    },
+    "functionMapping": {
+        "entries": [
+            {
+                "functionName": "$A_init",
+                "memorySection": "",
+                "source": "modelInit"
+            },
+            {
+                "functionName": "$A_step",
+                "memorySection": "",
+                "source": "modelStep"
+            },
+            {
+                "memorySection": "",
+                "source": "otherFunc"
+            },
+            {
+                "memorySection": "",
+                "source": "internalVars"
+            }
+        ]
+    },
+    "gckontrolExt": {
+        "dataTypeMapping": {
+            "enabled": false,
+            "entries": [
+                {
+                    "codeName": "float64_T",
+                    "mappingName": "",
+                    "viewName": "double"
+                },
+                {
+                    "codeName": "float32_T",
+                    "mappingName": "",
+                    "viewName": "single"
+                },
+                {
+                    "codeName": "int8_T",
+                    "mappingName": "",
+                    "viewName": "int8"
+                },
+                {
+                    "codeName": "uint8_T",
+                    "mappingName": "",
+                    "viewName": "uint8"
+                },
+                {
+                    "codeName": "int16_T",
+                    "mappingName": "",
+                    "viewName": "int16"
+                },
+                {
+                    "codeName": "uint16_T",
+                    "mappingName": "",
+                    "viewName": "uint16"
+                },
+                {
+                    "codeName": "int32_T",
+                    "mappingName": "",
+                    "viewName": "int32"
+                },
+                {
+                    "codeName": "uint32_T",
+                    "mappingName": "",
+                    "viewName": "uint32"
+                },
+                {
+                    "codeName": "int64_T",
+                    "mappingName": "",
+                    "viewName": "int64"
+                },
+                {
+                    "codeName": "uint64_T",
+                    "mappingName": "",
+                    "viewName": "uint64"
+                },
+                {
+                    "codeName": "bool_T",
+                    "mappingName": "",
+                    "viewName": "bool"
+                }
+            ]
+        },
+        "enableSafeMode": false,
+        "formatVersion": 1
+    },
+    "general": {
+        "codeMode": "debug",
+        "codingStandard": "GJB8114",
+        "compiler": "gcc",
+        "constantSuffix": "none",
+        "enableC89": true,
+        "floatType": "double",
+        "getSetModuleCode": "callFunction",
+        "includeDirectories": [
+        ],
+        "removeZeroInitialization": false,
+        "roundingMode": "round",
+        "stateChartCodeMode": "standalone"
+    },
+    "hdl": {
+        "fpgaClockPeriod": null,
+        "generateVerilog": false,
+        "hdlTarget": "{0000}",
+        "multiplyImplementation": "default",
+        "optimization": "speed",
+        "trigonometricImplementation": "lut"
+    },
+    "macroDefinitions": [
+    ],
+    "simulation": {
+        "ignoreFixedPointCalculation": false,
+        "overflowDiagnostics": "ignore",
+        "overflowMode": "none"
+    }
+}

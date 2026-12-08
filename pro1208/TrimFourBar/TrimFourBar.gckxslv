@@ -1,0 +1,391 @@
+{
+    "baseSolver": {
+        "mode": "variable-step",
+        "variableStep": {
+            "absoluteTolerance": 1e-10,
+            "baumgarteAlpha": 5,
+            "baumgarteBeta": 5,
+            "baumgarteStep": 1e-05,
+            "maximumStepSize": 0.001,
+            "minimumStepSize": 1e-12,
+            "relativeTolerance": 1e-08,
+            "solverMode": "BDF",
+            "solverType": "DAE"
+        }
+    },
+    "gckontrolExt": {
+        "algebraicLoop": {
+            "diagIsError": false,
+            "loops": [
+                {
+                    "color": "#38b99e",
+                    "iterationCount": 500,
+                    "iterationVariables": [
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev1$JointForce.lam0"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev1$JointForce.lam1"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev1$JointForce.lam2"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev1$JointForce.lam3"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev1$JointForce.lam4"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev1$JointForce.lam5"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev1$JointResidual.lam0"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev1$JointResidual.lam1"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev1$JointResidual.lam2"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev1$JointResidual.lam3"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev1$JointResidual.lam4"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev1$JointResidual.lam5"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev4$JointForce.lam0"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev4$JointForce.lam1"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev4$JointForce.lam2"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev4$JointForce.lam3"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev4$JointForce.lam4"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev4$JointForce.lam5"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev4$JointResidual.lam0"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev4$JointResidual.lam1"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev4$JointResidual.lam2"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev4$JointResidual.lam3"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev4$JointResidual.lam4"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Rev4$JointResidual.lam5"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Sph2$JointForce.lam0"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Sph2$JointForce.lam1"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Sph2$JointForce.lam2"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Sph2$JointForce.lam3"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Sph2$JointForce.lam4"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Sph2$JointForce.lam5"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Sph2$JointResidual.lam0"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Sph2$JointResidual.lam1"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Sph2$JointResidual.lam2"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Sph2$JointResidual.lam3"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Sph2$JointResidual.lam4"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Sph2$JointResidual.lam5"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Uni3$JointForce.lam0"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Uni3$JointForce.lam1"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Uni3$JointForce.lam2"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Uni3$JointForce.lam3"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Uni3$JointForce.lam4"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Uni3$JointForce.lam5"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Uni3$JointResidual.lam0"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Uni3$JointResidual.lam1"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Uni3$JointResidual.lam2"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Uni3$JointResidual.lam3"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Uni3$JointResidual.lam4"
+                        },
+                        {
+                            "initialValue": "0",
+                            "maxValue": "inf",
+                            "minValue": "-inf",
+                            "name": "Uni3$JointResidual.lam5"
+                        }
+                    ],
+                    "loopIndex": 1,
+                    "solverTolerance": "1e-10"
+                }
+            ]
+        },
+        "cvodeBackup": {
+            "absTol": "1e-10",
+            "baumgarteAlpha": "5",
+            "baumgarteBeta": "5",
+            "baumgarteStepSize": "1e-5",
+            "dMaxStep": "0.001",
+            "dMinStep": "1e-12",
+            "relTol": "1e-08",
+            "solverMethod": 0,
+            "solverType": 1
+        },
+        "formatVersion": 1,
+        "projectTime": {
+            "beforeSimulationStartSystemTimeCheck": true,
+            "sampleTimeText": "0.002",
+            "simStartTime": "0",
+            "simStartTimeGD": "",
+            "simStartTimeGPST": "",
+            "simStartTimeJD": 0,
+            "simStartTimeMJD": 51544.5,
+            "simStepTimeText": "0.001",
+            "simTimeType": 0,
+            "systemTimeCheck": true,
+            "timeUnit": 0
+        },
+        "rootSolver": {
+            "continuousMethod": 2,
+            "dlkOperType": 0,
+            "isHaveEventInCvode": false,
+            "solverStep": 1,
+            "solverType": 1,
+            "stepList": "1",
+            "stepMultiple": "1",
+            "subEnableType": 0
+        },
+        "trimSettings": [
+            {
+                "iterVarQuote": [
+                ],
+                "iterationVar": [
+                    {
+                        "initialValue": "30.0",
+                        "iterVarId": "root$Rev1$phi0",
+                        "iterVarName": "Rev1.phi0",
+                        "maxValue": "360",
+                        "minValue": "-360",
+                        "subGuid": ""
+                    }
+                ],
+                "resiVarQuote": [
+                ],
+                "residualsVar": [
+                    {
+                        "func": "0",
+                        "resiVarId": "Rev4$JointResidual.res0",
+                        "resiVarName": "Rev4.res0",
+                        "subGuid": ""
+                    }
+                ],
+                "selectedVars": [
+                ],
+                "trimAttempts": 3,
+                "trimId": "{894f4348-8f88-4d7f-b07e-e4ceece9391e}",
+                "trimIsEnable": true,
+                "trimIsOneCalcul": true,
+                "trimIterations": 200,
+                "trimName": "CloseLoop"
+            }
+        ]
+    },
+    "sampleTime": 0.002,
+    "stopTime": 0.1,
+    "timeStep": 0.001
+}

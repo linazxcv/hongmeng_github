@@ -1,0 +1,650 @@
+{
+    "entries": {
+        "$root/model": {
+            "canvasSize": {
+                "height": 616,
+                "width": 1478
+            },
+            "gckontrolExt": {
+                "parameterExports": [
+                    {
+                        "desc": "刚体B相对于刚体A的初始姿态：滚转、俯仰、偏航",
+                        "fmuGuid": "",
+                        "fmuName": "GlobalParamFakeFMU",
+                        "ioType": 2,
+                        "ownerMetaId": "{2453ff7f-ba9a-455e-9a27-cac2887c0cdb}",
+                        "paramPosition": 1,
+                        "suffix": "1_3_0_1",
+                        "varDataType": 6,
+                        "varKey": "{2453ff7f-ba9a-455e-9a27-cac2887c0cdb}.GlobalParamFakeFMU.angles0.0_1",
+                        "varName": "angles0",
+                        "varPath": "root$Sph2$angles0[0][1]",
+                        "variability": 2
+                    },
+                    {
+                        "desc": "刚体B相对于刚体A的初始转角，按滚转、俯仰、偏航顺序（deg）",
+                        "fmuGuid": "",
+                        "fmuName": "GlobalParamFakeFMU",
+                        "ioType": 2,
+                        "ownerMetaId": "{6b9b91a1-4dde-468a-ab09-29638441d9d7}",
+                        "paramPosition": 1,
+                        "suffix": "1_3_0_1",
+                        "varDataType": 6,
+                        "varKey": "{6b9b91a1-4dde-468a-ab09-29638441d9d7}.GlobalParamFakeFMU.ang0.0_1",
+                        "varName": "ang0",
+                        "varPath": "root$Uni3$ang0[0][1]",
+                        "variability": 2
+                    }
+                ],
+                "projectGuid": "{e49fa71b-336c-4961-9f1e-cde1a7659641}",
+                "resultExport": {
+                    "csv": true,
+                    "dat": false,
+                    "directory": "",
+                    "fileName": "",
+                    "physical": true,
+                    "txt": false,
+                    "variables": [
+                    ]
+                }
+            },
+            "regions": [
+            ],
+            "view": {
+                "scale": 0.79,
+                "scrollX": 0,
+                "scrollY": 0
+            }
+        },
+        "$root/model/blocks/12a08837-16cd-456f-a0d5-fe26fcb363ed": {
+            "flip": "none",
+            "gckontrolExt": {
+                "bAutosar": false,
+                "backgroundColor": "FFFFFF",
+                "camp": "",
+                "category": "",
+                "descriptionEn": "Rigid body, 6 DOF",
+                "displayNameEn": "Body",
+                "imageName": "<svg viewBox=\"0 0 108 108\" xmlns=\"http://www.w3.org/2000/svg\" width=\"108\" height=\"108\" fill=\"none\">\n  <rect x=\"3\" y=\"3\" width=\"102\" height=\"102\" rx=\"8\" fill=\"none\" stroke=\"#9FDCDD\" stroke-width=\"3\"/>\n  <g transform=\"translate(54 54) scale(0.84) translate(-54 -54)\">\n    <path d=\"M54 12 L94 30 L54 48 L14 30 Z\" fill=\"#DDF3F3\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n    <path d=\"M14 30 L54 48 L54 96 L14 78 Z\" fill=\"#FFFFFF\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n    <path d=\"M94 30 L54 48 L54 96 L94 78 Z\" fill=\"#9FDCDD\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n    <circle cx=\"34\" cy=\"63\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#1F8A8C\" stroke-width=\"3\"/>\n    <path d=\"M34 54 A9 9 0 0 1 43 63 L34 63 Z\" fill=\"#1F8A8C\"/>\n    <path d=\"M34 72 A9 9 0 0 1 25 63 L34 63 Z\" fill=\"#1F8A8C\"/>\n  </g>\n</svg>",
+                "isRefrence": true,
+                "libMetaId": "{4b2f390d-ccbe-4dec-aa78-f9e7fdf1b4a9}",
+                "libName": "MBS",
+                "metaModelType": 2,
+                "metaType": "",
+                "moduleHorizonFlip": false,
+                "moduleRotation": 0,
+                "moduleSize": {
+                    "h": 144,
+                    "w": 144
+                },
+                "moduleVerticalFlip": false,
+                "note": "",
+                "realImagePath": "D:/GC_management/02_projects/GCK_PhysicalModeling/GCK_MultiBody/MBS_Claude/MBS_lib/icons",
+                "subsystemAttribute": {
+                    "bAutosar": false,
+                    "callerInLibName": "",
+                    "continuousMethod": 2,
+                    "dlkOperType": 1,
+                    "enableStateValue": 0,
+                    "funcName": "",
+                    "initialTriggerSignalState": 0,
+                    "isForIterator": false,
+                    "isHaveEventInCvode": false,
+                    "isVariant": false,
+                    "isWhileIterator": false,
+                    "keyword": "static",
+                    "location": "工程文件",
+                    "package": "内联",
+                    "resetTriggerEdgeType": 0,
+                    "reuseDataDict": false,
+                    "stepMultiple": "1",
+                    "stepTime": "0.01",
+                    "subEnableType": 0,
+                    "subSolverStep": 0,
+                    "subSolverType": 2,
+                    "triggerEdgeType": 0,
+                    "triggerIsFuncCall": false
+                }
+            },
+            "index": 0,
+            "showName": true
+        },
+        "$root/model/blocks/2453ff7f-ba9a-455e-9a27-cac2887c0cdb": {
+            "flip": "none",
+            "gckontrolExt": {
+                "bAutosar": false,
+                "backgroundColor": "FFFFFF",
+                "camp": "",
+                "category": "",
+                "descriptionEn": "Spherical joint (ball joint)",
+                "displayNameEn": "SphericalJoint",
+                "imageName": "<svg viewBox=\"0 0 108 108\" xmlns=\"http://www.w3.org/2000/svg\" width=\"108\" height=\"108\" fill=\"none\">\r\n  <g transform=\"translate(54 54) scale(0.84) translate(-54 -54)\">\r\n    <path d=\"M10 70 L36 70 L36 40 L10 40 Z\" fill=\"#DDF3F3\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\r\n    <path d=\"M36 42 L50 42 A20 20 0 0 0 50 82 L36 82\" fill=\"#DDF3F3\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\r\n    <line x1=\"62\" y1=\"54\" x2=\"96\" y2=\"20\" stroke=\"#2DADB0\" stroke-width=\"12\" stroke-linecap=\"round\"/>\r\n    <line x1=\"62\" y1=\"54\" x2=\"96\" y2=\"20\" stroke=\"#9FDCDD\" stroke-width=\"5\" stroke-linecap=\"round\"/>\r\n    <circle cx=\"58\" cy=\"62\" r=\"14\" fill=\"#9FDCDD\" stroke=\"#2DADB0\" stroke-width=\"4\"/>\r\n    <circle cx=\"58\" cy=\"62\" r=\"4\" fill=\"#1F8A8C\"/>\r\n    <path d=\"M66 96 A26 10 0 1 0 46 97\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/>\r\n    <path d=\"M38 97 L49 91 L49 103 Z\" fill=\"#333333\"/>\r\n  </g>\r\n</svg>\r\n",
+                "isRefrence": true,
+                "libMetaId": "{7d03d7ab-8dd6-414f-b569-84a5e7667563}",
+                "libName": "MBS",
+                "metaModelType": 2,
+                "metaType": "",
+                "moduleHorizonFlip": false,
+                "moduleRotation": 0,
+                "moduleSize": {
+                    "h": 120,
+                    "w": 120
+                },
+                "moduleVerticalFlip": false,
+                "note": "",
+                "realImagePath": "D:/GC_management/02_projects/GCK_PhysicalModeling/GCK_MultiBody/MBS_Claude/MBS_lib/icons",
+                "subsystemAttribute": {
+                    "bAutosar": false,
+                    "callerInLibName": "",
+                    "continuousMethod": 2,
+                    "dlkOperType": 1,
+                    "enableStateValue": 0,
+                    "funcName": "",
+                    "initialTriggerSignalState": 0,
+                    "isForIterator": false,
+                    "isHaveEventInCvode": false,
+                    "isVariant": false,
+                    "isWhileIterator": false,
+                    "keyword": "static",
+                    "location": "工程文件",
+                    "package": "内联",
+                    "resetTriggerEdgeType": 0,
+                    "reuseDataDict": false,
+                    "stepMultiple": "1",
+                    "stepTime": "0.01",
+                    "subEnableType": 0,
+                    "subSolverStep": 0,
+                    "subSolverType": 2,
+                    "triggerEdgeType": 0,
+                    "triggerIsFuncCall": false
+                }
+            },
+            "index": 0,
+            "showName": true
+        },
+        "$root/model/blocks/46ac2c96-72bf-4595-9fb2-06c78204a533": {
+            "flip": "none",
+            "gckontrolExt": {
+                "bAutosar": false,
+                "backgroundColor": "FFFFFF",
+                "camp": "",
+                "category": "",
+                "descriptionEn": "Revolute joint (1 rotation)",
+                "displayNameEn": "RevoluteJoint",
+                "imageName": "<svg viewBox=\"0 0 108 108\" xmlns=\"http://www.w3.org/2000/svg\" width=\"108\" height=\"108\" fill=\"none\">\r\n  <g transform=\"translate(54 54) scale(0.84) translate(-54 -54)\">\r\n    <path d=\"M10 62 L54 62 A13 13 0 0 0 54 36 L10 36 Z\" fill=\"#DDF3F3\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\r\n    <path d=\"M98 74 L54 74 A13 13 0 0 1 54 48 L98 48 Z\" fill=\"#9FDCDD\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\r\n    <circle cx=\"54\" cy=\"55\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#1F8A8C\" stroke-width=\"4\"/>\r\n    <circle cx=\"54\" cy=\"55\" r=\"3\" fill=\"#1F8A8C\"/>\r\n    <path d=\"M28 88 A30 22 0 0 0 80 88\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/>\r\n    <path d=\"M86 84 L76 80 L78 92 Z\" fill=\"#333333\"/>\r\n  </g>\r\n</svg>\r\n",
+                "isRefrence": true,
+                "libMetaId": "{e218b660-802e-4513-b413-c46c3c20cbba}",
+                "libName": "MBS",
+                "metaModelType": 2,
+                "metaType": "",
+                "moduleHorizonFlip": false,
+                "moduleRotation": 0,
+                "moduleSize": {
+                    "h": 120,
+                    "w": 120
+                },
+                "moduleVerticalFlip": false,
+                "note": "",
+                "realImagePath": "D:/GC_management/02_projects/GCK_PhysicalModeling/GCK_MultiBody/MBS_Claude/MBS_lib/icons",
+                "subsystemAttribute": {
+                    "bAutosar": false,
+                    "callerInLibName": "",
+                    "continuousMethod": 2,
+                    "dlkOperType": 1,
+                    "enableStateValue": 0,
+                    "funcName": "",
+                    "initialTriggerSignalState": 0,
+                    "isForIterator": false,
+                    "isHaveEventInCvode": false,
+                    "isVariant": false,
+                    "isWhileIterator": false,
+                    "keyword": "static",
+                    "location": "工程文件",
+                    "package": "内联",
+                    "resetTriggerEdgeType": 0,
+                    "reuseDataDict": false,
+                    "stepMultiple": "1",
+                    "stepTime": "0.01",
+                    "subEnableType": 0,
+                    "subSolverStep": 0,
+                    "subSolverType": 2,
+                    "triggerEdgeType": 0,
+                    "triggerIsFuncCall": false
+                }
+            },
+            "index": 0,
+            "showName": true
+        },
+        "$root/model/blocks/54548081-d519-469f-91fd-561a2c24329c": {
+            "flip": "none",
+            "gckontrolExt": {
+                "bAutosar": false,
+                "backgroundColor": "FFFFFF",
+                "camp": "",
+                "category": "",
+                "descriptionEn": "Rigid body, 6 DOF",
+                "displayNameEn": "Body",
+                "imageName": "<svg viewBox=\"0 0 108 108\" xmlns=\"http://www.w3.org/2000/svg\" width=\"108\" height=\"108\" fill=\"none\">\n  <rect x=\"3\" y=\"3\" width=\"102\" height=\"102\" rx=\"8\" fill=\"none\" stroke=\"#9FDCDD\" stroke-width=\"3\"/>\n  <g transform=\"translate(54 54) scale(0.84) translate(-54 -54)\">\n    <path d=\"M54 12 L94 30 L54 48 L14 30 Z\" fill=\"#DDF3F3\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n    <path d=\"M14 30 L54 48 L54 96 L14 78 Z\" fill=\"#FFFFFF\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n    <path d=\"M94 30 L54 48 L54 96 L94 78 Z\" fill=\"#9FDCDD\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n    <circle cx=\"34\" cy=\"63\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#1F8A8C\" stroke-width=\"3\"/>\n    <path d=\"M34 54 A9 9 0 0 1 43 63 L34 63 Z\" fill=\"#1F8A8C\"/>\n    <path d=\"M34 72 A9 9 0 0 1 25 63 L34 63 Z\" fill=\"#1F8A8C\"/>\n  </g>\n</svg>",
+                "isRefrence": true,
+                "libMetaId": "{4b2f390d-ccbe-4dec-aa78-f9e7fdf1b4a9}",
+                "libName": "MBS",
+                "metaModelType": 2,
+                "metaType": "",
+                "moduleHorizonFlip": false,
+                "moduleRotation": 0,
+                "moduleSize": {
+                    "h": 144,
+                    "w": 144
+                },
+                "moduleVerticalFlip": false,
+                "note": "",
+                "realImagePath": "D:/GC_management/02_projects/GCK_PhysicalModeling/GCK_MultiBody/MBS_Claude/MBS_lib/icons",
+                "subsystemAttribute": {
+                    "bAutosar": false,
+                    "callerInLibName": "",
+                    "continuousMethod": 2,
+                    "dlkOperType": 1,
+                    "enableStateValue": 0,
+                    "funcName": "",
+                    "initialTriggerSignalState": 0,
+                    "isForIterator": false,
+                    "isHaveEventInCvode": false,
+                    "isVariant": false,
+                    "isWhileIterator": false,
+                    "keyword": "static",
+                    "location": "工程文件",
+                    "package": "内联",
+                    "resetTriggerEdgeType": 0,
+                    "reuseDataDict": false,
+                    "stepMultiple": "1",
+                    "stepTime": "0.01",
+                    "subEnableType": 0,
+                    "subSolverStep": 0,
+                    "subSolverType": 2,
+                    "triggerEdgeType": 0,
+                    "triggerIsFuncCall": false
+                }
+            },
+            "index": 0,
+            "showName": true
+        },
+        "$root/model/blocks/6b9b91a1-4dde-468a-ab09-29638441d9d7": {
+            "flip": "none",
+            "gckontrolExt": {
+                "bAutosar": false,
+                "backgroundColor": "FFFFFF",
+                "camp": "",
+                "category": "",
+                "descriptionEn": "Implicit joint (IDA)",
+                "displayNameEn": "Joint",
+                "imageName": "<svg viewBox=\"0 0 108 108\" xmlns=\"http://www.w3.org/2000/svg\" width=\"108\" height=\"108\" fill=\"none\">\n  <g transform=\"translate(54 54) scale(0.84) translate(-54 -54)\">\n    <path d=\"M10 62 L54 62 A13 13 0 0 0 54 36 L10 36 Z\" fill=\"#DDF3F3\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n    <path d=\"M98 74 L54 74 A13 13 0 0 1 54 48 L98 48 Z\" fill=\"#9FDCDD\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n    <circle cx=\"54\" cy=\"55\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#1F8A8C\" stroke-width=\"4\"/>\n    <circle cx=\"54\" cy=\"55\" r=\"3\" fill=\"#1F8A8C\"/>\n    <path d=\"M28 88 A30 22 0 0 0 80 88\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n    <path d=\"M86 84 L76 80 L78 92 Z\" fill=\"#333333\"/>\n    <path d=\"M48 11 L61 29 M55 19.5 L47 29\" stroke=\"#1F8A8C\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </g>\n</svg>",
+                "isRefrence": true,
+                "libMetaId": "{ec81d51d-7a03-42da-a1db-093a29b95824}",
+                "libName": "MBS",
+                "metaModelType": 2,
+                "metaType": "",
+                "moduleHorizonFlip": false,
+                "moduleRotation": 0,
+                "moduleSize": {
+                    "h": 120,
+                    "w": 120
+                },
+                "moduleVerticalFlip": false,
+                "note": "",
+                "realImagePath": "D:/GC_management/02_projects/GCK_PhysicalModeling/GCK_MultiBody/MBS_Claude/MBS_lib/icons",
+                "subsystemAttribute": {
+                    "bAutosar": false,
+                    "callerInLibName": "",
+                    "continuousMethod": 2,
+                    "dlkOperType": 1,
+                    "enableStateValue": 0,
+                    "funcName": "",
+                    "initialTriggerSignalState": 0,
+                    "isForIterator": false,
+                    "isHaveEventInCvode": false,
+                    "isVariant": false,
+                    "isWhileIterator": false,
+                    "keyword": "static",
+                    "location": "工程文件",
+                    "package": "内联",
+                    "resetTriggerEdgeType": 0,
+                    "reuseDataDict": false,
+                    "stepMultiple": "1",
+                    "stepTime": "0.01",
+                    "subEnableType": 0,
+                    "subSolverStep": 0,
+                    "subSolverType": 2,
+                    "triggerEdgeType": 0,
+                    "triggerIsFuncCall": false
+                }
+            },
+            "index": 0,
+            "showName": true
+        },
+        "$root/model/blocks/b869a165-91d3-46ed-b43d-034d5ebc1a75": {
+            "flip": "none",
+            "gckontrolExt": {
+                "bAutosar": false,
+                "backgroundColor": "FFFFFF",
+                "camp": "",
+                "category": "",
+                "descriptionEn": "Rigid body, 6 DOF",
+                "displayNameEn": "Body",
+                "imageName": "<svg viewBox=\"0 0 108 108\" xmlns=\"http://www.w3.org/2000/svg\" width=\"108\" height=\"108\" fill=\"none\">\n  <rect x=\"3\" y=\"3\" width=\"102\" height=\"102\" rx=\"8\" fill=\"none\" stroke=\"#9FDCDD\" stroke-width=\"3\"/>\n  <g transform=\"translate(54 54) scale(0.84) translate(-54 -54)\">\n    <path d=\"M54 12 L94 30 L54 48 L14 30 Z\" fill=\"#DDF3F3\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n    <path d=\"M14 30 L54 48 L54 96 L14 78 Z\" fill=\"#FFFFFF\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n    <path d=\"M94 30 L54 48 L54 96 L94 78 Z\" fill=\"#9FDCDD\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n    <circle cx=\"34\" cy=\"63\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#1F8A8C\" stroke-width=\"3\"/>\n    <path d=\"M34 54 A9 9 0 0 1 43 63 L34 63 Z\" fill=\"#1F8A8C\"/>\n    <path d=\"M34 72 A9 9 0 0 1 25 63 L34 63 Z\" fill=\"#1F8A8C\"/>\n  </g>\n</svg>",
+                "isRefrence": true,
+                "libMetaId": "{4b2f390d-ccbe-4dec-aa78-f9e7fdf1b4a9}",
+                "libName": "MBS",
+                "metaModelType": 2,
+                "metaType": "",
+                "moduleHorizonFlip": false,
+                "moduleRotation": 0,
+                "moduleSize": {
+                    "h": 144,
+                    "w": 144
+                },
+                "moduleVerticalFlip": false,
+                "note": "",
+                "realImagePath": "D:/GC_management/02_projects/GCK_PhysicalModeling/GCK_MultiBody/MBS_Claude/MBS_lib/icons",
+                "subsystemAttribute": {
+                    "bAutosar": false,
+                    "callerInLibName": "",
+                    "continuousMethod": 2,
+                    "dlkOperType": 1,
+                    "enableStateValue": 0,
+                    "funcName": "",
+                    "initialTriggerSignalState": 0,
+                    "isForIterator": false,
+                    "isHaveEventInCvode": false,
+                    "isVariant": false,
+                    "isWhileIterator": false,
+                    "keyword": "static",
+                    "location": "工程文件",
+                    "package": "内联",
+                    "resetTriggerEdgeType": 0,
+                    "reuseDataDict": false,
+                    "stepMultiple": "1",
+                    "stepTime": "0.01",
+                    "subEnableType": 0,
+                    "subSolverStep": 0,
+                    "subSolverType": 2,
+                    "triggerEdgeType": 0,
+                    "triggerIsFuncCall": false
+                }
+            },
+            "index": 0,
+            "showName": true
+        },
+        "$root/model/blocks/c95c8f7f-9c82-4535-be8e-78a7b8e3e16f": {
+            "flip": "none",
+            "gckontrolExt": {
+                "bAutosar": false,
+                "backgroundColor": "FFFFFF",
+                "camp": "",
+                "category": "",
+                "descriptionEn": "Revolute joint (1 rotation)",
+                "displayNameEn": "RevoluteJoint",
+                "imageName": "<svg viewBox=\"0 0 108 108\" xmlns=\"http://www.w3.org/2000/svg\" width=\"108\" height=\"108\" fill=\"none\">\r\n  <g transform=\"translate(54 54) scale(0.84) translate(-54 -54)\">\r\n    <path d=\"M10 62 L54 62 A13 13 0 0 0 54 36 L10 36 Z\" fill=\"#DDF3F3\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\r\n    <path d=\"M98 74 L54 74 A13 13 0 0 1 54 48 L98 48 Z\" fill=\"#9FDCDD\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\r\n    <circle cx=\"54\" cy=\"55\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#1F8A8C\" stroke-width=\"4\"/>\r\n    <circle cx=\"54\" cy=\"55\" r=\"3\" fill=\"#1F8A8C\"/>\r\n    <path d=\"M28 88 A30 22 0 0 0 80 88\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/>\r\n    <path d=\"M86 84 L76 80 L78 92 Z\" fill=\"#333333\"/>\r\n  </g>\r\n</svg>\r\n",
+                "isRefrence": true,
+                "libMetaId": "{e218b660-802e-4513-b413-c46c3c20cbba}",
+                "libName": "MBS",
+                "metaModelType": 2,
+                "metaType": "",
+                "moduleHorizonFlip": false,
+                "moduleRotation": 0,
+                "moduleSize": {
+                    "h": 120,
+                    "w": 120
+                },
+                "moduleVerticalFlip": false,
+                "note": "",
+                "realImagePath": "D:/GC_management/02_projects/GCK_PhysicalModeling/GCK_MultiBody/MBS_Claude/MBS_lib/icons",
+                "subsystemAttribute": {
+                    "bAutosar": false,
+                    "callerInLibName": "",
+                    "continuousMethod": 2,
+                    "dlkOperType": 1,
+                    "enableStateValue": 0,
+                    "funcName": "",
+                    "initialTriggerSignalState": 0,
+                    "isForIterator": false,
+                    "isHaveEventInCvode": false,
+                    "isVariant": false,
+                    "isWhileIterator": false,
+                    "keyword": "static",
+                    "location": "工程文件",
+                    "package": "内联",
+                    "resetTriggerEdgeType": 0,
+                    "reuseDataDict": false,
+                    "stepMultiple": "1",
+                    "stepTime": "0.01",
+                    "subEnableType": 0,
+                    "subSolverStep": 0,
+                    "subSolverType": 2,
+                    "triggerEdgeType": 0,
+                    "triggerIsFuncCall": false
+                }
+            },
+            "index": 0,
+            "showName": true
+        },
+        "$root/model/blocks/daf645ae-25f3-434c-854c-bfb87b3b73e2": {
+            "flip": "none",
+            "gckontrolExt": {
+                "bAutosar": false,
+                "backgroundColor": "FFFFFF",
+                "camp": "",
+                "category": "",
+                "descriptionEn": "Fixed frame",
+                "displayNameEn": "Ground",
+                "imageName": "<svg viewBox=\"0 0 108 108\" xmlns=\"http://www.w3.org/2000/svg\" width=\"108\" height=\"108\" fill=\"none\">\n  <rect x=\"3\" y=\"3\" width=\"102\" height=\"102\" rx=\"8\" fill=\"none\" stroke=\"#9FDCDD\" stroke-width=\"3\"/>\n  <g transform=\"translate(54 54) scale(0.84) translate(-54 -54)\">\n    <line x1=\"10\" y1=\"70\" x2=\"98\" y2=\"70\" stroke=\"#2DADB0\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n    <line x1=\"20\" y1=\"74\" x2=\"11\" y2=\"88\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <line x1=\"36\" y1=\"74\" x2=\"27\" y2=\"88\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <line x1=\"52\" y1=\"74\" x2=\"43\" y2=\"88\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <line x1=\"68\" y1=\"74\" x2=\"59\" y2=\"88\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <line x1=\"84\" y1=\"74\" x2=\"75\" y2=\"88\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <line x1=\"54\" y1=\"62\" x2=\"54\" y2=\"24\" stroke=\"#1F8A8C\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <path d=\"M54 14 L48 26 L60 26 Z\" fill=\"#1F8A8C\"/>\n    <line x1=\"54\" y1=\"62\" x2=\"83.0\" y2=\"52.0\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <path d=\"M93.0 49.0 L81.0 45.0 L84.0 57.0 Z\" fill=\"#2DADB0\"/>\n    <line x1=\"54\" y1=\"62\" x2=\"31.6\" y2=\"49.6\" stroke=\"#2DADB0\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <path d=\"M22.6 43.6 L34.6 43.6 L28.6 53.6 Z\" fill=\"#2DADB0\"/>\n    <circle cx=\"54\" cy=\"62\" r=\"5\" fill=\"#FFFFFF\" stroke=\"#1F8A8C\" stroke-width=\"3\"/>\n  </g>\n</svg>",
+                "isRefrence": true,
+                "libMetaId": "{c21e0a7d-8e72-4594-8b33-0a423866be1d}",
+                "libName": "MBS",
+                "metaModelType": 2,
+                "metaType": "",
+                "moduleHorizonFlip": false,
+                "moduleRotation": 0,
+                "moduleSize": {
+                    "h": 124,
+                    "w": 124
+                },
+                "moduleVerticalFlip": false,
+                "note": "",
+                "realImagePath": "D:/GC_management/02_projects/GCK_PhysicalModeling/GCK_MultiBody/MBS_Claude/MBS_lib/icons",
+                "subsystemAttribute": {
+                    "bAutosar": false,
+                    "callerInLibName": "",
+                    "continuousMethod": 2,
+                    "dlkOperType": 1,
+                    "enableStateValue": 0,
+                    "funcName": "",
+                    "initialTriggerSignalState": 0,
+                    "isForIterator": false,
+                    "isHaveEventInCvode": false,
+                    "isVariant": false,
+                    "isWhileIterator": false,
+                    "keyword": "static",
+                    "location": "工程文件",
+                    "package": "内联",
+                    "resetTriggerEdgeType": 0,
+                    "reuseDataDict": false,
+                    "stepMultiple": "1",
+                    "stepTime": "0.01",
+                    "subEnableType": 0,
+                    "subSolverStep": 0,
+                    "subSolverType": 2,
+                    "triggerEdgeType": 0,
+                    "triggerIsFuncCall": false
+                }
+            },
+            "index": 0,
+            "showName": true
+        },
+        "$root/model/connections/{0c6d3dd2-7b08-490a-ad32-ba06217b876d}": {
+            "isEndFlowPort": true,
+            "isStartFlowPort": true,
+            "source": {
+                "connItemType": "meta",
+                "varId": "P"
+            },
+            "target": {
+                "connItemType": "meta",
+                "varId": "B"
+            }
+        },
+        "$root/model/connections/{1f019627-2984-45fa-b1be-2b51be96b943}": {
+            "source": {
+                "connItemType": "meta",
+                "varId": "init_out"
+            },
+            "target": {
+                "connItemType": "meta",
+                "varId": "init_in"
+            }
+        },
+        "$root/model/connections/{2430f543-7082-49cc-82c7-7e1c26da5b70}": {
+            "isEndFlowPort": true,
+            "isStartFlowPort": true,
+            "source": {
+                "connItemType": "meta",
+                "varId": "P"
+            },
+            "target": {
+                "connItemType": "meta",
+                "varId": "A"
+            }
+        },
+        "$root/model/connections/{298b8373-cda8-4fbb-802e-0d504d74fb19}": {
+            "source": {
+                "connItemType": "meta",
+                "varId": "init_out"
+            },
+            "target": {
+                "connItemType": "meta",
+                "varId": "init_in"
+            }
+        },
+        "$root/model/connections/{2cbde56b-24fe-498c-8ef8-ea493e39bc28}": {
+            "isEndFlowPort": true,
+            "isStartFlowPort": true,
+            "source": {
+                "connItemType": "meta",
+                "varId": "P"
+            },
+            "target": {
+                "connItemType": "meta",
+                "varId": "B"
+            }
+        },
+        "$root/model/connections/{34f7cf7a-a6ac-411a-bed8-eaa32d73250a}": {
+            "source": {
+                "connItemType": "meta",
+                "varId": "init_out"
+            },
+            "target": {
+                "connItemType": "meta",
+                "varId": "init_in"
+            }
+        },
+        "$root/model/connections/{57451b78-e407-450e-96c1-9ccdd495fe60}": {
+            "source": {
+                "connItemType": "meta",
+                "varId": "init_out"
+            },
+            "target": {
+                "connItemType": "meta",
+                "varId": "init_in"
+            }
+        },
+        "$root/model/connections/{6ffad4ec-2940-48d5-a579-bcfa9e67fe51}": {
+            "isEndFlowPort": true,
+            "isStartFlowPort": true,
+            "source": {
+                "connItemType": "meta",
+                "varId": "P"
+            },
+            "target": {
+                "connItemType": "meta",
+                "varId": "A"
+            }
+        },
+        "$root/model/connections/{77a942a2-93da-4eab-a8a4-2dd8ff4b1c31}": {
+            "isEndFlowPort": true,
+            "isStartFlowPort": true,
+            "source": {
+                "connItemType": "meta",
+                "varId": "P"
+            },
+            "target": {
+                "connItemType": "meta",
+                "varId": "B"
+            }
+        },
+        "$root/model/connections/{9820ecdf-8aac-455e-8f2a-598ed2b8f5f6}": {
+            "isEndFlowPort": true,
+            "isStartFlowPort": true,
+            "source": {
+                "connItemType": "meta",
+                "varId": "P"
+            },
+            "target": {
+                "connItemType": "meta",
+                "varId": "B"
+            }
+        },
+        "$root/model/connections/{9b871a9e-12dc-4994-ab6d-351dcf9f7442}": {
+            "source": {
+                "connItemType": "meta",
+                "varId": "init_out"
+            },
+            "target": {
+                "connItemType": "meta",
+                "varId": "init_in"
+            }
+        },
+        "$root/model/connections/{aa0581a0-6f35-4e09-b14c-5fa5ec46317c}": {
+            "isEndFlowPort": true,
+            "isStartFlowPort": true,
+            "source": {
+                "connItemType": "meta",
+                "varId": "P"
+            },
+            "target": {
+                "connItemType": "meta",
+                "varId": "A"
+            }
+        },
+        "$root/model/connections/{ae98a598-4f0b-4375-b0e9-b6fad146f1d7}": {
+            "source": {
+                "connItemType": "meta",
+                "varId": "init_out"
+            },
+            "target": {
+                "connItemType": "meta",
+                "varId": "init_in"
+            }
+        },
+        "$root/model/connections/{b10abf0d-a523-44b8-805b-fd417bacf4b8}": {
+            "source": {
+                "connItemType": "meta",
+                "varId": "init_out"
+            },
+            "target": {
+                "connItemType": "meta",
+                "varId": "init_in"
+            }
+        },
+        "$root/model/connections/{bd8287bc-6d37-45c8-9f50-02d9a2e3e69d}": {
+            "isEndFlowPort": true,
+            "isStartFlowPort": true,
+            "source": {
+                "connItemType": "meta",
+                "varId": "P"
+            },
+            "target": {
+                "connItemType": "meta",
+                "varId": "A"
+            }
+        }
+    }
+}
