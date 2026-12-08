@@ -1,0 +1,1233 @@
+{
+    "entries": {
+        "$root/model": {
+            "canvasSize": {
+                "height": 711,
+                "width": 1615
+            },
+            "gckontrolExt": {
+                "projectGuid": "{623ac907-36ac-4291-aaf0-adf393e18bdf}",
+                "resultExport": {
+                    "csv": true,
+                    "dat": false,
+                    "directory": "",
+                    "fileName": "",
+                    "physical": true,
+                    "txt": false,
+                    "variables": [
+                    ]
+                }
+            },
+            "regions": [
+            ],
+            "view": {
+                "scale": 1,
+                "scrollX": 0,
+                "scrollY": 0
+            }
+        },
+        "$root/model/blocks/9cea6477-57a0-420a-ac76-a83b9ff4e1f6": {
+            "flip": "none",
+            "index": 0,
+            "showName": true,
+            "subEnableType": 0,
+            "triggerIsFuncCall": false
+        },
+        "$root/model/blocks/9cea6477-57a0-420a-ac76-a83b9ff4e1f6/subsystem": {
+            "gckontrolExt": {
+                "bAutosar": false,
+                "backgroundColor": "FFFFFF",
+                "camp": "",
+                "category": "",
+                "descriptionEn": "",
+                "displayNameEn": "",
+                "metaModelType": 2,
+                "metaType": "",
+                "moduleHorizonFlip": false,
+                "moduleRotation": 0,
+                "moduleSize": {
+                    "h": 0,
+                    "w": 0
+                },
+                "moduleVerticalFlip": false,
+                "note": "",
+                "subsystemAttribute": {
+                    "bAutosar": false,
+                    "callerInLibName": "",
+                    "continuousMethod": 2,
+                    "dlkOperType": 0,
+                    "enableStateValue": 0,
+                    "funcName": "",
+                    "initialTriggerSignalState": 0,
+                    "isForIterator": false,
+                    "isHaveEventInCvode": false,
+                    "isVariant": false,
+                    "isWhileIterator": false,
+                    "keyword": "",
+                    "location": "工程文件",
+                    "package": "内联",
+                    "resetTriggerEdgeType": 0,
+                    "reuseDataDict": false,
+                    "stepMultiple": "1",
+                    "stepTime": "0.01",
+                    "subEnableType": 0,
+                    "subSolverStep": 0,
+                    "subSolverType": 2,
+                    "triggerEdgeType": 0,
+                    "triggerIsFuncCall": false
+                }
+            },
+            "regions": [
+            ]
+        },
+        "$root/model/blocks/9cea6477-57a0-420a-ac76-a83b9ff4e1f6/subsystem/blocks/2369b4b0-95f8-421d-8534-743165567555": {
+            "flip": "none",
+            "gckontrolExt": {
+                "dataDictName": "",
+                "interpolationName": "",
+                "interpolationSource": 2,
+                "isGlobalVar": false,
+                "isUseInterpolation": false,
+                "outType": -1,
+                "subsystemInterpolationName": "",
+                "variables": [
+                    {
+                        "causality": 1,
+                        "currentValue": "1",
+                        "gain": 0,
+                        "guid": "out1",
+                        "id": "0",
+                        "isGlobalVar": false,
+                        "matrixDataInfo": "[0]",
+                        "name": "out1",
+                        "operator": 1,
+                        "startValue": "1",
+                        "type": 0,
+                        "valueReference": 0
+                    },
+                    {
+                        "causality": 2,
+                        "currentValue": "-9",
+                        "description": "常量参数,控制常量输出值",
+                        "gain": 0,
+                        "globalParaStr": "-9",
+                        "guid": "ParamVal",
+                        "id": "0",
+                        "isGlobalVar": false,
+                        "matrixDataInfo": "[0]",
+                        "name": "ParamVal",
+                        "operator": 1,
+                        "startValue": "1",
+                        "type": 0,
+                        "valueReference": 0,
+                        "variability": 2
+                    },
+                    {
+                        "causality": 3,
+                        "currentValue": "[0]",
+                        "description": "常量矩阵参数,控制矩阵输出值",
+                        "gain": 0,
+                        "globalParaStr": "[0]",
+                        "guid": "para",
+                        "id": "0",
+                        "isGlobalVar": false,
+                        "matrixDataInfo": "[0]",
+                        "name": "para",
+                        "operator": 14,
+                        "startValue": "[0]",
+                        "type": 6,
+                        "valueReference": 0,
+                        "variability": 2
+                    }
+                ]
+            },
+            "index": 0,
+            "showName": true,
+            "signalAttr": {
+                "backwardType": false
+            }
+        },
+        "$root/model/blocks/9cea6477-57a0-420a-ac76-a83b9ff4e1f6/subsystem/connections/{72884fdd-abbe-410b-bc74-469baf78fa04}": {
+            "source": {
+                "connItemType": "fmu",
+                "gckontrolOrigPortName": "out1",
+                "varId": "out1"
+            },
+            "target": {
+                "connItemType": "fmu",
+                "varId": "in0"
+            }
+        },
+        "$root/model/blocks/9cea6477-57a0-420a-ac76-a83b9ff4e1f6/subsystem/ports/bbd13fe8-3f2e-48cd-b3b7-618a5e85645d": {
+            "gckontrolExt": {
+                "dataDictName": "",
+                "flip": "none",
+                "index": 0,
+                "interpolationName": "",
+                "interpolationSource": 2,
+                "isAutoSarOutBusType": "",
+                "isAutoSarOutCheck": 0,
+                "isAutoSarOutDimCol": 1,
+                "isAutoSarOutDimRow": 1,
+                "isAutoSarOutEnumType": "",
+                "isAutoSarOutType": -1,
+                "isGlobalVar": true,
+                "isUseInterpolation": false,
+                "orientation": "right",
+                "outType": -1,
+                "portPosition": "Right",
+                "showName": true,
+                "size": {
+                    "height": 32,
+                    "width": 32
+                },
+                "subsystemInterpolationName": "",
+                "variables": [
+                    {
+                        "causality": 0,
+                        "currentValue": "",
+                        "gain": 0,
+                        "guid": "in0",
+                        "id": "0",
+                        "initOutputValue": "",
+                        "isGlobalVar": true,
+                        "matrixDataInfo": "[0]",
+                        "name": "in0",
+                        "operator": 13,
+                        "startValue": "0",
+                        "type": 0,
+                        "valueReference": 0
+                    }
+                ]
+            },
+            "portName": "constant_out1",
+            "signalAttr": {
+                "backwardType": false
+            }
+        },
+        "$root/model/blocks/9cea6477-57a0-420a-ac76-a83b9ff4e1f6/subsystem/subsystemDict/parameters/Parameter_01": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "0",
+                "divideGroup": "Group_1",
+                "id": "0",
+                "outputMax": "127",
+                "outputMin": "-128",
+                "reallyDefaultValue": "0"
+            }
+        },
+        "$root/model/blocks/9cea6477-57a0-420a-ac76-a83b9ff4e1f6/subsystem/subsystemDict/parameters/Parameter_02": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "0",
+                "divideGroup": "Group_1",
+                "id": "0",
+                "outputMax": "127",
+                "outputMin": "-128",
+                "reallyDefaultValue": "0"
+            }
+        },
+        "$root/model/blocks/9cea6477-57a0-420a-ac76-a83b9ff4e1f6/subsystem/subsystemDict/parameters/Parameter_03": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "-10",
+                "divideGroup": "Group_1",
+                "id": "0",
+                "outputMax": "0",
+                "outputMin": "0",
+                "reallyDefaultValue": "-10"
+            }
+        },
+        "$root/model/blocks/9cea6477-57a0-420a-ac76-a83b9ff4e1f6/subsystem/subsystemDict/parameters/Parameter_04": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "-9",
+                "divideGroup": "Group_1",
+                "id": "0",
+                "outputMax": "0",
+                "outputMin": "0",
+                "reallyDefaultValue": "1"
+            }
+        },
+        "$root/model/blocks/9cea6477-57a0-420a-ac76-a83b9ff4e1f6/subsystem/subsystemDict/parameters/Parameter_05": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "0",
+                "divideGroup": "Group_1",
+                "id": "0",
+                "outputMax": "0",
+                "outputMin": "0"
+            }
+        },
+        "$root/model/blocks/9cea6477-57a0-420a-ac76-a83b9ff4e1f6/subsystem/subsystemDict/parameters/Parameter_06": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "0",
+                "divideGroup": "Group_1",
+                "id": "0",
+                "outputMax": "0",
+                "outputMin": "0"
+            }
+        },
+        "$root/model/blocks/9cea6477-57a0-420a-ac76-a83b9ff4e1f6/subsystem/subsystemDict/parameters/Parameter_07": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "0",
+                "divideGroup": "Group_1",
+                "id": "0",
+                "outputMax": "0",
+                "outputMin": "0"
+            }
+        },
+        "$root/model/blocks/9cea6477-57a0-420a-ac76-a83b9ff4e1f6/subsystem/subsystemDict/parameters/Parameter_08": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "0",
+                "divideGroup": "Group_2",
+                "id": "0",
+                "outputMax": "127",
+                "outputMin": "-128",
+                "reallyDefaultValue": "0"
+            }
+        },
+        "$root/model/blocks/9cea6477-57a0-420a-ac76-a83b9ff4e1f6/subsystem/subsystemDict/tables/Table_01": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "0",
+                "defaultTable": {
+                    "columns": [
+                        {
+                            "name": "x",
+                            "values": [
+                                "0,5,15,35,75"
+                            ]
+                        },
+                        {
+                            "name": "y",
+                            "values": [
+                                "0,10,45,70,75"
+                            ]
+                        }
+                    ],
+                    "kind": "oneDim"
+                },
+                "divideGroup": "Group_1",
+                "id": "0",
+                "outputMax": "0",
+                "outputMin": "0",
+                "reallyDefaultValue": "0",
+                "tableVars": [
+                    {
+                        "alias": "",
+                        "keys": 2,
+                        "name": "x",
+                        "sig": 0,
+                        "staticInit": true,
+                        "storeType": 0
+                    },
+                    {
+                        "alias": "",
+                        "keys": 2,
+                        "name": "y",
+                        "sig": 1,
+                        "staticInit": true,
+                        "storeType": 0
+                    }
+                ]
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9": {
+            "flip": "none",
+            "index": 0,
+            "showName": true,
+            "subEnableType": 0,
+            "triggerIsFuncCall": false
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem": {
+            "gckontrolExt": {
+                "bAutosar": false,
+                "backgroundColor": "FFFFFF",
+                "camp": "",
+                "category": "",
+                "descriptionEn": "",
+                "displayNameEn": "MaskTestSubsystem",
+                "metaModelType": 2,
+                "metaType": "",
+                "moduleHorizonFlip": false,
+                "moduleRotation": 0,
+                "moduleSize": {
+                    "h": 0,
+                    "w": 0
+                },
+                "moduleVerticalFlip": false,
+                "note": "",
+                "subsystemAttribute": {
+                    "bAutosar": false,
+                    "callerInLibName": "",
+                    "continuousMethod": 2,
+                    "dlkOperType": 0,
+                    "enableStateValue": 0,
+                    "funcName": "",
+                    "initialTriggerSignalState": 0,
+                    "isForIterator": false,
+                    "isHaveEventInCvode": false,
+                    "isVariant": false,
+                    "isWhileIterator": false,
+                    "keyword": "",
+                    "location": "工程文件",
+                    "package": "内联",
+                    "resetTriggerEdgeType": 0,
+                    "reuseDataDict": false,
+                    "stepMultiple": "1",
+                    "stepTime": "0.01",
+                    "subEnableType": 0,
+                    "subSolverStep": 0,
+                    "subSolverType": 2,
+                    "triggerEdgeType": 0,
+                    "triggerIsFuncCall": false
+                }
+            },
+            "regions": [
+            ]
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/blocks/07ba4ab2-7ad7-4b30-8d0c-e1572eb9ffb7": {
+            "flip": "none",
+            "gckontrolExt": {
+                "dataDictName": "",
+                "interpolationName": "",
+                "interpolationSource": 2,
+                "isGlobalVar": false,
+                "isUseInterpolation": false,
+                "outType": -1,
+                "portVariables": [
+                    {
+                        "description": "",
+                        "id": "{e5f542c5-8749-4fe8-80d7-8a6f371ed471}",
+                        "name": "signal_1",
+                        "physical": "无量纲",
+                        "type": "potential",
+                        "unit": "-"
+                    },
+                    {
+                        "description": "",
+                        "id": "{fe810930-611b-448b-b30d-ceb46bb6a5f6}",
+                        "name": "signal_2",
+                        "physical": "无量纲",
+                        "type": "flow",
+                        "unit": "-"
+                    }
+                ],
+                "subsystemInterpolationName": "",
+                "variables": [
+                    {
+                        "causality": 1,
+                        "currentValue": "",
+                        "gain": 0,
+                        "guid": "{fe810930-611b-448b-b30d-ceb46bb6a5f6}",
+                        "id": "8",
+                        "isGlobalVar": false,
+                        "matrixDataInfo": "[0]",
+                        "name": "signal_2",
+                        "operator": 14,
+                        "startValue": "0",
+                        "type": 0,
+                        "valueReference": 0
+                    }
+                ]
+            },
+            "index": 0,
+            "showName": true,
+            "signalAttr": {
+                "backwardType": false
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/blocks/11afe300-d9ca-4048-9def-0c9c97aba242": {
+            "flip": "none",
+            "gckontrolExt": {
+                "dataDictName": "",
+                "interpolationName": "",
+                "interpolationSource": 2,
+                "isGlobalVar": false,
+                "isUseInterpolation": false,
+                "outType": -1,
+                "portVariables": [
+                    {
+                        "description": "",
+                        "id": "{2add437d-9204-4b17-9b1d-21b7c010d022}",
+                        "name": "signal_1",
+                        "physical": "无量纲",
+                        "type": "potential",
+                        "unit": "-"
+                    },
+                    {
+                        "description": "",
+                        "id": "{649d24df-96de-4f7e-bede-c75acb682a99}",
+                        "name": "signal_2",
+                        "physical": "无量纲",
+                        "type": "flow",
+                        "unit": "-"
+                    }
+                ],
+                "subsystemInterpolationName": "",
+                "variables": [
+                    {
+                        "causality": 0,
+                        "currentValue": "",
+                        "gain": 0,
+                        "guid": "{649d24df-96de-4f7e-bede-c75acb682a99}",
+                        "id": "4",
+                        "isGlobalVar": false,
+                        "matrixDataInfo": "[0]",
+                        "name": "signal_2",
+                        "operator": 13,
+                        "startValue": "0",
+                        "type": 0,
+                        "valueReference": 0
+                    }
+                ]
+            },
+            "index": 0,
+            "showName": true,
+            "signalAttr": {
+                "backwardType": false
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/blocks/225847f3-18f7-43c0-acd4-6765cbbb22e8": {
+            "flip": "none",
+            "gckontrolExt": {
+                "dataDictName": "",
+                "interpolationName": "",
+                "interpolationSource": 2,
+                "isGlobalVar": false,
+                "isUseInterpolation": false,
+                "outType": -1,
+                "portVariables": [
+                    {
+                        "description": "",
+                        "id": "{784ad1f7-7bda-4826-94da-f53dd55a807c}",
+                        "name": "signal_1",
+                        "physical": "无量纲",
+                        "type": "potential",
+                        "unit": "-"
+                    },
+                    {
+                        "description": "",
+                        "id": "{2aa71ff1-996a-470e-b177-40183f949257}",
+                        "name": "signal_2",
+                        "physical": "无量纲",
+                        "type": "flow",
+                        "unit": "-"
+                    }
+                ],
+                "subsystemInterpolationName": "",
+                "variables": [
+                    {
+                        "causality": 0,
+                        "currentValue": "",
+                        "gain": 0,
+                        "guid": "{2aa71ff1-996a-470e-b177-40183f949257}",
+                        "id": "6",
+                        "isGlobalVar": false,
+                        "matrixDataInfo": "[0]",
+                        "name": "signal_2",
+                        "operator": 13,
+                        "startValue": "0",
+                        "type": 0,
+                        "valueReference": 0
+                    }
+                ]
+            },
+            "index": 0,
+            "showName": true,
+            "signalAttr": {
+                "backwardType": false
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/blocks/26f94b28-cbca-43a2-83ab-07911217222a": {
+            "flip": "none",
+            "gckontrolExt": {
+                "dataDictName": "",
+                "interpolationName": "",
+                "interpolationSource": 2,
+                "isGlobalVar": false,
+                "isUseInterpolation": false,
+                "outType": -1,
+                "portVariables": [
+                    {
+                        "description": "",
+                        "id": "{e5f542c5-8749-4fe8-80d7-8a6f371ed471}",
+                        "name": "signal_1",
+                        "physical": "无量纲",
+                        "type": "potential",
+                        "unit": "-"
+                    },
+                    {
+                        "description": "",
+                        "id": "{fe810930-611b-448b-b30d-ceb46bb6a5f6}",
+                        "name": "signal_2",
+                        "physical": "无量纲",
+                        "type": "flow",
+                        "unit": "-"
+                    }
+                ],
+                "subsystemInterpolationName": "",
+                "variables": [
+                    {
+                        "causality": 0,
+                        "currentValue": "",
+                        "gain": 0,
+                        "guid": "{e5f542c5-8749-4fe8-80d7-8a6f371ed471}",
+                        "id": "9",
+                        "isGlobalVar": false,
+                        "matrixDataInfo": "[0]",
+                        "name": "signal_1",
+                        "operator": 13,
+                        "startValue": "0",
+                        "type": 0,
+                        "valueReference": 0
+                    }
+                ]
+            },
+            "index": 0,
+            "showName": true,
+            "signalAttr": {
+                "backwardType": false
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/blocks/3f9afb1e-07d2-4903-b925-27967d8576fc": {
+            "flip": "none",
+            "gckontrolExt": {
+                "dataDictName": "",
+                "interpolationName": "",
+                "interpolationSource": 2,
+                "isGlobalVar": false,
+                "isUseInterpolation": false,
+                "outType": -1,
+                "portVariables": [
+                    {
+                        "description": "",
+                        "id": "{784ad1f7-7bda-4826-94da-f53dd55a807c}",
+                        "name": "signal_1",
+                        "physical": "无量纲",
+                        "type": "potential",
+                        "unit": "-"
+                    },
+                    {
+                        "description": "",
+                        "id": "{2aa71ff1-996a-470e-b177-40183f949257}",
+                        "name": "signal_2",
+                        "physical": "无量纲",
+                        "type": "flow",
+                        "unit": "-"
+                    }
+                ],
+                "subsystemInterpolationName": "",
+                "variables": [
+                    {
+                        "causality": 1,
+                        "currentValue": "",
+                        "gain": 0,
+                        "guid": "{784ad1f7-7bda-4826-94da-f53dd55a807c}",
+                        "id": "7",
+                        "isGlobalVar": false,
+                        "matrixDataInfo": "[0]",
+                        "name": "signal_1",
+                        "operator": 14,
+                        "startValue": "0",
+                        "type": 0,
+                        "valueReference": 0
+                    }
+                ]
+            },
+            "index": 0,
+            "showName": true,
+            "signalAttr": {
+                "backwardType": false
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/blocks/a3507f7c-4518-4a0a-b881-87f1f0fc03cc": {
+            "flip": "none",
+            "gckontrolExt": {
+                "dataDictName": "",
+                "interpolationName": "",
+                "interpolationSource": 2,
+                "isGlobalVar": false,
+                "isUseInterpolation": false,
+                "outType": -1,
+                "portVariables": [
+                    {
+                        "description": "",
+                        "id": "{2add437d-9204-4b17-9b1d-21b7c010d022}",
+                        "name": "signal_1",
+                        "physical": "无量纲",
+                        "type": "potential",
+                        "unit": "-"
+                    },
+                    {
+                        "description": "",
+                        "id": "{649d24df-96de-4f7e-bede-c75acb682a99}",
+                        "name": "signal_2",
+                        "physical": "无量纲",
+                        "type": "flow",
+                        "unit": "-"
+                    }
+                ],
+                "subsystemInterpolationName": "",
+                "variables": [
+                    {
+                        "causality": 1,
+                        "currentValue": "",
+                        "gain": 0,
+                        "guid": "{2add437d-9204-4b17-9b1d-21b7c010d022}",
+                        "id": "5",
+                        "isGlobalVar": false,
+                        "matrixDataInfo": "[0]",
+                        "name": "signal_1",
+                        "operator": 14,
+                        "startValue": "0",
+                        "type": 0,
+                        "valueReference": 0
+                    }
+                ]
+            },
+            "index": 0,
+            "showName": true,
+            "signalAttr": {
+                "backwardType": false
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/blocks/abcc94d5-d786-4818-b90c-8c6049049914": {
+            "flip": "none",
+            "gckontrolExt": {
+                "dataDictName": "",
+                "interpolationName": "",
+                "interpolationSource": 2,
+                "isGlobalVar": false,
+                "isUseInterpolation": false,
+                "outType": -1,
+                "subsystemInterpolationName": "",
+                "variables": [
+                    {
+                        "causality": 1,
+                        "currentValue": "1",
+                        "gain": 0,
+                        "guid": "out1",
+                        "id": "3",
+                        "isGlobalVar": false,
+                        "matrixDataInfo": "[0]",
+                        "name": "out1",
+                        "operator": 1,
+                        "startValue": "1",
+                        "type": 0,
+                        "valueReference": 0
+                    },
+                    {
+                        "causality": 2,
+                        "currentValue": "5",
+                        "description": "常量参数,控制常量输出值",
+                        "gain": 0,
+                        "globalParaStr": "5",
+                        "guid": "ParamVal",
+                        "id": "0",
+                        "isGlobalVar": false,
+                        "matrixDataInfo": "[0]",
+                        "name": "ParamVal",
+                        "operator": 1,
+                        "startValue": "1",
+                        "type": 0,
+                        "valueReference": 0,
+                        "variability": 2
+                    },
+                    {
+                        "causality": 3,
+                        "currentValue": "[0]",
+                        "description": "常量矩阵参数,控制矩阵输出值",
+                        "gain": 0,
+                        "globalParaStr": "[0]",
+                        "guid": "para",
+                        "id": "0",
+                        "isGlobalVar": false,
+                        "matrixDataInfo": "[0]",
+                        "name": "para",
+                        "operator": 14,
+                        "startValue": "[0]",
+                        "type": 6,
+                        "valueReference": 0,
+                        "variability": 2
+                    }
+                ]
+            },
+            "index": 0,
+            "showName": true,
+            "signalAttr": {
+                "backwardType": false
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/blocks/f7255ec6-4e1e-4d32-b07d-a5a0dc480a7a": {
+            "flip": "none",
+            "gckontrolExt": {
+                "dataDictName": "",
+                "interpolationName": "",
+                "interpolationSource": 2,
+                "isGlobalVar": false,
+                "isUseInterpolation": false,
+                "outType": -1,
+                "portVariables": [
+                    {
+                        "description": "",
+                        "id": "{3eab4293-4ee6-42d5-82b8-e1e05c4ab371}",
+                        "name": "signal_1",
+                        "physical": "无量纲",
+                        "type": "potential",
+                        "unit": "-"
+                    },
+                    {
+                        "description": "",
+                        "id": "{4da8f1c6-9e30-4a86-b3b3-b5461ecd7832}",
+                        "name": "signal_2",
+                        "physical": "无量纲",
+                        "type": "flow",
+                        "unit": "-"
+                    }
+                ],
+                "subsystemInterpolationName": "",
+                "variables": [
+                    {
+                        "causality": 1,
+                        "currentValue": "",
+                        "gain": 0,
+                        "guid": "{4da8f1c6-9e30-4a86-b3b3-b5461ecd7832}",
+                        "id": "10",
+                        "isGlobalVar": false,
+                        "matrixDataInfo": "[0]",
+                        "name": "signal_2",
+                        "operator": 14,
+                        "startValue": "0",
+                        "type": 0,
+                        "valueReference": 0
+                    }
+                ]
+            },
+            "index": 0,
+            "showName": true,
+            "signalAttr": {
+                "backwardType": false
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/blocks/fdcd1343-7923-4542-858a-7746ea9ec4ad": {
+            "flip": "none",
+            "gckontrolExt": {
+                "dataDictName": "",
+                "interpolationName": "",
+                "interpolationSource": 2,
+                "isGlobalVar": false,
+                "isUseInterpolation": false,
+                "outType": -1,
+                "portVariables": [
+                    {
+                        "description": "",
+                        "id": "{3eab4293-4ee6-42d5-82b8-e1e05c4ab371}",
+                        "name": "signal_1",
+                        "physical": "无量纲",
+                        "type": "potential",
+                        "unit": "-"
+                    },
+                    {
+                        "description": "",
+                        "id": "{4da8f1c6-9e30-4a86-b3b3-b5461ecd7832}",
+                        "name": "signal_2",
+                        "physical": "无量纲",
+                        "type": "flow",
+                        "unit": "-"
+                    }
+                ],
+                "subsystemInterpolationName": "",
+                "variables": [
+                    {
+                        "causality": 0,
+                        "currentValue": "",
+                        "gain": 0,
+                        "guid": "{3eab4293-4ee6-42d5-82b8-e1e05c4ab371}",
+                        "id": "11",
+                        "isGlobalVar": false,
+                        "matrixDataInfo": "[0]",
+                        "name": "signal_1",
+                        "operator": 13,
+                        "startValue": "0",
+                        "type": 0,
+                        "valueReference": 0
+                    }
+                ]
+            },
+            "index": 0,
+            "showName": true,
+            "signalAttr": {
+                "backwardType": false
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/connections/{1ac7dc18-5a99-47b2-b099-da9f124c9d64}": {
+            "source": {
+                "connItemType": "fmu",
+                "gckontrolOrigPortName": "out1",
+                "varId": "out1"
+            },
+            "target": {
+                "connItemType": "fmu",
+                "varId": "in0"
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/ports/1225d468-2060-495b-be48-64e438068983": {
+            "gckontrolExt": {
+                "dataDictName": "",
+                "flip": "none",
+                "index": 0,
+                "interpolationName": "",
+                "interpolationSource": 2,
+                "isGlobalVar": true,
+                "isUseInterpolation": false,
+                "orientation": "right",
+                "outType": -1,
+                "portPosition": "Right",
+                "showName": true,
+                "size": {
+                    "height": 32,
+                    "width": 32
+                },
+                "subsystemInterpolationName": "",
+                "variables": [
+                    {
+                        "aliasName": "In",
+                        "causality": 1,
+                        "currentValue": "0",
+                        "gain": 0,
+                        "guid": "out0",
+                        "id": "0",
+                        "isGlobalVar": true,
+                        "matrixDataInfo": "[1,1]",
+                        "name": "out0",
+                        "operator": 14,
+                        "startValue": "0",
+                        "type": 0,
+                        "valueReference": 0
+                    }
+                ]
+            },
+            "portName": "In",
+            "signalAttr": {
+                "backwardType": false
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/ports/dce3adec-34af-4f3c-9515-302906c51366": {
+            "gckontrolExt": {
+                "dataDictName": "",
+                "flip": "none",
+                "index": 0,
+                "interpolationName": "",
+                "interpolationSource": 2,
+                "isAutoSarOutBusType": "",
+                "isAutoSarOutCheck": 0,
+                "isAutoSarOutDimCol": 1,
+                "isAutoSarOutDimRow": 1,
+                "isAutoSarOutEnumType": "",
+                "isAutoSarOutType": -1,
+                "isGlobalVar": true,
+                "isUseInterpolation": false,
+                "orientation": "right",
+                "outType": -1,
+                "portPosition": "Right",
+                "showName": true,
+                "size": {
+                    "height": 32,
+                    "width": 32
+                },
+                "subsystemInterpolationName": "",
+                "variables": [
+                    {
+                        "aliasName": "Out",
+                        "causality": 0,
+                        "currentValue": "",
+                        "gain": 0,
+                        "guid": "in0",
+                        "id": "0",
+                        "initOutputValue": "",
+                        "isGlobalVar": true,
+                        "matrixDataInfo": "[0]",
+                        "name": "in0",
+                        "operator": 13,
+                        "startValue": "0",
+                        "type": 0,
+                        "valueReference": 0
+                    }
+                ]
+            },
+            "portName": "Out",
+            "signalAttr": {
+                "backwardType": false
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/ports/fba35dd2-ff04-4e68-9283-611301953c38": {
+            "gckontrolExt": {
+                "dataDictName": "",
+                "flip": "none",
+                "index": 0,
+                "interpolationName": "",
+                "interpolationSource": 2,
+                "isAutoSarOutBusType": "",
+                "isAutoSarOutCheck": 0,
+                "isAutoSarOutDimCol": 1,
+                "isAutoSarOutDimRow": 1,
+                "isAutoSarOutEnumType": "",
+                "isAutoSarOutType": -1,
+                "isGlobalVar": true,
+                "isUseInterpolation": false,
+                "orientation": "right",
+                "outType": -1,
+                "portPosition": "Right",
+                "showName": true,
+                "size": {
+                    "height": 32,
+                    "width": 32
+                },
+                "subsystemInterpolationName": "",
+                "variables": [
+                    {
+                        "aliasName": "MaskTestConstant_out1",
+                        "causality": 0,
+                        "currentValue": "",
+                        "gain": 0,
+                        "guid": "in0",
+                        "id": "0",
+                        "initOutputValue": "",
+                        "isGlobalVar": true,
+                        "matrixDataInfo": "[0]",
+                        "name": "in0",
+                        "operator": 13,
+                        "startValue": "0",
+                        "type": 0,
+                        "valueReference": 0
+                    }
+                ]
+            },
+            "portName": "MaskTestConstant_out1",
+            "signalAttr": {
+                "backwardType": false
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/subsystemDict/parameters/Parameter_00": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "0",
+                "divideGroup": "Group_1",
+                "id": "0",
+                "reallyDefaultValue": "0"
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/subsystemDict/parameters/Parameter_01": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "0",
+                "divideGroup": "Group_1",
+                "id": "0",
+                "reallyDefaultValue": "0",
+                "varAliasName": "\u0000"
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/subsystemDict/parameters/Parameter_02": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "0",
+                "divideGroup": "Group_2",
+                "id": "0",
+                "varAliasName": "\u0000"
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/subsystemDict/parameters/Parameter_03": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "5",
+                "divideGroup": "Group_1",
+                "id": "0",
+                "reallyDefaultValue": "0",
+                "varAliasName": "\u0000"
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/subsystemDict/parameters/Parameter_05": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "0",
+                "divideGroup": "Group_1",
+                "id": "0",
+                "reallyDefaultValue": "0"
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/subsystemDict/parameters/Parameter_06": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "0",
+                "divideGroup": "Group_2",
+                "id": "0",
+                "reallyDefaultValue": "0"
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/subsystemDict/parameters/Parameter_07": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "0",
+                "divideGroup": "Group_2",
+                "id": "0"
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/subsystemDict/parameters/Parameter_08": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "0",
+                "divideGroup": "Group_1",
+                "id": "0"
+            }
+        },
+        "$root/model/blocks/c2a80e61-5b2c-4024-98e1-89166924e2e9/subsystem/subsystemDict/tables/Table_01": {
+            "gckontrolExt": {
+                "codeGen": {
+                    "includeToHeader": true,
+                    "keywords": 0,
+                    "sharingMode": false,
+                    "staticInit": false,
+                    "storageType": "Exported"
+                },
+                "currentValue": "0",
+                "defaultTable": {
+                    "columns": [
+                        {
+                            "name": "t",
+                            "values": [
+                                "0,1,1.01,3,3.01,5,5.01,10"
+                            ]
+                        },
+                        {
+                            "name": "y",
+                            "values": [
+                                "0,0,-0.5,-0.01,0.01,0.01,0,0"
+                            ]
+                        }
+                    ],
+                    "kind": "oneDim"
+                },
+                "divideGroup": "Group_1",
+                "id": "0",
+                "tableVars": [
+                    {
+                        "alias": "",
+                        "keys": 2,
+                        "name": "y",
+                        "sig": 1,
+                        "staticInit": false,
+                        "storeType": 0
+                    }
+                ],
+                "varAliasName": "\u0000"
+            }
+        }
+    }
+}

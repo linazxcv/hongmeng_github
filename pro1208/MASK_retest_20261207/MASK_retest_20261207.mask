@@ -1,0 +1,477 @@
+{
+    "formatVersion": 1,
+    "ownerKind": "Project",
+    "subsystems": {
+        "Subsystem:9cea6477-57a0-420a-ac76-a83b9ff4e1f6": {
+            "callbacks": [
+            ],
+            "constraints": [
+                {
+                    "kind": "Param",
+                    "message": "Parameter_04的值不在约束范围内",
+                    "name": "Constrain_Parameter_04",
+                    "parameter": "Parameter_04",
+                    "ranges": [
+                        {
+                            "leftBoundary": "Open",
+                            "max": "-5",
+                            "min": "-10",
+                            "rightBoundary": "Closed"
+                        },
+                        {
+                            "leftBoundary": "Closed",
+                            "max": "1",
+                            "min": "-1",
+                            "rightBoundary": "Closed"
+                        },
+                        {
+                            "leftBoundary": "Closed",
+                            "max": "10",
+                            "min": "5",
+                            "rightBoundary": "Closed"
+                        }
+                    ]
+                },
+                {
+                    "kind": "Cross",
+                    "left": "Parameter_03",
+                    "message": "Parameter_03应小于等于Parameter_04",
+                    "name": "Cross_01",
+                    "operator": "<=",
+                    "right": "Parameter_04"
+                }
+            ],
+            "doc": {
+                "description": "",
+                "detailUrl": "",
+                "moduleCategory": "",
+                "moduleEnName": "",
+                "moduleName": "",
+                "note": ""
+            },
+            "doubleClick": {
+                "enterInternal": true,
+                "propertySetting": false
+            },
+            "help": {
+                "markdown": "",
+                "summary": ""
+            },
+            "iconElements": [
+                {
+                    "autoFit": true,
+                    "enabled": true,
+                    "flip": "None",
+                    "fontSize": 9,
+                    "name": "Picture_01",
+                    "rotate": "None",
+                    "scale": 1,
+                    "source": "BaseIcon",
+                    "type": "Image",
+                    "visible": true,
+                    "x": 50,
+                    "y": 50
+                }
+            ],
+            "iconStyle": {
+                "frameVisible": true,
+                "height": 60,
+                "width": 60
+            },
+            "initialization": {
+                "scripts": [
+                ]
+            },
+            "parameterControls": [
+                {
+                    "newLine": true,
+                    "options": [
+                        "D",
+                        "E",
+                        "F"
+                    ],
+                    "parameter": "Parameter_02",
+                    "promptPosition": "Left",
+                    "promptSource": "ParamName",
+                    "type": "ComboBox",
+                    "visible": true
+                },
+                {
+                    "newLine": true,
+                    "parameter": "Parameter_03",
+                    "promptPosition": "Left",
+                    "promptSource": "ParamName",
+                    "type": "Edit",
+                    "visible": true
+                },
+                {
+                    "newLine": true,
+                    "parameter": "Parameter_04",
+                    "promotion": {
+                        "display": {
+                            "source": "Automatic"
+                        },
+                        "target": {
+                            "modulePath": [
+                                "2369b4b0-95f8-421d-8534-743165567555"
+                            ],
+                            "parameter": "ParamVal"
+                        }
+                    },
+                    "promptPosition": "Left",
+                    "promptSource": "ParamName",
+                    "type": "Promote",
+                    "visible": true
+                },
+                {
+                    "newLine": true,
+                    "parameter": "Parameter_05",
+                    "promptPosition": "Left",
+                    "promptSource": "None",
+                    "type": "Label",
+                    "visible": true
+                },
+                {
+                    "newLine": true,
+                    "options": [
+                        "A",
+                        "B",
+                        "C"
+                    ],
+                    "parameter": "Parameter_01",
+                    "promptPosition": "Left",
+                    "promptSource": "ParamName",
+                    "type": "RadioGroup",
+                    "visible": true
+                },
+                {
+                    "newLine": true,
+                    "parameter": "Parameter_06",
+                    "promptPosition": "Left",
+                    "promptSource": "Desc",
+                    "type": "Image",
+                    "visible": true
+                },
+                {
+                    "buttonScale": 0.1,
+                    "newLine": true,
+                    "parameter": "Parameter_07",
+                    "promptPosition": "Left",
+                    "promptSource": "ParamName",
+                    "type": "Button",
+                    "visible": true
+                },
+                {
+                    "buttonScale": 0.1,
+                    "newLine": true,
+                    "parameter": "Table_01",
+                    "promptPosition": "Right",
+                    "promptSource": "ParamName",
+                    "type": "Button",
+                    "visible": true
+                },
+                {
+                    "newLine": true,
+                    "options": [
+                        "D",
+                        "E",
+                        "F"
+                    ],
+                    "parameter": "Parameter_08",
+                    "promptPosition": "Left",
+                    "promptSource": "ParamName",
+                    "type": "RadioGroup",
+                    "visible": true
+                }
+            ],
+            "portLayouts": [
+                {
+                    "description": "",
+                    "order": 1,
+                    "port": {
+                        "kind": "Bound",
+                        "modulePath": [
+                            "bbd13fe8-3f2e-48cd-b3b7-618a5e85645d"
+                        ],
+                        "portKey": "in0"
+                    },
+                    "position": "Right",
+                    "visible": true
+                }
+            ]
+        },
+        "Subsystem:c2a80e61-5b2c-4024-98e1-89166924e2e9": {
+            "callbacks": [
+                {
+                    "actions": [
+                        {
+                            "field": "SelectOption",
+                            "target": {
+                                "kind": "Param",
+                                "parameter": "Parameter_01"
+                            },
+                            "value": "B"
+                        }
+                    ],
+                    "condition": {
+                        "field": "Value",
+                        "parameter": "Parameter_03",
+                        "value": "5"
+                    },
+                    "name": "Parameter_03"
+                }
+            ],
+            "constraints": [
+            ],
+            "doc": {
+                "description": "",
+                "detailUrl": "",
+                "moduleCategory": "",
+                "moduleEnName": "",
+                "moduleName": "",
+                "note": ""
+            },
+            "doubleClick": {
+                "enterInternal": true,
+                "propertySetting": false
+            },
+            "help": {
+                "markdown": "",
+                "summary": ""
+            },
+            "iconElements": [
+                {
+                    "autoFit": true,
+                    "enabled": true,
+                    "flip": "None",
+                    "fontSize": 9,
+                    "name": "Picture_01",
+                    "rotate": "None",
+                    "scale": 1,
+                    "source": "BaseIcon",
+                    "type": "Image",
+                    "visible": true,
+                    "x": 50,
+                    "y": 50
+                },
+                {
+                    "autoFit": true,
+                    "enabled": true,
+                    "flip": "None",
+                    "fontSize": 9,
+                    "name": "Text_01",
+                    "rotate": "None",
+                    "scale": 1,
+                    "text": "Text",
+                    "type": "Text",
+                    "visible": true,
+                    "x": 50,
+                    "y": 50
+                }
+            ],
+            "iconStyle": {
+                "frameVisible": true,
+                "height": 60,
+                "width": 60
+            },
+            "initialization": {
+                "scripts": [
+                    {
+                        "content": "maskPath = $selfPath$\nprint(\"init ok\")",
+                        "language": "Python"
+                    }
+                ]
+            },
+            "parameterControls": [
+                {
+                    "newLine": true,
+                    "parameter": "Parameter_00",
+                    "promptPosition": "Left",
+                    "promptSource": "ParamName",
+                    "type": "Edit",
+                    "visible": true
+                },
+                {
+                    "newLine": true,
+                    "parameter": "Parameter_05",
+                    "promptPosition": "Left",
+                    "promptSource": "ParamName",
+                    "type": "CheckBox",
+                    "visible": true
+                },
+                {
+                    "newLine": true,
+                    "parameter": "Parameter_03",
+                    "promotion": {
+                        "display": {
+                            "source": "Automatic"
+                        },
+                        "target": {
+                            "modulePath": [
+                                "abcc94d5-d786-4818-b90c-8c6049049914"
+                            ],
+                            "parameter": "ParamVal"
+                        }
+                    },
+                    "promptPosition": "Left",
+                    "promptSource": "ParamName",
+                    "type": "Promote",
+                    "visible": true
+                },
+                {
+                    "newLine": true,
+                    "options": [
+                        "A",
+                        "B",
+                        "C"
+                    ],
+                    "parameter": "Parameter_01",
+                    "promptPosition": "Left",
+                    "promptSource": "ParamName",
+                    "type": "RadioGroup",
+                    "visible": true
+                },
+                {
+                    "buttonScale": 0.1,
+                    "newLine": true,
+                    "parameter": "Table_01",
+                    "promptPosition": "Left",
+                    "promptSource": "ParamName",
+                    "type": "Button",
+                    "visible": true
+                },
+                {
+                    "newLine": true,
+                    "parameter": "Parameter_08",
+                    "promptPosition": "Left",
+                    "promptSource": "Desc",
+                    "type": "Image",
+                    "visible": true
+                },
+                {
+                    "buttonScale": 0.1,
+                    "newLine": true,
+                    "parameter": "Parameter_02",
+                    "promptPosition": "Left",
+                    "promptSource": "ParamName",
+                    "type": "Button",
+                    "visible": true
+                },
+                {
+                    "newLine": true,
+                    "options": [
+                        "A",
+                        "B",
+                        "C"
+                    ],
+                    "parameter": "Parameter_06",
+                    "promptPosition": "Left",
+                    "promptSource": "ParamName",
+                    "type": "ComboBox",
+                    "visible": true
+                },
+                {
+                    "newLine": true,
+                    "parameter": "Parameter_07",
+                    "promptPosition": "Left",
+                    "promptSource": "None",
+                    "type": "Label",
+                    "visible": true
+                }
+            ],
+            "portLayouts": [
+                {
+                    "description": "",
+                    "order": 1,
+                    "port": {
+                        "kind": "Bound",
+                        "modulePath": [
+                            "fba35dd2-ff04-4e68-9283-611301953c38"
+                        ],
+                        "portKey": "in0"
+                    },
+                    "position": "Left",
+                    "visible": true
+                },
+                {
+                    "description": "",
+                    "order": 1,
+                    "port": {
+                        "kind": "Bound",
+                        "modulePath": [
+                            "1225d468-2060-495b-be48-64e438068983"
+                        ],
+                        "portKey": "out0"
+                    },
+                    "position": "Right",
+                    "visible": true
+                },
+                {
+                    "description": "",
+                    "order": 2,
+                    "port": {
+                        "kind": "Bound",
+                        "modulePath": [
+                            "dce3adec-34af-4f3c-9515-302906c51366"
+                        ],
+                        "portKey": "in0"
+                    },
+                    "position": "Right",
+                    "visible": true
+                },
+                {
+                    "description": "",
+                    "order": 2,
+                    "port": {
+                        "kind": "Bound",
+                        "modulePath": [
+                            "3f9afb1e-07d2-4903-b925-27967d8576fc"
+                        ],
+                        "portKey": "LogicalPort"
+                    },
+                    "position": "Left",
+                    "visible": true
+                },
+                {
+                    "description": "",
+                    "order": 3,
+                    "port": {
+                        "kind": "Bound",
+                        "modulePath": [
+                            "fdcd1343-7923-4542-858a-7746ea9ec4ad"
+                        ],
+                        "portKey": "LogicalPort"
+                    },
+                    "position": "Right",
+                    "visible": true
+                },
+                {
+                    "description": "",
+                    "order": 3,
+                    "port": {
+                        "kind": "Bound",
+                        "modulePath": [
+                            "a3507f7c-4518-4a0a-b881-87f1f0fc03cc"
+                        ],
+                        "portKey": "LogicalPort"
+                    },
+                    "position": "Left",
+                    "visible": true
+                },
+                {
+                    "description": "",
+                    "order": 4,
+                    "port": {
+                        "kind": "Bound",
+                        "modulePath": [
+                            "26f94b28-cbca-43a2-83ab-07911217222a"
+                        ],
+                        "portKey": "LogicalPort"
+                    },
+                    "position": "Right",
+                    "visible": true
+                }
+            ]
+        }
+    }
+}

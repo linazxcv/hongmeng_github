@@ -1,0 +1,329 @@
+<project lastModifiedBy="dell" anotherName="" samapletime="0.01" modifiedBy="dell" labelClass="0" roundMode="0" projectGuid="{623ac907-36ac-4291-aaf0-adf393e18bdf}" simstarttime="0" gckreqFile="" simtimesystem="1" simsteptime="0.01" dataLabelstate="1" lastModificationDate="2026-12-08 13:45:45" simsteptimetext="0.01" modelVersion="1.0" timeunit="0" samapletimetext="0.01" version="11.1.0" gckreqSelectPath="C:/Users/dell/Desktop/变步长频率分析/MASK_retest_20261207" createDate="2026-12-07 11:48:02" simtimetype="0" simendtime="10" creator="dell">
+ <cvodeSettingExport>
+  <cvodeSetting dMaxTime="0.001" relTol="1e-5" cvodeMethod="0" absTol="1e-5" baumgarteAlpha="5" solverType="0" dMinTime="1e-9" baumgarteStepSize="1e-5" baumgarteBeta="5"/>
+ </cvodeSettingExport>
+ <simDataPath IsExpTxt="0" IsExpCsv="1" filename="" PhyOrInt="1" datapath="" IsExpDat="0"/>
+ <codeGen enableC89="true" constMacroTemplate="$N" indentType="Space" includePath="" globalVarTemplate="$N" codeCoverage="false" macroCase="None" includeA2LComments="true" macroDefine="" isProductLevel="false" getSetFuncForGenCode="true" gccCompiler="gcc" calibCase="None" indentWidth="4" litSuffix="0" HDLTarget="{0000}" safe="false" gjbCode="true" isStateCFileToMain="f" isNoteInCode="f" overflowMode="2" verilogClk="" ignoreFixCalcul="false" deleteZeroInit="false" braceStyle="KNR" codeOptimization="speed" btobTest="false" codeType="C" multiplyImplementation="default" bkbType="0" typeOfReal="double" maxNameLength="31" overflowDiagnosis="0" trigonometricImplementation="lut" autosar="false" A2L="false" typeNamingScheme="GckTypedef">
+  <dataTypeMapping enable="false">
+   <dataType viewName="double" codeName="float64_T" mappingName=""/>
+   <dataType viewName="single" codeName="float32_T" mappingName=""/>
+   <dataType viewName="int8" codeName="int8_T" mappingName=""/>
+   <dataType viewName="uint8" codeName="uint8_T" mappingName=""/>
+   <dataType viewName="int16" codeName="int16_T" mappingName=""/>
+   <dataType viewName="uint16" codeName="uint16_T" mappingName=""/>
+   <dataType viewName="int32" codeName="int32_T" mappingName=""/>
+   <dataType viewName="uint32" codeName="uint32_T" mappingName=""/>
+   <dataType viewName="int64" codeName="int64_T" mappingName=""/>
+   <dataType viewName="uint64" codeName="uint64_T" mappingName=""/>
+   <dataType viewName="bool" codeName="bool_T" mappingName=""/>
+  </dataTypeMapping>
+ </codeGen>
+ <rcpConfig codeGenOutputPath="" chipModel="" makefilePath="" customScript="" mode="0" chipFamily="" idePath=""/>
+ <fmuExport>
+  <SelectedVars/>
+ </fmuExport>
+ <sfcnExport>
+  <SelectedVars/>
+ </sfcnExport>
+ <varQuote/>
+ <breakpoints/>
+ <trimSettingExport>
+  <trimSetting trimIsEnable="0" trimAttempts="500" trimName="trim_01" trimIterations="0" trimIsOneCalcul="0" trimId="{f4b392b7-fca8-41bb-bbe9-b6509a8c7c90}">
+   <iterationVar/>
+   <residualsVar/>
+   <selectedVars/>
+   <iterVarQuote/>
+   <resiVarQuote/>
+  </trimSetting>
+ </trimSettingExport>
+ <loopSetting>
+  <AlgebraicLoopSetting loopIsError="1"/>
+ </loopSetting>
+ <linearization currentShowID="" isAutoExport="false" disturbance="" exportPath="" isAddAlias="false"/>
+ <DoeConfig/>
+ <MemSecDictionary/>
+ <MemClassDictionary/>
+ <FunMemSec>
+  <FunMemSecItem MemSecName="" FunName="model init"/>
+  <FunMemSecItem MemSecName="" FunName="model step"/>
+  <FunMemSecItem MemSecName="" FunName="module memsec"/>
+  <FunMemSecItem MemSecName="" FunName="other model functions"/>
+ </FunMemSec>
+ <ModuleMemSec/>
+ <FunName>
+  <FunNameItem FunName="model init" NewFunName="$A_init"/>
+  <FunNameItem FunName="model step" NewFunName="$A_step"/>
+ </FunName>
+ <FileName>
+  <FileNameItem NewFileName="GCodeLink_$A" FileName="GCodeLink.c"/>
+  <FileNameItem NewFileName="GCodeLink_$A" FileName="GCodeLink.h"/>
+  <FileNameItem NewFileName="GCodeLink_$A_interface" FileName="GCodeLink_interface.h"/>
+  <FileNameItem NewFileName="GCodeLink_$A_stubs" FileName="GCodeLink_stubs.c"/>
+ </FileName>
+ <resultpage/>
+ <reportGenConfig author="" path="" spacing="1.15" description="" range="current" indent="0.74" mainTitle="" subTitle=""/>
+ <Scene metaId="{0000}">
+  <SceneInfo subSystemId="" SceneRectWidth="1615" Leftlinesite="0" Scale="1" SceneRectHeight="711" RightLinesite="1615"/>
+  <nodelist>
+   <nodeInfo width="344" y="178" x="315" rotation="0" index="0" nodename="MaskTestSubsystem" verticalFlip="0" displayName="" nameDisplayMode="0" high="152" horizonFlip="0"/>
+   <nodeInfo width="192" y="147" x="874" rotation="0" index="0" nodename="Subsystem1" verticalFlip="0" displayName="" nameDisplayMode="0" high="144" horizonFlip="0"/>
+  </nodelist>
+  <backgroundBlockItemList/>
+  <textItemList/>
+  <portList/>
+  <portIdAndPosInfoLst>
+   <portIdAndPosInfo inputPortIdInOrderInfo="" outputPortIdInOrderInfo=""/>
+  </portIdAndPosInfoLst>
+ </Scene>
+ <Scene metaId="{c2a80e61-5b2c-4024-98e1-89166924e2e9}">
+  <SceneInfo subSystemId="" SceneRectWidth="0" Leftlinesite="0" Scale="1" SceneRectHeight="0" RightLinesite="0"/>
+  <nodelist>
+   <nodeInfo width="32" y="440" x="1088" rotation="0" index="0" nodename="In" verticalFlip="0" displayName="In" nameDisplayMode="0" high="32" horizonFlip="0"/>
+   <nodeInfo width="32" y="352" x="1088" rotation="0" index="0" nodename="MaskTestConstant_out1" verticalFlip="0" displayName="MaskTestConstant_out1" nameDisplayMode="0" high="32" horizonFlip="0"/>
+   <nodeInfo width="32" y="532" x="1088" rotation="0" index="0" nodename="Out" verticalFlip="0" displayName="Out" nameDisplayMode="0" high="32" horizonFlip="0"/>
+   <nodeInfo width="92" y="352" x="936" rotation="0" index="0" nodename="MaskTestConstant" verticalFlip="0" displayName="MaskTestConstant" nameDisplayMode="0" high="52" horizonFlip="0"/>
+   <nodeInfo width="88" y="532" x="936" rotation="0" index="0" nodename="PortIn1_flow" verticalFlip="0" displayName="PortIn1_flow" nameDisplayMode="0" high="56" horizonFlip="0"/>
+   <nodeInfo width="88" y="532" x="816" rotation="0" index="0" nodename="PortIn1_potential" verticalFlip="0" displayName="PortIn1_potential" nameDisplayMode="0" high="56" horizonFlip="0"/>
+   <nodeInfo width="88" y="444" x="936" rotation="0" index="0" nodename="PortIn_flow" verticalFlip="0" displayName="PortIn_flow" nameDisplayMode="0" high="56" horizonFlip="0"/>
+   <nodeInfo width="88" y="444" x="816" rotation="0" index="0" nodename="PortIn_potential" verticalFlip="0" displayName="PortIn_potential" nameDisplayMode="0" high="56" horizonFlip="0"/>
+   <nodeInfo width="88" y="712" x="1208" rotation="0" index="0" nodename="PortOut1_flow" verticalFlip="0" displayName="PortOut1_flow" nameDisplayMode="0" high="56" horizonFlip="0"/>
+   <nodeInfo width="88" y="712" x="1088" rotation="0" index="0" nodename="PortOut1_potential" verticalFlip="0" displayName="PortOut1_potential" nameDisplayMode="0" high="56" horizonFlip="0"/>
+   <nodeInfo width="88" y="624" x="1208" rotation="0" index="0" nodename="PortOut_flow" verticalFlip="0" displayName="PortOut_flow" nameDisplayMode="0" high="56" horizonFlip="0"/>
+   <nodeInfo width="88" y="624" x="1088" rotation="0" index="0" nodename="PortOut_potential" verticalFlip="0" displayName="PortOut_potential" nameDisplayMode="0" high="56" horizonFlip="0"/>
+  </nodelist>
+  <backgroundBlockItemList/>
+  <textItemList/>
+  <portList/>
+  <portIdAndPosInfoLst>
+   <portIdAndPosInfo inputPortIdInOrderInfo="" outputPortIdInOrderInfo=""/>
+  </portIdAndPosInfoLst>
+ </Scene>
+ <Scene metaId="{9cea6477-57a0-420a-ac76-a83b9ff4e1f6}">
+  <SceneInfo subSystemId="" SceneRectWidth="0" Leftlinesite="0" Scale="1" SceneRectHeight="0" RightLinesite="0"/>
+  <nodelist>
+   <nodeInfo width="32" y="240" x="1080" rotation="0" index="0" nodename="constant_out1" verticalFlip="0" displayName="constant_out1" nameDisplayMode="0" high="32" horizonFlip="0"/>
+   <nodeInfo width="92" y="240" x="928" rotation="0" index="0" nodename="constant" verticalFlip="0" displayName="constant" nameDisplayMode="0" high="52" horizonFlip="0"/>
+  </nodelist>
+  <backgroundBlockItemList/>
+  <textItemList/>
+  <portList/>
+  <portIdAndPosInfoLst>
+   <portIdAndPosInfo inputPortIdInOrderInfo="" outputPortIdInOrderInfo=""/>
+  </portIdAndPosInfoLst>
+ </Scene>
+ <meta isbuiltin="true" subSolverStepType="0" noteEn="" stateCFuncParamInfo="" libName="" classifyName="Default" classID="" funcname="" metaType="" runEntity="" realImagePath="" subSolverType="0" camp="" autosar="false" DependLibType="0" descriptionEn="" backgroundColor="FFFFFF" libMetaId="{0000}" displayNameEn="DefaultProject" image="" stepNumber="1" package="内联" location="工程文件" category="" triggerIsFuncCall="false" subContinuousMethod="2" description="" isRefrence="false" addrMethod="" imagetype="" metaModelType="2" metaName="DefaultProject" reuseDataDict="false" isVariant="0" subSystemType="" imageName="" note="" imageRotate="" guid="{0000}" keyword="" dlkOperType="0" subEnableType="0" innerDataAddrMethod="" genServerSignatureMark="" projectGuid="{0000}" helpDocPath="" genServerFunc="false" isCommented="false" subIsHaveEventInCvode="false" requirementsLinks="" displayName="DefaultProject">
+  <listSubMeta>
+   <meta isbuiltin="true" subSolverStepType="0" noteEn="" stateCFuncParamInfo="" libName="" classifyName="Default" classID="" funcname="" metaType="" runEntity="" realImagePath="" subSolverType="2" camp="" autosar="false" DependLibType="0" descriptionEn="" backgroundColor="FFFFFF" libMetaId="{c2a80e61-5b2c-4024-98e1-89166924e2e9}" displayNameEn="MaskTestSubsystem" image="" stepNumber="1" package="内联" location="工程文件" category="" triggerIsFuncCall="false" subContinuousMethod="2" description="" isRefrence="false" addrMethod="" imagetype="" metaModelType="2" metaName="MaskTestSubsystem" reuseDataDict="false" isVariant="0" subSystemType="" imageName="" note="" imageRotate="" guid="{c2a80e61-5b2c-4024-98e1-89166924e2e9}" keyword="" dlkOperType="0" subEnableType="0" innerDataAddrMethod="" genServerSignatureMark="" projectGuid="{c2a80e61-5b2c-4024-98e1-89166924e2e9}" helpDocPath="" genServerFunc="false" isCommented="false" subIsHaveEventInCvode="false" requirementsLinks="" displayName="MaskTestSubsystem">
+    <listSubMeta/>
+    <listParameter>
+     <subSysParameter type="0" defaultValue="0" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" verilogTotal="8" descriptionEn="" outputMax="-nan(ind)" typeAlias="" offset="0" description=" " descriptiveMax="-nan(ind)" currentValue="0" name="Parameter_00" unitType="无量纲" reallyDefaultValue="0" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="-1" outputMin="-nan(ind)" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dicType="0" divideGroup="Group_1"/>
+     <subSysParameter type="7" defaultValue="0" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" verilogTotal="8" descriptionEn="" outputMax="-nan(ind)" typeAlias="" offset="0" description=" " descriptiveMax="-nan(ind)" currentValue="0" name="Parameter_01" unitType="无量纲" reallyDefaultValue="0" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="-1" outputMin="-nan(ind)" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dicType="0" divideGroup="Group_1"/>
+     <subSysParameter type="0" defaultValue="0" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" verilogTotal="8" descriptionEn="" outputMax="-nan(ind)" typeAlias="" offset="0" description=" " descriptiveMax="-nan(ind)" currentValue="0" name="Parameter_02" unitType="无量纲" reallyDefaultValue="" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="-1" outputMin="-nan(ind)" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dicType="0" divideGroup="Group_2"/>
+     <subSysParameter type="0" defaultValue="5" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" verilogTotal="8" descriptionEn="" outputMax="-nan(ind)" typeAlias="" offset="0" description="MaskTestConstant.数值取值" descriptiveMax="-nan(ind)" currentValue="5" name="Parameter_03" unitType="无量纲" reallyDefaultValue="0" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="-1" outputMin="-nan(ind)" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dicType="0" divideGroup="Group_1"/>
+     <subSysParameter type="1" defaultValue="0" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" verilogTotal="8" descriptionEn="" outputMax="-nan(ind)" typeAlias="" offset="0" description=" " descriptiveMax="-nan(ind)" currentValue="0" name="Parameter_05" unitType="无量纲" reallyDefaultValue="0" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="-1" outputMin="-nan(ind)" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dicType="0" divideGroup="Group_1"/>
+     <subSysParameter type="7" defaultValue="0" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" verilogTotal="8" descriptionEn="" outputMax="-nan(ind)" typeAlias="" offset="0" description=" " descriptiveMax="-nan(ind)" currentValue="0" name="Parameter_06" unitType="无量纲" reallyDefaultValue="0" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="-1" outputMin="-nan(ind)" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dicType="0" divideGroup="Group_2"/>
+     <subSysParameter type="0" defaultValue="0" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" verilogTotal="8" descriptionEn="" outputMax="-nan(ind)" typeAlias="" offset="0" description="请输入描述" descriptiveMax="-nan(ind)" currentValue="0" name="Parameter_07" unitType="无量纲" reallyDefaultValue="" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="-1" outputMin="-nan(ind)" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dicType="0" divideGroup="Group_2"/>
+     <subSysParameter type="0" defaultValue="0" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" verilogTotal="8" descriptionEn="" outputMax="-nan(ind)" typeAlias="" offset="0" description=" " descriptiveMax="-nan(ind)" currentValue="0" name="Parameter_08" unitType="无量纲" reallyDefaultValue="" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="-1" outputMin="-nan(ind)" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dicType="0" divideGroup="Group_1"/>
+     <subSysParameter type="0" defaultValue="" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" indexType="0" verilogTotal="8" descriptionEn="" outputMax="-nan(ind)" typeAlias="" offset="0" description=" " descriptiveMax="-nan(ind)" currentValue="0" name="Table_01" unitType="无量纲" reallyDefaultValue="" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="" dataTypeAlias="" outputMin="-nan(ind)" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dataType="0" dicType="2" indexTypeAlias="" divideGroup="Group_1">
+      <interoplationHeader>t,y</interoplationHeader>
+      <interoplationType>0</interoplationType>
+      <outputVars>
+       <var alias="" storeType="0" keys="2" staticInit="false" name="y" memClass="" memSec=""/>
+      </outputVars>
+      <defaultInteroplationHeader>t,y</defaultInteroplationHeader>
+      <csvData>
+       <currentData>
+        <t>0,1,1.01,3,3.01,5,5.01,10</t>
+        <y>0,0,-0.5,-0.01,0.01,0.01,0,0</y>
+       </currentData>
+       <defaultData>
+        <t>0,1,1.01,3,3.01,5,5.01,10</t>
+        <y>0,0,-0.5,-0.01,0.01,0.01,0,0</y>
+       </defaultData>
+      </csvData>
+     </subSysParameter>
+    </listParameter>
+    <listFmu>
+     <fmu type="21" portPosition="3" interpolationSource="2" nameDisplayMode="0" backwardType="0" interpolationName="" accessMode="ImplicitReceive" subsystemInterpolationName="" requirementsLinks="" enumType="" isDataDicType="0" isCommented="false" initVal="0" fmuguid="{1225d468-2060-495b-be48-64e438068983}" isbuiltin="false" aliasType="" busType="" description="" name="In" ports="请选择..." moduleType="17" isCalibration="0" isCalibType="1" outType="-1" DependLibType="0" portNo="1" isGlobalVar="1" subId="{c2a80e61-5b2c-4024-98e1-89166924e2e9}" isUseInterpolation="0" dataDictName="" elements="请选择...">
+      <var operator="14" verilogFractional="0" verilogUsing="0" memClassName="" dataDicName="" userDataType="" type="0" dimension="-1" matrixDataInfo="[1,1]" valueReference="0" verilogTotal="8" outputMode="0" initOutputValue="0.0" maxValue="0" dataLabelSysInPortType="0" varAliasName="" aliasType="" measurementName="" keyWords="0" variability="4" storageType="0" descriptionForCompile="" dataLabelType="0" currentvalue="0" offset="0" globalparastr="" description="" isShowAllLabel="-1" enumType="" busType="" causality="1" guid="out0" startvalue="0" id="0" verilogSigned="1" aliasName="In" gain="0" minValue="0" name="out0" isDelay="0" isGlobalVar="1" displayName=""/>
+      <requireFiles/>
+     </fmu>
+     <fmu isbuiltin="false" interpolationSource="2" isAutoSarOutCheck="0" nameDisplayMode="0" type="21" fmuguid="{fba35dd2-ff04-4e68-9283-611301953c38}" aliasType="" isCalibration="0" ports="请选择..." DependLibType="0" isAutoSarOutEnumType="" description="" interpolationName="" isAutoSarOutDimRow="1" enumType="" busType="" elements="请选择..." isUseInterpolation="0" subId="{c2a80e61-5b2c-4024-98e1-89166924e2e9}" dataDictName="" backwardType="0" moduleType="18" portPosition="3" subsystemInterpolationName="" outType="-1" isAutoSarOutBusType="" isCommented="false" irvMode="" irvName="" name="MaskTestConstant_out1" accessMode="ImplicitSend" portNo="0" requirementsLinks="" isGlobalVar="1" isDataDicType="0" isCalibType="1" isAutoSarOutDimCol="1" isAutoSarOutType="-1">
+      <var operator="13" verilogFractional="0" verilogUsing="0" memClassName="" dataDicName="" userDataType="" type="0" dimension="-1" matrixDataInfo="[0]" valueReference="0" verilogTotal="8" outputMode="0" initOutputValue="" maxValue="0" dataLabelSysInPortType="0" varAliasName="" aliasType="" measurementName="" keyWords="0" variability="4" storageType="0" descriptionForCompile="" dataLabelType="0" currentvalue="" offset="0" globalparastr="" description="" isShowAllLabel="-1" enumType="" busType="" causality="0" guid="in0" startvalue="0" id="0" verilogSigned="1" aliasName="MaskTestConstant_out1" gain="0" minValue="0" name="in0" isDelay="0" isGlobalVar="1" displayName=""/>
+      <requireFiles/>
+     </fmu>
+     <fmu isbuiltin="false" interpolationSource="2" isAutoSarOutCheck="0" nameDisplayMode="0" type="21" fmuguid="{dce3adec-34af-4f3c-9515-302906c51366}" aliasType="" isCalibration="0" ports="请选择..." DependLibType="0" isAutoSarOutEnumType="" description="" interpolationName="" isAutoSarOutDimRow="1" enumType="" busType="" elements="请选择..." isUseInterpolation="0" subId="{c2a80e61-5b2c-4024-98e1-89166924e2e9}" dataDictName="" backwardType="0" moduleType="18" portPosition="3" subsystemInterpolationName="" outType="-1" isAutoSarOutBusType="" isCommented="false" irvMode="" irvName="" name="Out" accessMode="ImplicitSend" portNo="2" requirementsLinks="" isGlobalVar="1" isDataDicType="0" isCalibType="1" isAutoSarOutDimCol="1" isAutoSarOutType="-1">
+      <var operator="13" verilogFractional="0" verilogUsing="0" memClassName="" dataDicName="" userDataType="" type="0" dimension="-1" matrixDataInfo="[0]" valueReference="0" verilogTotal="8" outputMode="0" initOutputValue="" maxValue="0" dataLabelSysInPortType="0" varAliasName="" aliasType="" measurementName="" keyWords="0" variability="4" storageType="0" descriptionForCompile="" dataLabelType="0" currentvalue="" offset="0" globalparastr="" description="" isShowAllLabel="-1" enumType="" busType="" causality="0" guid="in0" startvalue="0" id="0" verilogSigned="1" aliasName="Out" gain="0" minValue="0" name="in0" isDelay="0" isGlobalVar="1" displayName=""/>
+      <requireFiles/>
+     </fmu>
+     <fmu type="21" interpolationSource="2" nameDisplayMode="0" backwardType="0" interpolationName="" subsystemInterpolationName="" requirementsLinks="" enumType="" isDataDicType="0" isCommented="false" fmuguid="{abcc94d5-d786-4818-b90c-8c6049049914}" isbuiltin="false" aliasType="" busType="" description="" name="MaskTestConstant" moduleType="1" isCalibration="0" isCalibType="1" isMatrix="0" outType="-1" DependLibType="0" isGlobalVar="0" subId="{c2a80e61-5b2c-4024-98e1-89166924e2e9}" isUseInterpolation="0" dataDictName="">
+      <var operator="1" verilogFractional="0" verilogUsing="0" memClassName="" dataDicName="" userDataType="" type="0" dimension="-1" matrixDataInfo="[0]" valueReference="0" verilogTotal="8" outputMode="0" initOutputValue="0.0" maxValue="0" dataLabelSysInPortType="0" varAliasName="" aliasType="" measurementName="" keyWords="0" variability="4" storageType="0" descriptionForCompile="" dataLabelType="0" currentvalue="1" offset="0" globalparastr="" description="" isShowAllLabel="-1" enumType="" busType="" causality="1" guid="out1" startvalue="1" id="0" verilogSigned="1" aliasName="" gain="0" minValue="0" name="out1" isDelay="0" isGlobalVar="0" displayName=""/>
+      <var type="0" valueReference="0" matrixDataInfo="[0]" verilogSigned="1" dataLabelSysInPortType="0" verilogTotal="8" globalparastr="5" causality="2" variability="2" enumType="" descriptionForCompile="" aliasType="" busType="" description="常量参数,控制常量输出值" userDataType="" initOutputValue="0.0" name="ParamVal" verilogFractional="0" currentvalue="5" displayName="" dimension="-1" dataLabelType="0" varAliasName="" startvalue="1" id="0" verilogUsing="0" guid="ParamVal" outputMode="0" isDelay="0" operator="1"/>
+      <var type="6" valueReference="0" matrixDataInfo="[0]" verilogSigned="1" dataLabelSysInPortType="0" verilogTotal="8" globalparastr="[0]" causality="3" variability="2" enumType="" descriptionForCompile="" aliasType="" busType="" description="常量矩阵参数,控制矩阵输出值" userDataType="" initOutputValue="0.0" name="para" verilogFractional="0" currentvalue="[0]" displayName="" dimension="-1" dataLabelType="0" varAliasName="" startvalue="[0]" id="0" verilogUsing="0" guid="para" outputMode="0" isDelay="0" operator="14"/>
+      <requireFiles/>
+     </fmu>
+     <fmu type="21" portPosition="2" interpolationSource="2" isBlock="1" nameDisplayMode="0" backwardType="0" interpolationName="" blockMark="P" subsystemInterpolationName="" requirementsLinks="" enumType="" isDataDicType="0" isCommented="false" fixTemplateName="" fmuguid="{11afe300-d9ca-4048-9def-0c9c97aba242}" isbuiltin="false" aliasType="" subType="1" isFixTemplate="1" busType="" description="" name="PortIn1_flow" moduleType="78" isCalibration="0" isInput="1" isCalibType="1" outType="-1" DependLibType="0" portNo="1" isGlobalVar="0" subId="{c2a80e61-5b2c-4024-98e1-89166924e2e9}" isUseInterpolation="0" loclTemplateFile="" dataDictName="" bkColor="#ff0000" partnerGUID="{a3507f7c-4518-4a0a-b881-87f1f0fc03cc}">
+      <Ports>
+       <port uuid="{2add437d-9204-4b17-9b1d-21b7c010d022}" physical="无量纲" description="" unit="-" name="signal_1" type="potential"/>
+       <port uuid="{649d24df-96de-4f7e-bede-c75acb682a99}" physical="无量纲" description="" unit="-" name="signal_2" type="flow"/>
+      </Ports>
+      <var type="0" valueReference="0" matrixDataInfo="[0]" verilogSigned="1" dataLabelSysInPortType="0" verilogTotal="8" globalparastr="" causality="0" variability="4" enumType="" descriptionForCompile="" aliasType="" busType="" description="" userDataType="" initOutputValue="0.0" name="signal_2" verilogFractional="0" currentvalue="" displayName="" dimension="-1" dataLabelType="0" varAliasName="" startvalue="0" id="0" verilogUsing="0" guid="{649d24df-96de-4f7e-bede-c75acb682a99}" outputMode="0" isDelay="0" operator="13"/>
+      <requireFiles/>
+     </fmu>
+     <fmu type="21" portPosition="2" interpolationSource="2" isBlock="1" nameDisplayMode="0" backwardType="0" interpolationName="" blockMark="P" subsystemInterpolationName="" requirementsLinks="" enumType="" isDataDicType="0" isCommented="false" fixTemplateName="" fmuguid="{a3507f7c-4518-4a0a-b881-87f1f0fc03cc}" isbuiltin="false" aliasType="" subType="0" isFixTemplate="1" busType="" description="" name="PortIn1_potential" moduleType="78" isCalibration="0" isInput="1" isCalibType="1" outType="-1" DependLibType="0" portNo="1" isGlobalVar="0" subId="{c2a80e61-5b2c-4024-98e1-89166924e2e9}" isUseInterpolation="0" loclTemplateFile="" dataDictName="" bkColor="#ff0000" partnerGUID="{11afe300-d9ca-4048-9def-0c9c97aba242}">
+      <Ports>
+       <port uuid="{2add437d-9204-4b17-9b1d-21b7c010d022}" physical="无量纲" description="" unit="-" name="signal_1" type="potential"/>
+       <port uuid="{649d24df-96de-4f7e-bede-c75acb682a99}" physical="无量纲" description="" unit="-" name="signal_2" type="flow"/>
+      </Ports>
+      <var operator="14" verilogFractional="0" verilogUsing="0" memClassName="" dataDicName="" userDataType="" type="0" dimension="-1" matrixDataInfo="[0]" valueReference="0" verilogTotal="8" outputMode="0" initOutputValue="0.0" maxValue="0" dataLabelSysInPortType="0" varAliasName="" aliasType="" measurementName="" keyWords="0" variability="4" storageType="0" descriptionForCompile="" dataLabelType="0" currentvalue="" offset="0" globalparastr="" description="" isShowAllLabel="-1" enumType="" busType="" causality="1" guid="{2add437d-9204-4b17-9b1d-21b7c010d022}" startvalue="0" id="0" verilogSigned="1" aliasName="" gain="0" minValue="0" name="signal_1" isDelay="0" isGlobalVar="0" displayName=""/>
+      <requireFiles/>
+     </fmu>
+     <fmu type="21" portPosition="2" interpolationSource="2" isBlock="1" nameDisplayMode="0" backwardType="0" interpolationName="" blockMark="P" subsystemInterpolationName="" requirementsLinks="" enumType="" isDataDicType="0" isCommented="false" fixTemplateName="" fmuguid="{225847f3-18f7-43c0-acd4-6765cbbb22e8}" isbuiltin="false" aliasType="" subType="1" isFixTemplate="1" busType="" description="" name="PortIn_flow" moduleType="78" isCalibration="0" isInput="1" isCalibType="1" outType="-1" DependLibType="0" portNo="0" isGlobalVar="0" subId="{c2a80e61-5b2c-4024-98e1-89166924e2e9}" isUseInterpolation="0" loclTemplateFile="" dataDictName="" bkColor="#ffc27d" partnerGUID="{3f9afb1e-07d2-4903-b925-27967d8576fc}">
+      <Ports>
+       <port uuid="{784ad1f7-7bda-4826-94da-f53dd55a807c}" physical="无量纲" description="" unit="-" name="signal_1" type="potential"/>
+       <port uuid="{2aa71ff1-996a-470e-b177-40183f949257}" physical="无量纲" description="" unit="-" name="signal_2" type="flow"/>
+      </Ports>
+      <var type="0" valueReference="0" matrixDataInfo="[0]" verilogSigned="1" dataLabelSysInPortType="0" verilogTotal="8" globalparastr="" causality="0" variability="4" enumType="" descriptionForCompile="" aliasType="" busType="" description="" userDataType="" initOutputValue="0.0" name="signal_2" verilogFractional="0" currentvalue="" displayName="" dimension="-1" dataLabelType="0" varAliasName="" startvalue="0" id="0" verilogUsing="0" guid="{2aa71ff1-996a-470e-b177-40183f949257}" outputMode="0" isDelay="0" operator="13"/>
+      <requireFiles/>
+     </fmu>
+     <fmu type="21" portPosition="2" interpolationSource="2" isBlock="1" nameDisplayMode="0" backwardType="0" interpolationName="" blockMark="P" subsystemInterpolationName="" requirementsLinks="" enumType="" isDataDicType="0" isCommented="false" fixTemplateName="" fmuguid="{3f9afb1e-07d2-4903-b925-27967d8576fc}" isbuiltin="false" aliasType="" subType="0" isFixTemplate="1" busType="" description="" name="PortIn_potential" moduleType="78" isCalibration="0" isInput="1" isCalibType="1" outType="-1" DependLibType="0" portNo="0" isGlobalVar="0" subId="{c2a80e61-5b2c-4024-98e1-89166924e2e9}" isUseInterpolation="0" loclTemplateFile="" dataDictName="" bkColor="#ffc27d" partnerGUID="{225847f3-18f7-43c0-acd4-6765cbbb22e8}">
+      <Ports>
+       <port uuid="{784ad1f7-7bda-4826-94da-f53dd55a807c}" physical="无量纲" description="" unit="-" name="signal_1" type="potential"/>
+       <port uuid="{2aa71ff1-996a-470e-b177-40183f949257}" physical="无量纲" description="" unit="-" name="signal_2" type="flow"/>
+      </Ports>
+      <var operator="14" verilogFractional="0" verilogUsing="0" memClassName="" dataDicName="" userDataType="" type="0" dimension="-1" matrixDataInfo="[0]" valueReference="0" verilogTotal="8" outputMode="0" initOutputValue="0.0" maxValue="0" dataLabelSysInPortType="0" varAliasName="" aliasType="" measurementName="" keyWords="0" variability="4" storageType="0" descriptionForCompile="" dataLabelType="0" currentvalue="" offset="0" globalparastr="" description="" isShowAllLabel="-1" enumType="" busType="" causality="1" guid="{784ad1f7-7bda-4826-94da-f53dd55a807c}" startvalue="0" id="0" verilogSigned="1" aliasName="" gain="0" minValue="0" name="signal_1" isDelay="0" isGlobalVar="0" displayName=""/>
+      <requireFiles/>
+     </fmu>
+     <fmu type="21" portPosition="3" interpolationSource="2" isBlock="1" nameDisplayMode="0" backwardType="0" interpolationName="" blockMark="P" subsystemInterpolationName="" requirementsLinks="" enumType="" isDataDicType="0" isCommented="false" fixTemplateName="" fmuguid="{07ba4ab2-7ad7-4b30-8d0c-e1572eb9ffb7}" isbuiltin="false" aliasType="" subType="1" isFixTemplate="1" busType="" description="" name="PortOut1_flow" moduleType="78" isCalibration="0" isInput="0" isCalibType="1" outType="-1" DependLibType="0" portNo="4" isGlobalVar="0" subId="{c2a80e61-5b2c-4024-98e1-89166924e2e9}" isUseInterpolation="0" loclTemplateFile="" dataDictName="" bkColor="#ffed00" partnerGUID="{26f94b28-cbca-43a2-83ab-07911217222a}">
+      <Ports>
+       <port uuid="{e5f542c5-8749-4fe8-80d7-8a6f371ed471}" physical="无量纲" description="" unit="-" name="signal_1" type="potential"/>
+       <port uuid="{fe810930-611b-448b-b30d-ceb46bb6a5f6}" physical="无量纲" description="" unit="-" name="signal_2" type="flow"/>
+      </Ports>
+      <var operator="14" verilogFractional="0" verilogUsing="0" memClassName="" dataDicName="" userDataType="" type="0" dimension="-1" matrixDataInfo="[0]" valueReference="0" verilogTotal="8" outputMode="0" initOutputValue="0.0" maxValue="0" dataLabelSysInPortType="0" varAliasName="" aliasType="" measurementName="" keyWords="0" variability="4" storageType="0" descriptionForCompile="" dataLabelType="0" currentvalue="" offset="0" globalparastr="" description="" isShowAllLabel="-1" enumType="" busType="" causality="1" guid="{fe810930-611b-448b-b30d-ceb46bb6a5f6}" startvalue="0" id="0" verilogSigned="1" aliasName="" gain="0" minValue="0" name="signal_2" isDelay="0" isGlobalVar="0" displayName=""/>
+      <requireFiles/>
+     </fmu>
+     <fmu type="21" portPosition="3" interpolationSource="2" isBlock="1" nameDisplayMode="0" backwardType="0" interpolationName="" blockMark="P" subsystemInterpolationName="" requirementsLinks="" enumType="" isDataDicType="0" isCommented="false" fixTemplateName="" fmuguid="{26f94b28-cbca-43a2-83ab-07911217222a}" isbuiltin="false" aliasType="" subType="0" isFixTemplate="1" busType="" description="" name="PortOut1_potential" moduleType="78" isCalibration="0" isInput="0" isCalibType="1" outType="-1" DependLibType="0" portNo="4" isGlobalVar="0" subId="{c2a80e61-5b2c-4024-98e1-89166924e2e9}" isUseInterpolation="0" loclTemplateFile="" dataDictName="" bkColor="#ffed00" partnerGUID="{07ba4ab2-7ad7-4b30-8d0c-e1572eb9ffb7}">
+      <Ports>
+       <port uuid="{e5f542c5-8749-4fe8-80d7-8a6f371ed471}" physical="无量纲" description="" unit="-" name="signal_1" type="potential"/>
+       <port uuid="{fe810930-611b-448b-b30d-ceb46bb6a5f6}" physical="无量纲" description="" unit="-" name="signal_2" type="flow"/>
+      </Ports>
+      <var type="0" valueReference="0" matrixDataInfo="[0]" verilogSigned="1" dataLabelSysInPortType="0" verilogTotal="8" globalparastr="" causality="0" variability="4" enumType="" descriptionForCompile="" aliasType="" busType="" description="" userDataType="" initOutputValue="0.0" name="signal_1" verilogFractional="0" currentvalue="" displayName="" dimension="-1" dataLabelType="0" varAliasName="" startvalue="0" id="0" verilogUsing="0" guid="{e5f542c5-8749-4fe8-80d7-8a6f371ed471}" outputMode="0" isDelay="0" operator="13"/>
+      <requireFiles/>
+     </fmu>
+     <fmu type="21" portPosition="3" interpolationSource="2" isBlock="1" nameDisplayMode="0" backwardType="0" interpolationName="" blockMark="P" subsystemInterpolationName="" requirementsLinks="" enumType="" isDataDicType="0" isCommented="false" fixTemplateName="" fmuguid="{f7255ec6-4e1e-4d32-b07d-a5a0dc480a7a}" isbuiltin="false" aliasType="" subType="1" isFixTemplate="1" busType="" description="" name="PortOut_flow" moduleType="78" isCalibration="0" isInput="0" isCalibType="1" outType="-1" DependLibType="0" portNo="3" isGlobalVar="0" subId="{c2a80e61-5b2c-4024-98e1-89166924e2e9}" isUseInterpolation="0" loclTemplateFile="" dataDictName="" bkColor="#00ff00" partnerGUID="{fdcd1343-7923-4542-858a-7746ea9ec4ad}">
+      <Ports>
+       <port uuid="{3eab4293-4ee6-42d5-82b8-e1e05c4ab371}" physical="无量纲" description="" unit="-" name="signal_1" type="potential"/>
+       <port uuid="{4da8f1c6-9e30-4a86-b3b3-b5461ecd7832}" physical="无量纲" description="" unit="-" name="signal_2" type="flow"/>
+      </Ports>
+      <var operator="14" verilogFractional="0" verilogUsing="0" memClassName="" dataDicName="" userDataType="" type="0" dimension="-1" matrixDataInfo="[0]" valueReference="0" verilogTotal="8" outputMode="0" initOutputValue="0.0" maxValue="0" dataLabelSysInPortType="0" varAliasName="" aliasType="" measurementName="" keyWords="0" variability="4" storageType="0" descriptionForCompile="" dataLabelType="0" currentvalue="" offset="0" globalparastr="" description="" isShowAllLabel="-1" enumType="" busType="" causality="1" guid="{4da8f1c6-9e30-4a86-b3b3-b5461ecd7832}" startvalue="0" id="0" verilogSigned="1" aliasName="" gain="0" minValue="0" name="signal_2" isDelay="0" isGlobalVar="0" displayName=""/>
+      <requireFiles/>
+     </fmu>
+     <fmu type="21" portPosition="3" interpolationSource="2" isBlock="1" nameDisplayMode="0" backwardType="0" interpolationName="" blockMark="P" subsystemInterpolationName="" requirementsLinks="" enumType="" isDataDicType="0" isCommented="false" fixTemplateName="" fmuguid="{fdcd1343-7923-4542-858a-7746ea9ec4ad}" isbuiltin="false" aliasType="" subType="0" isFixTemplate="1" busType="" description="" name="PortOut_potential" moduleType="78" isCalibration="0" isInput="0" isCalibType="1" outType="-1" DependLibType="0" portNo="3" isGlobalVar="0" subId="{c2a80e61-5b2c-4024-98e1-89166924e2e9}" isUseInterpolation="0" loclTemplateFile="" dataDictName="" bkColor="#00ff00" partnerGUID="{f7255ec6-4e1e-4d32-b07d-a5a0dc480a7a}">
+      <Ports>
+       <port uuid="{3eab4293-4ee6-42d5-82b8-e1e05c4ab371}" physical="无量纲" description="" unit="-" name="signal_1" type="potential"/>
+       <port uuid="{4da8f1c6-9e30-4a86-b3b3-b5461ecd7832}" physical="无量纲" description="" unit="-" name="signal_2" type="flow"/>
+      </Ports>
+      <var type="0" valueReference="0" matrixDataInfo="[0]" verilogSigned="1" dataLabelSysInPortType="0" verilogTotal="8" globalparastr="" causality="0" variability="4" enumType="" descriptionForCompile="" aliasType="" busType="" description="" userDataType="" initOutputValue="0.0" name="signal_1" verilogFractional="0" currentvalue="" displayName="" dimension="-1" dataLabelType="0" varAliasName="" startvalue="0" id="0" verilogUsing="0" guid="{3eab4293-4ee6-42d5-82b8-e1e05c4ab371}" outputMode="0" isDelay="0" operator="13"/>
+      <requireFiles/>
+     </fmu>
+    </listFmu>
+    <listSateFlowSubSystem/>
+    <listMux/>
+    <listDeMux/>
+    <listGoFrom/>
+    <listGoTo/>
+    <ModifiedVar/>
+    <markVarList/>
+    <listPort/>
+    <listBus/>
+    <connections>
+     <connection id="{1ac7dc18-5a99-47b2-b099-da9f124c9d64}" isManual="0" lineOperation="0" isBranch="0">
+      <source fmutype="21" guid="" ownerMetaGuid="" connectorVarName="out1" connectorVarId="out1" ownerMetaName="" outputvardiplayname="" itemName="MaskTestConstant" type="fmu"/>
+      <sink fmutype="21" guid="" ownerMetaGuid="" connectorVarName="in0" connectorVarId="in0" ownerMetaName="" outputvardiplayname="" itemName="MaskTestConstant_out1" type="fmu"/>
+      <pathData>982|352|1022|352|1062|352|</pathData>
+     </connection>
+    </connections>
+    <listFault/>
+    <listGroup/>
+   </meta>
+   <meta isbuiltin="true" subSolverStepType="0" noteEn="" stateCFuncParamInfo="" libName="" classifyName="Default" classID="" funcname="" metaType="" runEntity="" realImagePath="" subSolverType="2" camp="" autosar="false" DependLibType="0" descriptionEn="" backgroundColor="FFFFFF" libMetaId="{9cea6477-57a0-420a-ac76-a83b9ff4e1f6}" displayNameEn="" image="" stepNumber="1" package="内联" location="工程文件" category="" triggerIsFuncCall="false" subContinuousMethod="2" description="" isRefrence="false" addrMethod="" imagetype="" metaModelType="2" metaName="Subsystem1" reuseDataDict="false" isVariant="0" subSystemType="" imageName="" note="" imageRotate="" guid="{9cea6477-57a0-420a-ac76-a83b9ff4e1f6}" keyword="" dlkOperType="0" subEnableType="0" innerDataAddrMethod="" genServerSignatureMark="" projectGuid="{9cea6477-57a0-420a-ac76-a83b9ff4e1f6}" helpDocPath="" genServerFunc="false" isCommented="false" subIsHaveEventInCvode="false" requirementsLinks="" displayName="Subsystem1">
+    <listSubMeta/>
+    <listParameter>
+     <subSysParameter type="7" defaultValue="0" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" verilogTotal="8" descriptionEn="" outputMax="127" typeAlias="" offset="0" description=" " descriptiveMax="-nan(ind)" currentValue="0" name="Parameter_01" unitType="无量纲" reallyDefaultValue="0" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="-1" outputMin="-128" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dicType="0" divideGroup="Group_1"/>
+     <subSysParameter type="7" defaultValue="0" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" verilogTotal="8" descriptionEn="" outputMax="127" typeAlias="" offset="0" description=" " descriptiveMax="-nan(ind)" currentValue="0" name="Parameter_02" unitType="无量纲" reallyDefaultValue="0" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="-1" outputMin="-128" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dicType="0" divideGroup="Group_1"/>
+     <subSysParameter type="1" defaultValue="-10" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" verilogTotal="8" descriptionEn="" outputMax="0" typeAlias="" offset="0" description=" " descriptiveMax="-nan(ind)" currentValue="-10" name="Parameter_03" unitType="无量纲" reallyDefaultValue="-10" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="-1" outputMin="0" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dicType="0" divideGroup="Group_1"/>
+     <subSysParameter type="0" defaultValue="-9" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" verilogTotal="8" descriptionEn="" outputMax="0" typeAlias="" offset="0" description="constant.数值取值" descriptiveMax="-nan(ind)" currentValue="-9" name="Parameter_04" unitType="无量纲" reallyDefaultValue="1" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="-1" outputMin="0" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dicType="0" divideGroup="Group_1"/>
+     <subSysParameter type="0" defaultValue="0" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" verilogTotal="8" descriptionEn="" outputMax="0" typeAlias="" offset="0" description="请输入描述" descriptiveMax="-nan(ind)" currentValue="0" name="Parameter_05" unitType="无量纲" reallyDefaultValue="" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="-1" outputMin="0" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dicType="0" divideGroup="Group_1"/>
+     <subSysParameter type="0" defaultValue="0" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" verilogTotal="8" descriptionEn="" outputMax="0" typeAlias="" offset="0" description=" " descriptiveMax="-nan(ind)" currentValue="0" name="Parameter_06" unitType="无量纲" reallyDefaultValue="" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="-1" outputMin="0" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dicType="0" divideGroup="Group_1"/>
+     <subSysParameter type="0" defaultValue="0" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" verilogTotal="8" descriptionEn="" outputMax="0" typeAlias="" offset="0" description=" " descriptiveMax="-nan(ind)" currentValue="0" name="Parameter_07" unitType="无量纲" reallyDefaultValue="" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="-1" outputMin="0" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dicType="0" divideGroup="Group_1"/>
+     <subSysParameter type="7" defaultValue="0" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" verilogTotal="8" descriptionEn="" outputMax="127" typeAlias="" offset="0" description=" " descriptiveMax="-nan(ind)" currentValue="0" name="Parameter_08" unitType="无量纲" reallyDefaultValue="0" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="-1" outputMin="-128" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dicType="0" divideGroup="Group_2"/>
+     <subSysParameter type="0" defaultValue="" verilogSigned="1" unitTypeEn="" calibrationValue="0" isCodeGenEnable="1" indexType="0" verilogTotal="8" descriptionEn="" outputMax="0" typeAlias="" offset="0" description=" " descriptiveMax="-nan(ind)" currentValue="0" name="Table_01" unitType="无量纲" reallyDefaultValue="0" isCalibration="0" uint="-" storageType="0" verilogFractional="0" isCalibType="1" keywords="0" dimension="" dataTypeAlias="" outputMin="0" varAliasName="" descriptiveMin="-nan(ind)" verilogUsing="0" id="0" dataType="0" dicType="2" indexTypeAlias="" divideGroup="Group_1">
+      <interoplationHeader>x,y</interoplationHeader>
+      <interoplationType>0</interoplationType>
+      <inputVars>
+       <var alias="" storeType="0" keys="2" staticInit="true" name="x" memClass="" memSec=""/>
+      </inputVars>
+      <outputVars>
+       <var alias="" storeType="0" keys="2" staticInit="true" name="y" memClass="" memSec=""/>
+      </outputVars>
+      <defaultInteroplationHeader>x,y</defaultInteroplationHeader>
+      <csvData>
+       <currentData>
+        <x>0,5,15,35,75</x>
+        <y>1,10,45,70,75</y>
+       </currentData>
+       <defaultData>
+        <x>0,5,15,35,75</x>
+        <y>0,10,45,70,75</y>
+       </defaultData>
+      </csvData>
+     </subSysParameter>
+    </listParameter>
+    <listFmu>
+     <fmu isbuiltin="false" interpolationSource="2" isAutoSarOutCheck="0" nameDisplayMode="0" type="21" fmuguid="{bbd13fe8-3f2e-48cd-b3b7-618a5e85645d}" aliasType="" isCalibration="0" ports="请选择..." DependLibType="0" isAutoSarOutEnumType="" description="" interpolationName="" isAutoSarOutDimRow="1" enumType="" busType="" elements="请选择..." isUseInterpolation="0" subId="{9cea6477-57a0-420a-ac76-a83b9ff4e1f6}" dataDictName="" backwardType="0" moduleType="18" portPosition="3" subsystemInterpolationName="" outType="-1" isAutoSarOutBusType="" isCommented="false" irvMode="" irvName="" name="constant_out1" accessMode="ImplicitSend" portNo="0" requirementsLinks="" isGlobalVar="1" isDataDicType="0" isCalibType="1" isAutoSarOutDimCol="1" isAutoSarOutType="-1">
+      <var operator="13" verilogFractional="0" verilogUsing="0" memClassName="" dataDicName="" userDataType="" type="0" dimension="-1" matrixDataInfo="[0]" valueReference="0" verilogTotal="8" outputMode="0" initOutputValue="" maxValue="0" dataLabelSysInPortType="0" varAliasName="" aliasType="" measurementName="" keyWords="0" variability="4" storageType="0" descriptionForCompile="" dataLabelType="0" currentvalue="" offset="0" globalparastr="" description="" isShowAllLabel="-1" enumType="" busType="" causality="0" guid="in0" startvalue="0" id="0" verilogSigned="1" aliasName="" gain="0" minValue="0" name="in0" isDelay="0" isGlobalVar="1" displayName=""/>
+      <requireFiles/>
+     </fmu>
+     <fmu type="21" interpolationSource="2" nameDisplayMode="0" backwardType="0" interpolationName="" subsystemInterpolationName="" requirementsLinks="" enumType="" isDataDicType="0" isCommented="false" fmuguid="{2369b4b0-95f8-421d-8534-743165567555}" isbuiltin="false" aliasType="" busType="" description="" name="constant" moduleType="1" isCalibration="0" isCalibType="1" isMatrix="0" outType="-1" DependLibType="0" isGlobalVar="0" subId="{9cea6477-57a0-420a-ac76-a83b9ff4e1f6}" isUseInterpolation="0" dataDictName="">
+      <var operator="1" verilogFractional="0" verilogUsing="0" memClassName="" dataDicName="" userDataType="" type="0" dimension="-1" matrixDataInfo="[0]" valueReference="0" verilogTotal="8" outputMode="0" initOutputValue="0.0" maxValue="0" dataLabelSysInPortType="0" varAliasName="" aliasType="" measurementName="" keyWords="0" variability="4" storageType="0" descriptionForCompile="" dataLabelType="0" currentvalue="1" offset="0" globalparastr="" description="" isShowAllLabel="-1" enumType="" busType="" causality="1" guid="out1" startvalue="1" id="0" verilogSigned="1" aliasName="" gain="0" minValue="0" name="out1" isDelay="0" isGlobalVar="0" displayName=""/>
+      <var type="0" valueReference="0" matrixDataInfo="[0]" verilogSigned="1" dataLabelSysInPortType="0" verilogTotal="8" globalparastr="-9" causality="2" variability="2" enumType="" descriptionForCompile="" aliasType="" busType="" description="常量参数,控制常量输出值" userDataType="" initOutputValue="0.0" name="ParamVal" verilogFractional="0" currentvalue="-9" displayName="" dimension="-1" dataLabelType="0" varAliasName="" startvalue="1" id="0" verilogUsing="0" guid="ParamVal" outputMode="0" isDelay="0" operator="1"/>
+      <var type="6" valueReference="0" matrixDataInfo="[0]" verilogSigned="1" dataLabelSysInPortType="0" verilogTotal="8" globalparastr="[0]" causality="3" variability="2" enumType="" descriptionForCompile="" aliasType="" busType="" description="常量矩阵参数,控制矩阵输出值" userDataType="" initOutputValue="0.0" name="para" verilogFractional="0" currentvalue="[0]" displayName="" dimension="-1" dataLabelType="0" varAliasName="" startvalue="[0]" id="0" verilogUsing="0" guid="para" outputMode="0" isDelay="0" operator="14"/>
+      <requireFiles/>
+     </fmu>
+    </listFmu>
+    <listSateFlowSubSystem/>
+    <listMux/>
+    <listDeMux/>
+    <listGoFrom/>
+    <listGoTo/>
+    <ModifiedVar/>
+    <markVarList/>
+    <listPort/>
+    <listBus/>
+    <connections>
+     <connection id="{72884fdd-abbe-410b-bc74-469baf78fa04}" isManual="0" lineOperation="0" isBranch="0">
+      <source fmutype="21" guid="" ownerMetaGuid="" connectorVarName="out1" connectorVarId="out1" ownerMetaName="" outputvardiplayname="" itemName="constant" type="fmu"/>
+      <sink fmutype="21" guid="" ownerMetaGuid="" connectorVarName="in0" connectorVarId="in0" ownerMetaName="" outputvardiplayname="" itemName="constant_out1" type="fmu"/>
+      <pathData>974|240|1014|240|1054|240|</pathData>
+     </connection>
+    </connections>
+    <listFault/>
+    <listGroup/>
+   </meta>
+  </listSubMeta>
+  <dataDictionary/>
+  <listFmu/>
+  <listSateFlowSubSystem/>
+  <listMux/>
+  <listDeMux/>
+  <listGoFrom/>
+  <listGoTo/>
+  <ModifiedVar/>
+  <markVarList/>
+  <listPort/>
+  <listBus/>
+  <connections/>
+  <listFault/>
+  <listGroup/>
+ </meta>
+</project>

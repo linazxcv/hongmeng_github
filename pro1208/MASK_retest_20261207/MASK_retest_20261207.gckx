@@ -1,0 +1,901 @@
+{
+    "blockLibraries": [
+        "core"
+    ],
+    "metadata": {
+        "author": "GCKontrol-11.1.0",
+        "createdAt": "2026-12-08T13:45:45",
+        "name": "MASK_retest_20261207",
+        "version": "1.0.0"
+    },
+    "model": {
+        "annotations": [
+        ],
+        "blockInstances": [
+            {
+                "description": "",
+                "displayName": "MaskTestSubsystem",
+                "instanceId": "c2a80e61-5b2c-4024-98e1-89166924e2e9",
+                "orientation": "right",
+                "position": {
+                    "x": 315,
+                    "y": 178
+                },
+                "size": {
+                    "height": 152,
+                    "width": 344
+                },
+                "subsystem": {
+                    "annotations": [
+                    ],
+                    "blockInstances": [
+                        {
+                            "description": "",
+                            "displayName": "MaskTestConstant",
+                            "instanceId": "abcc94d5-d786-4818-b90c-8c6049049914",
+                            "orientation": "right",
+                            "parameters": {
+                                "constValue": "5",
+                                "isMatrixConstant": false
+                            },
+                            "ports": [
+                                {
+                                    "causality": "output",
+                                    "name": "out"
+                                }
+                            ],
+                            "position": {
+                                "x": 936,
+                                "y": 352
+                            },
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 52,
+                                "width": 92
+                            },
+                            "typeId": "Constant"
+                        },
+                        {
+                            "description": "",
+                            "displayName": "PortIn1_flow",
+                            "instanceId": "11afe300-d9ca-4048-9def-0c9c97aba242",
+                            "orientation": "right",
+                            "parameters": {
+                                "bkColor": "#ff0000",
+                                "blockMark": "P",
+                                "fixTemplateName": "",
+                                "isBlock": true,
+                                "isFixTemplate": true,
+                                "isInput": true,
+                                "loclTemplateFile": "",
+                                "partnerGUID": "{a3507f7c-4518-4a0a-b881-87f1f0fc03cc}",
+                                "portNo": 1,
+                                "portPosition": 2,
+                                "subType": 1
+                            },
+                            "ports": [
+                                {
+                                    "causality": "input",
+                                    "name": "signal_2"
+                                }
+                            ],
+                            "position": {
+                                "x": 936,
+                                "y": 532
+                            },
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 56,
+                                "width": 88
+                            },
+                            "typeId": "Port"
+                        },
+                        {
+                            "description": "",
+                            "displayName": "PortIn1_potential",
+                            "instanceId": "a3507f7c-4518-4a0a-b881-87f1f0fc03cc",
+                            "orientation": "right",
+                            "parameters": {
+                                "bkColor": "#ff0000",
+                                "blockMark": "P",
+                                "fixTemplateName": "",
+                                "isBlock": true,
+                                "isFixTemplate": true,
+                                "isInput": true,
+                                "loclTemplateFile": "",
+                                "partnerGUID": "{11afe300-d9ca-4048-9def-0c9c97aba242}",
+                                "portNo": 1,
+                                "portPosition": 2,
+                                "subType": 0
+                            },
+                            "ports": [
+                                {
+                                    "causality": "output",
+                                    "name": "signal_1"
+                                }
+                            ],
+                            "position": {
+                                "x": 816,
+                                "y": 532
+                            },
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 56,
+                                "width": 88
+                            },
+                            "typeId": "Port"
+                        },
+                        {
+                            "description": "",
+                            "displayName": "PortIn_flow",
+                            "instanceId": "225847f3-18f7-43c0-acd4-6765cbbb22e8",
+                            "orientation": "right",
+                            "parameters": {
+                                "bkColor": "#ffc27d",
+                                "blockMark": "P",
+                                "fixTemplateName": "",
+                                "isBlock": true,
+                                "isFixTemplate": true,
+                                "isInput": true,
+                                "loclTemplateFile": "",
+                                "partnerGUID": "{3f9afb1e-07d2-4903-b925-27967d8576fc}",
+                                "portNo": 0,
+                                "portPosition": 2,
+                                "subType": 1
+                            },
+                            "ports": [
+                                {
+                                    "causality": "input",
+                                    "name": "signal_2"
+                                }
+                            ],
+                            "position": {
+                                "x": 936,
+                                "y": 444
+                            },
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 56,
+                                "width": 88
+                            },
+                            "typeId": "Port"
+                        },
+                        {
+                            "description": "",
+                            "displayName": "PortIn_potential",
+                            "instanceId": "3f9afb1e-07d2-4903-b925-27967d8576fc",
+                            "orientation": "right",
+                            "parameters": {
+                                "bkColor": "#ffc27d",
+                                "blockMark": "P",
+                                "fixTemplateName": "",
+                                "isBlock": true,
+                                "isFixTemplate": true,
+                                "isInput": true,
+                                "loclTemplateFile": "",
+                                "partnerGUID": "{225847f3-18f7-43c0-acd4-6765cbbb22e8}",
+                                "portNo": 0,
+                                "portPosition": 2,
+                                "subType": 0
+                            },
+                            "ports": [
+                                {
+                                    "causality": "output",
+                                    "name": "signal_1"
+                                }
+                            ],
+                            "position": {
+                                "x": 816,
+                                "y": 444
+                            },
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 56,
+                                "width": 88
+                            },
+                            "typeId": "Port"
+                        },
+                        {
+                            "description": "",
+                            "displayName": "PortOut1_flow",
+                            "instanceId": "07ba4ab2-7ad7-4b30-8d0c-e1572eb9ffb7",
+                            "orientation": "right",
+                            "parameters": {
+                                "bkColor": "#ffed00",
+                                "blockMark": "P",
+                                "fixTemplateName": "",
+                                "isBlock": true,
+                                "isFixTemplate": true,
+                                "isInput": false,
+                                "loclTemplateFile": "",
+                                "partnerGUID": "{26f94b28-cbca-43a2-83ab-07911217222a}",
+                                "portNo": 4,
+                                "portPosition": 3,
+                                "subType": 1
+                            },
+                            "ports": [
+                                {
+                                    "causality": "output",
+                                    "name": "signal_2"
+                                }
+                            ],
+                            "position": {
+                                "x": 1208,
+                                "y": 712
+                            },
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 56,
+                                "width": 88
+                            },
+                            "typeId": "Port"
+                        },
+                        {
+                            "description": "",
+                            "displayName": "PortOut1_potential",
+                            "instanceId": "26f94b28-cbca-43a2-83ab-07911217222a",
+                            "orientation": "right",
+                            "parameters": {
+                                "bkColor": "#ffed00",
+                                "blockMark": "P",
+                                "fixTemplateName": "",
+                                "isBlock": true,
+                                "isFixTemplate": true,
+                                "isInput": false,
+                                "loclTemplateFile": "",
+                                "partnerGUID": "{07ba4ab2-7ad7-4b30-8d0c-e1572eb9ffb7}",
+                                "portNo": 4,
+                                "portPosition": 3,
+                                "subType": 0
+                            },
+                            "ports": [
+                                {
+                                    "causality": "input",
+                                    "name": "signal_1"
+                                }
+                            ],
+                            "position": {
+                                "x": 1088,
+                                "y": 712
+                            },
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 56,
+                                "width": 88
+                            },
+                            "typeId": "Port"
+                        },
+                        {
+                            "description": "",
+                            "displayName": "PortOut_flow",
+                            "instanceId": "f7255ec6-4e1e-4d32-b07d-a5a0dc480a7a",
+                            "orientation": "right",
+                            "parameters": {
+                                "bkColor": "#00ff00",
+                                "blockMark": "P",
+                                "fixTemplateName": "",
+                                "isBlock": true,
+                                "isFixTemplate": true,
+                                "isInput": false,
+                                "loclTemplateFile": "",
+                                "partnerGUID": "{fdcd1343-7923-4542-858a-7746ea9ec4ad}",
+                                "portNo": 3,
+                                "portPosition": 3,
+                                "subType": 1
+                            },
+                            "ports": [
+                                {
+                                    "causality": "output",
+                                    "name": "signal_2"
+                                }
+                            ],
+                            "position": {
+                                "x": 1208,
+                                "y": 624
+                            },
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 56,
+                                "width": 88
+                            },
+                            "typeId": "Port"
+                        },
+                        {
+                            "description": "",
+                            "displayName": "PortOut_potential",
+                            "instanceId": "fdcd1343-7923-4542-858a-7746ea9ec4ad",
+                            "orientation": "right",
+                            "parameters": {
+                                "bkColor": "#00ff00",
+                                "blockMark": "P",
+                                "fixTemplateName": "",
+                                "isBlock": true,
+                                "isFixTemplate": true,
+                                "isInput": false,
+                                "loclTemplateFile": "",
+                                "partnerGUID": "{f7255ec6-4e1e-4d32-b07d-a5a0dc480a7a}",
+                                "portNo": 3,
+                                "portPosition": 3,
+                                "subType": 0
+                            },
+                            "ports": [
+                                {
+                                    "causality": "input",
+                                    "name": "signal_1"
+                                }
+                            ],
+                            "position": {
+                                "x": 1088,
+                                "y": 624
+                            },
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 56,
+                                "width": 88
+                            },
+                            "typeId": "Port"
+                        }
+                    ],
+                    "connections": [
+                        {
+                            "displayName": "{1ac7dc18-5a99-47b2-b099-da9f124c9d64}",
+                            "routingPoints": [
+                                {
+                                    "x": 982,
+                                    "y": 352
+                                },
+                                {
+                                    "x": 1022,
+                                    "y": 352
+                                },
+                                {
+                                    "x": 1062,
+                                    "y": 352
+                                }
+                            ],
+                            "source": {
+                                "instanceId": "abcc94d5-d786-4818-b90c-8c6049049914",
+                                "itemName": "MaskTestConstant",
+                                "portName": "out"
+                            },
+                            "target": {
+                                "instanceId": "fba35dd2-ff04-4e68-9283-611301953c38",
+                                "itemName": "MaskTestConstant_out1",
+                                "portName": "u"
+                            }
+                        }
+                    ],
+                    "displayName": "MaskTestSubsystem",
+                    "instanceId": "c2a80e61-5b2c-4024-98e1-89166924e2e9",
+                    "kind": "virtual",
+                    "packaging": "inline",
+                    "subsystemDict": {
+                        "lookupTables": [
+                            {
+                                "name": "Table_01",
+                                "table": {
+                                    "columns": [
+                                        {
+                                            "name": "t",
+                                            "values": [
+                                                "0,1,1.01,3,3.01,5,5.01,10"
+                                            ]
+                                        },
+                                        {
+                                            "name": "y",
+                                            "values": [
+                                                "0,0,-0.5,-0.01,0.01,0.01,0,0"
+                                            ]
+                                        }
+                                    ],
+                                    "dataType": "real",
+                                    "indexType": "real",
+                                    "kind": "oneDim"
+                                },
+                                "vars": [
+                                    {
+                                        "name": "y",
+                                        "staticInit": false
+                                    }
+                                ]
+                            }
+                        ],
+                        "parameters": [
+                            {
+                                "codeGen": {
+                                    "staticInit": false,
+                                    "storageType": "export"
+                                },
+                                "dataType": "real",
+                                "defaultValue": "0",
+                                "name": "Parameter_00",
+                                "quantity": "无量纲"
+                            },
+                            {
+                                "codeGen": {
+                                    "staticInit": false,
+                                    "storageType": "export"
+                                },
+                                "dataType": "int8",
+                                "defaultValue": "0",
+                                "name": "Parameter_01",
+                                "quantity": "无量纲"
+                            },
+                            {
+                                "codeGen": {
+                                    "staticInit": false,
+                                    "storageType": "export"
+                                },
+                                "dataType": "real",
+                                "defaultValue": "0",
+                                "name": "Parameter_02",
+                                "quantity": "无量纲"
+                            },
+                            {
+                                "codeGen": {
+                                    "staticInit": false,
+                                    "storageType": "export"
+                                },
+                                "dataType": "real",
+                                "defaultValue": "5",
+                                "description": "MaskTestConstant.数值取值",
+                                "name": "Parameter_03",
+                                "quantity": "无量纲"
+                            },
+                            {
+                                "codeGen": {
+                                    "staticInit": false,
+                                    "storageType": "export"
+                                },
+                                "dataType": "boolean",
+                                "defaultValue": "0",
+                                "name": "Parameter_05",
+                                "quantity": "无量纲"
+                            },
+                            {
+                                "codeGen": {
+                                    "staticInit": false,
+                                    "storageType": "export"
+                                },
+                                "dataType": "int8",
+                                "defaultValue": "0",
+                                "name": "Parameter_06",
+                                "quantity": "无量纲"
+                            },
+                            {
+                                "codeGen": {
+                                    "staticInit": false,
+                                    "storageType": "export"
+                                },
+                                "dataType": "real",
+                                "defaultValue": "0",
+                                "description": "请输入描述",
+                                "name": "Parameter_07",
+                                "quantity": "无量纲"
+                            },
+                            {
+                                "codeGen": {
+                                    "staticInit": false,
+                                    "storageType": "export"
+                                },
+                                "dataType": "real",
+                                "defaultValue": "0",
+                                "name": "Parameter_08",
+                                "quantity": "无量纲"
+                            }
+                        ]
+                    },
+                    "subsystemPorts": [
+                        {
+                            "description": "",
+                            "direction": "input",
+                            "displayName": "In",
+                            "instanceId": "1225d468-2060-495b-be48-64e438068983",
+                            "parameters": {
+                                "autoSar": {
+                                    "accessMode": "ImplicitReceive",
+                                    "elemType": "请选择...",
+                                    "portType": "请选择..."
+                                },
+                                "column": 1,
+                                "initValue": "0",
+                                "port": 1,
+                                "row": 1
+                            },
+                            "portBindings": [
+                                {
+                                    "enabled": true,
+                                    "globalName": "In",
+                                    "portName": "y",
+                                    "storageType": "export"
+                                }
+                            ],
+                            "portNumber": 2,
+                            "position": {
+                                "x": 1088,
+                                "y": 440
+                            },
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "typeId": "Inport"
+                        },
+                        {
+                            "description": "",
+                            "direction": "output",
+                            "displayName": "MaskTestConstant_out1",
+                            "instanceId": "fba35dd2-ff04-4e68-9283-611301953c38",
+                            "parameters": {
+                                "autoSar": {
+                                    "accessMode": "ImplicitSend",
+                                    "elemType": "请选择...",
+                                    "irvMode": "",
+                                    "irvName": "",
+                                    "portType": "请选择..."
+                                },
+                                "column": 0,
+                                "keepValue": true,
+                                "port": 0,
+                                "row": 0,
+                                "typeCheck": false
+                            },
+                            "portBindings": [
+                                {
+                                    "enabled": true,
+                                    "globalName": "MaskTestConstant_out1",
+                                    "portName": "u",
+                                    "storageType": "export"
+                                }
+                            ],
+                            "portNumber": 1,
+                            "position": {
+                                "x": 1088,
+                                "y": 352
+                            },
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "typeId": "Outport"
+                        },
+                        {
+                            "description": "",
+                            "direction": "output",
+                            "displayName": "Out",
+                            "instanceId": "dce3adec-34af-4f3c-9515-302906c51366",
+                            "parameters": {
+                                "autoSar": {
+                                    "accessMode": "ImplicitSend",
+                                    "elemType": "请选择...",
+                                    "irvMode": "",
+                                    "irvName": "",
+                                    "portType": "请选择..."
+                                },
+                                "column": 0,
+                                "keepValue": true,
+                                "port": 2,
+                                "row": 0,
+                                "typeCheck": false
+                            },
+                            "portBindings": [
+                                {
+                                    "enabled": true,
+                                    "globalName": "Out",
+                                    "portName": "u",
+                                    "storageType": "export"
+                                }
+                            ],
+                            "portNumber": 3,
+                            "position": {
+                                "x": 1088,
+                                "y": 532
+                            },
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "typeId": "Outport"
+                        }
+                    ]
+                },
+                "typeId": "Subsystem"
+            },
+            {
+                "description": "",
+                "displayName": "Subsystem1",
+                "instanceId": "9cea6477-57a0-420a-ac76-a83b9ff4e1f6",
+                "orientation": "right",
+                "position": {
+                    "x": 874,
+                    "y": 147
+                },
+                "size": {
+                    "height": 144,
+                    "width": 192
+                },
+                "subsystem": {
+                    "annotations": [
+                    ],
+                    "blockInstances": [
+                        {
+                            "description": "",
+                            "displayName": "constant",
+                            "instanceId": "2369b4b0-95f8-421d-8534-743165567555",
+                            "orientation": "right",
+                            "parameters": {
+                                "constValue": "-9",
+                                "isMatrixConstant": false
+                            },
+                            "ports": [
+                                {
+                                    "causality": "output",
+                                    "name": "out"
+                                }
+                            ],
+                            "position": {
+                                "x": 928,
+                                "y": 240
+                            },
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "size": {
+                                "height": 52,
+                                "width": 92
+                            },
+                            "typeId": "Constant"
+                        }
+                    ],
+                    "connections": [
+                        {
+                            "displayName": "{72884fdd-abbe-410b-bc74-469baf78fa04}",
+                            "routingPoints": [
+                                {
+                                    "x": 974,
+                                    "y": 240
+                                },
+                                {
+                                    "x": 1014,
+                                    "y": 240
+                                },
+                                {
+                                    "x": 1054,
+                                    "y": 240
+                                }
+                            ],
+                            "source": {
+                                "instanceId": "2369b4b0-95f8-421d-8534-743165567555",
+                                "itemName": "constant",
+                                "portName": "out"
+                            },
+                            "target": {
+                                "instanceId": "bbd13fe8-3f2e-48cd-b3b7-618a5e85645d",
+                                "itemName": "constant_out1",
+                                "portName": "u"
+                            }
+                        }
+                    ],
+                    "displayName": "Subsystem1",
+                    "instanceId": "9cea6477-57a0-420a-ac76-a83b9ff4e1f6",
+                    "kind": "virtual",
+                    "packaging": "inline",
+                    "subsystemDict": {
+                        "lookupTables": [
+                            {
+                                "name": "Table_01",
+                                "table": {
+                                    "columns": [
+                                        {
+                                            "name": "x",
+                                            "values": [
+                                                "0,5,15,35,75"
+                                            ]
+                                        },
+                                        {
+                                            "name": "y",
+                                            "values": [
+                                                "1,10,45,70,75"
+                                            ]
+                                        }
+                                    ],
+                                    "dataType": "real",
+                                    "indexType": "real",
+                                    "kind": "oneDim"
+                                },
+                                "vars": [
+                                    {
+                                        "name": "x",
+                                        "staticInit": true
+                                    },
+                                    {
+                                        "name": "y",
+                                        "staticInit": true
+                                    }
+                                ]
+                            }
+                        ],
+                        "parameters": [
+                            {
+                                "codeGen": {
+                                    "staticInit": false,
+                                    "storageType": "export"
+                                },
+                                "dataType": "int8",
+                                "defaultValue": "0",
+                                "name": "Parameter_01",
+                                "quantity": "无量纲"
+                            },
+                            {
+                                "codeGen": {
+                                    "staticInit": false,
+                                    "storageType": "export"
+                                },
+                                "dataType": "int8",
+                                "defaultValue": "0",
+                                "name": "Parameter_02",
+                                "quantity": "无量纲"
+                            },
+                            {
+                                "codeGen": {
+                                    "staticInit": false,
+                                    "storageType": "export"
+                                },
+                                "dataType": "boolean",
+                                "defaultValue": "-10",
+                                "name": "Parameter_03",
+                                "quantity": "无量纲"
+                            },
+                            {
+                                "codeGen": {
+                                    "staticInit": false,
+                                    "storageType": "export"
+                                },
+                                "dataType": "real",
+                                "defaultValue": "-9",
+                                "description": "constant.数值取值",
+                                "name": "Parameter_04",
+                                "quantity": "无量纲"
+                            },
+                            {
+                                "codeGen": {
+                                    "staticInit": false,
+                                    "storageType": "export"
+                                },
+                                "dataType": "real",
+                                "defaultValue": "0",
+                                "description": "请输入描述",
+                                "name": "Parameter_05",
+                                "quantity": "无量纲"
+                            },
+                            {
+                                "codeGen": {
+                                    "staticInit": false,
+                                    "storageType": "export"
+                                },
+                                "dataType": "real",
+                                "defaultValue": "0",
+                                "name": "Parameter_06",
+                                "quantity": "无量纲"
+                            },
+                            {
+                                "codeGen": {
+                                    "staticInit": false,
+                                    "storageType": "export"
+                                },
+                                "dataType": "real",
+                                "defaultValue": "0",
+                                "name": "Parameter_07",
+                                "quantity": "无量纲"
+                            },
+                            {
+                                "codeGen": {
+                                    "staticInit": false,
+                                    "storageType": "export"
+                                },
+                                "dataType": "int8",
+                                "defaultValue": "0",
+                                "name": "Parameter_08",
+                                "quantity": "无量纲"
+                            }
+                        ]
+                    },
+                    "subsystemPorts": [
+                        {
+                            "description": "",
+                            "direction": "output",
+                            "displayName": "constant_out1",
+                            "instanceId": "bbd13fe8-3f2e-48cd-b3b7-618a5e85645d",
+                            "parameters": {
+                                "autoSar": {
+                                    "accessMode": "ImplicitSend",
+                                    "elemType": "请选择...",
+                                    "irvMode": "",
+                                    "irvName": "",
+                                    "portType": "请选择..."
+                                },
+                                "column": 0,
+                                "keepValue": true,
+                                "port": 0,
+                                "row": 0,
+                                "typeCheck": false
+                            },
+                            "portNumber": 1,
+                            "position": {
+                                "x": 1080,
+                                "y": 240
+                            },
+                            "signalAttr": {
+                                "attrSource": "user",
+                                "calibration": 0,
+                                "fixptMode": "none",
+                                "offset": 0
+                            },
+                            "typeId": "Outport"
+                        }
+                    ]
+                },
+                "typeId": "Subsystem"
+            }
+        ],
+        "connections": [
+        ],
+        "displayName": "DefaultProject",
+        "subsystemPorts": [
+        ]
+    }
+}
