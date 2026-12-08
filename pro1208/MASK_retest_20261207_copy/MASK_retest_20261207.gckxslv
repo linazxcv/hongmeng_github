@@ -1,0 +1,73 @@
+{
+    "baseSolver": {
+        "fixedStep": {
+            "solverMode": "discrete"
+        },
+        "mode": "fixed-step"
+    },
+    "gckontrolExt": {
+        "algebraicLoop": {
+            "diagIsError": true,
+            "loops": [
+            ]
+        },
+        "cvodeBackup": {
+            "absTol": "1e-5",
+            "baumgarteAlpha": "5",
+            "baumgarteBeta": "5",
+            "baumgarteStepSize": "1e-5",
+            "dMaxStep": "0.001",
+            "dMinStep": "1e-9",
+            "relTol": "1e-5",
+            "solverMethod": 0,
+            "solverType": 0
+        },
+        "formatVersion": 1,
+        "projectTime": {
+            "beforeSimulationStartSystemTimeCheck": true,
+            "sampleTimeText": "0.01",
+            "simStartTime": "0",
+            "simStartTimeGD": "",
+            "simStartTimeGPST": "",
+            "simStartTimeJD": 0,
+            "simStartTimeMJD": 51544.5,
+            "simStepTimeText": "0.01",
+            "simTimeType": 0,
+            "systemTimeCheck": true,
+            "timeUnit": 0
+        },
+        "rootSolver": {
+            "continuousMethod": 2,
+            "dlkOperType": 0,
+            "isHaveEventInCvode": false,
+            "solverStep": 0,
+            "solverType": 0,
+            "stepList": "1",
+            "stepMultiple": "1",
+            "subEnableType": 0
+        },
+        "trimSettings": [
+            {
+                "iterVarQuote": [
+                ],
+                "iterationVar": [
+                ],
+                "resiVarQuote": [
+                ],
+                "residualsVar": [
+                ],
+                "selectedVars": [
+                ],
+                "trimAttempts": 500,
+                "trimId": "{f4b392b7-fca8-41bb-bbe9-b6509a8c7c90}",
+                "trimIsEnable": false,
+                "trimIsOneCalcul": false,
+                "trimIterations": 0,
+                "trimName": "trim_01"
+            }
+        ]
+    },
+    "sampleTime": 0.01,
+    "stopTime": 10,
+    "timeStep": 0.01
+}

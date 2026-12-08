@@ -1,0 +1,725 @@
+{
+    "blockLibraries": [
+        "core"
+    ],
+    "externalLibraries": [
+        {
+            "absPath": "C:/GC/GCAir11.1.0/GCKontrol/GcWorkSpace/BuiltInModelLibrary/MBS/MBS.gckxlib",
+            "displayName": "MBS",
+            "instanceId": "c2936e9d-81d1-4fac-859d-e09ba1a03c10"
+        }
+    ],
+    "metadata": {
+        "author": "GCKontrol-11.1.0",
+        "createdAt": "2026-12-08T14:20:06",
+        "name": "TrimFourBar",
+        "version": "1.0.0"
+    },
+    "model": {
+        "annotations": [
+        ],
+        "blockInstances": [
+            {
+                "description": "固定参考坐标系",
+                "displayName": "Base",
+                "instanceId": "daf645ae-25f3-434c-854c-bfb87b3b73e2",
+                "orientation": "right",
+                "packaging": "inline",
+                "position": {
+                    "x": 132,
+                    "y": 288
+                },
+                "size": {
+                    "height": 124,
+                    "width": 124
+                },
+                "subsystemRef": "MBS/Ground",
+                "typeId": "Subsystem"
+            },
+            {
+                "description": "单自由度转动关节",
+                "displayName": "Rev1",
+                "instanceId": "46ac2c96-72bf-4595-9fb2-06c78204a533",
+                "orientation": "right",
+                "packaging": "inline",
+                "parameters": {
+                    "phi0": "30",
+                    "r_B": "[-0.5 0 0]"
+                },
+                "position": {
+                    "x": 332,
+                    "y": 140
+                },
+                "size": {
+                    "height": 120,
+                    "width": 120
+                },
+                "subsystemRef": "MBS/RevoluteJoint",
+                "typeId": "Subsystem"
+            },
+            {
+                "description": "具有6个自由度的刚体",
+                "displayName": "Crank1",
+                "instanceId": "b869a165-91d3-46ed-b43d-034d5ebc1a75",
+                "orientation": "right",
+                "packaging": "inline",
+                "parameters": {
+                    "J": "[0.001 0 0;0 0.0833333333 0;0 0 0.0833333333]"
+                },
+                "position": {
+                    "x": 532,
+                    "y": 140
+                },
+                "size": {
+                    "height": 144,
+                    "width": 144
+                },
+                "subsystemRef": "MBS/Body",
+                "typeId": "Subsystem"
+            },
+            {
+                "description": "球关节（球铰）",
+                "displayName": "Sph2",
+                "instanceId": "2453ff7f-ba9a-455e-9a27-cac2887c0cdb",
+                "orientation": "right",
+                "packaging": "inline",
+                "parameters": {
+                    "r_A": "[0.5 0 0]",
+                    "r_B": "[-0.5 0 0]"
+                },
+                "position": {
+                    "x": 732,
+                    "y": 140
+                },
+                "size": {
+                    "height": 120,
+                    "width": 120
+                },
+                "subsystemRef": "MBS/SphericalJoint",
+                "typeId": "Subsystem"
+            },
+            {
+                "description": "具有6个自由度的刚体",
+                "displayName": "Coupler",
+                "instanceId": "54548081-d519-469f-91fd-561a2c24329c",
+                "orientation": "right",
+                "packaging": "inline",
+                "parameters": {
+                    "J": "[0.001 0 0;0 0.0833333333 0;0 0 0.0833333333]"
+                },
+                "position": {
+                    "x": 932,
+                    "y": 140
+                },
+                "size": {
+                    "height": 144,
+                    "width": 144
+                },
+                "subsystemRef": "MBS/Body",
+                "typeId": "Subsystem"
+            },
+            {
+                "description": "隐式关节（IDA）",
+                "displayName": "Uni3",
+                "instanceId": "6b9b91a1-4dde-468a-ab09-29638441d9d7",
+                "orientation": "right",
+                "packaging": "inline",
+                "parameters": {
+                    "alpha": "20",
+                    "ang0": "[180 0 90]",
+                    "angles_A": "[0 0 90]",
+                    "angles_B": "[0 90 0]",
+                    "beta": "20",
+                    "jtype": "5",
+                    "r_A": "[0.5 0 0]",
+                    "r_B": "[0.5 0 0]"
+                },
+                "position": {
+                    "x": 1132,
+                    "y": 140
+                },
+                "size": {
+                    "height": 120,
+                    "width": 120
+                },
+                "subsystemRef": "MBS/Joint",
+                "typeId": "Subsystem"
+            },
+            {
+                "description": "具有6个自由度的刚体",
+                "displayName": "Crank2",
+                "instanceId": "12a08837-16cd-456f-a0d5-fe26fcb363ed",
+                "orientation": "right",
+                "packaging": "inline",
+                "parameters": {
+                    "J": "[0.001 0 0;0 0.0833333333 0;0 0 0.0833333333]"
+                },
+                "position": {
+                    "x": 1332,
+                    "y": 140
+                },
+                "size": {
+                    "height": 144,
+                    "width": 144
+                },
+                "subsystemRef": "MBS/Body",
+                "typeId": "Subsystem"
+            },
+            {
+                "description": "单自由度转动关节",
+                "displayName": "Rev4",
+                "instanceId": "c95c8f7f-9c82-4535-be8e-78a7b8e3e16f",
+                "orientation": "right",
+                "packaging": "inline",
+                "parameters": {
+                    "r_A": "[1 0 0]",
+                    "r_B": "[-0.5 0 0]"
+                },
+                "position": {
+                    "x": 1184.6881720430106,
+                    "y": 402.36559139784947
+                },
+                "size": {
+                    "height": 120,
+                    "width": 120
+                },
+                "subsystemRef": "MBS/RevoluteJoint",
+                "typeId": "Subsystem"
+            }
+        ],
+        "connections": [
+            {
+                "displayName": "{bd8287bc-6d37-45c8-9f50-02d9a2e3e69d}",
+                "routingPoints": [
+                    {
+                        "x": 201,
+                        "y": 324
+                    },
+                    {
+                        "x": 233,
+                        "y": 324
+                    },
+                    {
+                        "x": 233,
+                        "y": 176
+                    },
+                    {
+                        "x": 234,
+                        "y": 176
+                    },
+                    {
+                        "x": 266,
+                        "y": 176
+                    }
+                ],
+                "source": {
+                    "instanceId": "daf645ae-25f3-434c-854c-bfb87b3b73e2",
+                    "itemName": "Base",
+                    "portName": "P"
+                },
+                "target": {
+                    "instanceId": "46ac2c96-72bf-4595-9fb2-06c78204a533",
+                    "itemName": "Rev1",
+                    "portName": "A"
+                }
+            },
+            {
+                "displayName": "{2cbde56b-24fe-498c-8ef8-ea493e39bc28}",
+                "routingPoints": [
+                    {
+                        "x": 532,
+                        "y": 219
+                    },
+                    {
+                        "x": 532,
+                        "y": 235
+                    },
+                    {
+                        "x": 444,
+                        "y": 235
+                    },
+                    {
+                        "x": 444,
+                        "y": 176
+                    },
+                    {
+                        "x": 414,
+                        "y": 176
+                    },
+                    {
+                        "x": 398,
+                        "y": 176
+                    }
+                ],
+                "source": {
+                    "instanceId": "b869a165-91d3-46ed-b43d-034d5ebc1a75",
+                    "itemName": "Crank1",
+                    "portName": "P"
+                },
+                "target": {
+                    "instanceId": "46ac2c96-72bf-4595-9fb2-06c78204a533",
+                    "itemName": "Rev1",
+                    "portName": "B"
+                }
+            },
+            {
+                "displayName": "{ae98a598-4f0b-4375-b0e9-b6fad146f1d7}",
+                "routingPoints": [
+                    {
+                        "x": 194,
+                        "y": 252
+                    },
+                    {
+                        "x": 229,
+                        "y": 252
+                    },
+                    {
+                        "x": 229,
+                        "y": 104
+                    },
+                    {
+                        "x": 262,
+                        "y": 104
+                    }
+                ],
+                "source": {
+                    "instanceId": "daf645ae-25f3-434c-854c-bfb87b3b73e2",
+                    "itemName": "Base",
+                    "portName": "init_out"
+                },
+                "target": {
+                    "instanceId": "46ac2c96-72bf-4595-9fb2-06c78204a533",
+                    "itemName": "Rev1",
+                    "portName": "init_in"
+                }
+            },
+            {
+                "displayName": "{9b871a9e-12dc-4994-ab6d-351dcf9f7442}",
+                "routingPoints": [
+                    {
+                        "x": 392,
+                        "y": 104
+                    },
+                    {
+                        "x": 422,
+                        "y": 104
+                    },
+                    {
+                        "x": 422,
+                        "y": 140
+                    },
+                    {
+                        "x": 450,
+                        "y": 140
+                    }
+                ],
+                "source": {
+                    "instanceId": "46ac2c96-72bf-4595-9fb2-06c78204a533",
+                    "itemName": "Rev1",
+                    "portName": "init_out"
+                },
+                "target": {
+                    "instanceId": "b869a165-91d3-46ed-b43d-034d5ebc1a75",
+                    "itemName": "Crank1",
+                    "portName": "init_in"
+                }
+            },
+            {
+                "displayName": "{aa0581a0-6f35-4e09-b14c-5fa5ec46317c}",
+                "routingPoints": [
+                    {
+                        "x": 532,
+                        "y": 219
+                    },
+                    {
+                        "x": 532,
+                        "y": 235
+                    },
+                    {
+                        "x": 620,
+                        "y": 235
+                    },
+                    {
+                        "x": 620,
+                        "y": 176
+                    },
+                    {
+                        "x": 650,
+                        "y": 176
+                    },
+                    {
+                        "x": 666,
+                        "y": 176
+                    }
+                ],
+                "source": {
+                    "instanceId": "b869a165-91d3-46ed-b43d-034d5ebc1a75",
+                    "itemName": "Crank1",
+                    "portName": "P"
+                },
+                "target": {
+                    "instanceId": "2453ff7f-ba9a-455e-9a27-cac2887c0cdb",
+                    "itemName": "Sph2",
+                    "portName": "A"
+                }
+            },
+            {
+                "displayName": "{77a942a2-93da-4eab-a8a4-2dd8ff4b1c31}",
+                "routingPoints": [
+                    {
+                        "x": 932,
+                        "y": 219
+                    },
+                    {
+                        "x": 932,
+                        "y": 235
+                    },
+                    {
+                        "x": 844,
+                        "y": 235
+                    },
+                    {
+                        "x": 844,
+                        "y": 176
+                    },
+                    {
+                        "x": 814,
+                        "y": 176
+                    },
+                    {
+                        "x": 798,
+                        "y": 176
+                    }
+                ],
+                "source": {
+                    "instanceId": "54548081-d519-469f-91fd-561a2c24329c",
+                    "itemName": "Coupler",
+                    "portName": "P"
+                },
+                "target": {
+                    "instanceId": "2453ff7f-ba9a-455e-9a27-cac2887c0cdb",
+                    "itemName": "Sph2",
+                    "portName": "B"
+                }
+            },
+            {
+                "displayName": "{57451b78-e407-450e-96c1-9ccdd495fe60}",
+                "routingPoints": [
+                    {
+                        "x": 604,
+                        "y": 140
+                    },
+                    {
+                        "x": 634,
+                        "y": 140
+                    },
+                    {
+                        "x": 634,
+                        "y": 104
+                    },
+                    {
+                        "x": 662,
+                        "y": 104
+                    }
+                ],
+                "source": {
+                    "instanceId": "b869a165-91d3-46ed-b43d-034d5ebc1a75",
+                    "itemName": "Crank1",
+                    "portName": "init_out"
+                },
+                "target": {
+                    "instanceId": "2453ff7f-ba9a-455e-9a27-cac2887c0cdb",
+                    "itemName": "Sph2",
+                    "portName": "init_in"
+                }
+            },
+            {
+                "displayName": "{b10abf0d-a523-44b8-805b-fd417bacf4b8}",
+                "routingPoints": [
+                    {
+                        "x": 792,
+                        "y": 104
+                    },
+                    {
+                        "x": 822,
+                        "y": 104
+                    },
+                    {
+                        "x": 822,
+                        "y": 140
+                    },
+                    {
+                        "x": 850,
+                        "y": 140
+                    }
+                ],
+                "source": {
+                    "instanceId": "2453ff7f-ba9a-455e-9a27-cac2887c0cdb",
+                    "itemName": "Sph2",
+                    "portName": "init_out"
+                },
+                "target": {
+                    "instanceId": "54548081-d519-469f-91fd-561a2c24329c",
+                    "itemName": "Coupler",
+                    "portName": "init_in"
+                }
+            },
+            {
+                "displayName": "{2430f543-7082-49cc-82c7-7e1c26da5b70}",
+                "routingPoints": [
+                    {
+                        "x": 932,
+                        "y": 219
+                    },
+                    {
+                        "x": 932,
+                        "y": 235
+                    },
+                    {
+                        "x": 1020,
+                        "y": 235
+                    },
+                    {
+                        "x": 1020,
+                        "y": 176
+                    },
+                    {
+                        "x": 1050,
+                        "y": 176
+                    },
+                    {
+                        "x": 1066,
+                        "y": 176
+                    }
+                ],
+                "source": {
+                    "instanceId": "54548081-d519-469f-91fd-561a2c24329c",
+                    "itemName": "Coupler",
+                    "portName": "P"
+                },
+                "target": {
+                    "instanceId": "6b9b91a1-4dde-468a-ab09-29638441d9d7",
+                    "itemName": "Uni3",
+                    "portName": "A"
+                }
+            },
+            {
+                "displayName": "{0c6d3dd2-7b08-490a-ad32-ba06217b876d}",
+                "routingPoints": [
+                    {
+                        "x": 1332,
+                        "y": 219
+                    },
+                    {
+                        "x": 1332,
+                        "y": 235
+                    },
+                    {
+                        "x": 1244,
+                        "y": 235
+                    },
+                    {
+                        "x": 1244,
+                        "y": 176
+                    },
+                    {
+                        "x": 1214,
+                        "y": 176
+                    },
+                    {
+                        "x": 1198,
+                        "y": 176
+                    }
+                ],
+                "source": {
+                    "instanceId": "12a08837-16cd-456f-a0d5-fe26fcb363ed",
+                    "itemName": "Crank2",
+                    "portName": "P"
+                },
+                "target": {
+                    "instanceId": "6b9b91a1-4dde-468a-ab09-29638441d9d7",
+                    "itemName": "Uni3",
+                    "portName": "B"
+                }
+            },
+            {
+                "displayName": "{298b8373-cda8-4fbb-802e-0d504d74fb19}",
+                "routingPoints": [
+                    {
+                        "x": 1004,
+                        "y": 140
+                    },
+                    {
+                        "x": 1034,
+                        "y": 140
+                    },
+                    {
+                        "x": 1034,
+                        "y": 104
+                    },
+                    {
+                        "x": 1062,
+                        "y": 104
+                    }
+                ],
+                "source": {
+                    "instanceId": "54548081-d519-469f-91fd-561a2c24329c",
+                    "itemName": "Coupler",
+                    "portName": "init_out"
+                },
+                "target": {
+                    "instanceId": "6b9b91a1-4dde-468a-ab09-29638441d9d7",
+                    "itemName": "Uni3",
+                    "portName": "init_in"
+                }
+            },
+            {
+                "displayName": "{1f019627-2984-45fa-b1be-2b51be96b943}",
+                "routingPoints": [
+                    {
+                        "x": 1192,
+                        "y": 104
+                    },
+                    {
+                        "x": 1222,
+                        "y": 104
+                    },
+                    {
+                        "x": 1222,
+                        "y": 140
+                    },
+                    {
+                        "x": 1250,
+                        "y": 140
+                    }
+                ],
+                "source": {
+                    "instanceId": "6b9b91a1-4dde-468a-ab09-29638441d9d7",
+                    "itemName": "Uni3",
+                    "portName": "init_out"
+                },
+                "target": {
+                    "instanceId": "12a08837-16cd-456f-a0d5-fe26fcb363ed",
+                    "itemName": "Crank2",
+                    "portName": "init_in"
+                }
+            },
+            {
+                "displayName": "{6ffad4ec-2940-48d5-a579-bcfa9e67fe51}",
+                "routingPoints": [
+                    {
+                        "x": 201,
+                        "y": 324
+                    },
+                    {
+                        "x": 240,
+                        "y": 324
+                    },
+                    {
+                        "x": 672,
+                        "y": 324
+                    },
+                    {
+                        "x": 672,
+                        "y": 438.36559139784947
+                    },
+                    {
+                        "x": 1080,
+                        "y": 438.36559139784947
+                    },
+                    {
+                        "x": 1118.6881720430106,
+                        "y": 438.36559139784947
+                    }
+                ],
+                "source": {
+                    "instanceId": "daf645ae-25f3-434c-854c-bfb87b3b73e2",
+                    "itemName": "Base",
+                    "portName": "P"
+                },
+                "target": {
+                    "instanceId": "c95c8f7f-9c82-4535-be8e-78a7b8e3e16f",
+                    "itemName": "Rev4",
+                    "portName": "A"
+                }
+            },
+            {
+                "displayName": "{9820ecdf-8aac-455e-8f2a-598ed2b8f5f6}",
+                "routingPoints": [
+                    {
+                        "x": 1332,
+                        "y": 219
+                    },
+                    {
+                        "x": 1332,
+                        "y": 236
+                    },
+                    {
+                        "x": 1332,
+                        "y": 438.36559139784947
+                    },
+                    {
+                        "x": 1268,
+                        "y": 438.36559139784947
+                    },
+                    {
+                        "x": 1250.6881720430106,
+                        "y": 438.36559139784947
+                    }
+                ],
+                "source": {
+                    "instanceId": "12a08837-16cd-456f-a0d5-fe26fcb363ed",
+                    "itemName": "Crank2",
+                    "portName": "P"
+                },
+                "target": {
+                    "instanceId": "c95c8f7f-9c82-4535-be8e-78a7b8e3e16f",
+                    "itemName": "Rev4",
+                    "portName": "B"
+                }
+            },
+            {
+                "displayName": "{34f7cf7a-a6ac-411a-bed8-eaa32d73250a}",
+                "routingPoints": [
+                    {
+                        "x": 194,
+                        "y": 252
+                    },
+                    {
+                        "x": 236,
+                        "y": 252
+                    },
+                    {
+                        "x": 660,
+                        "y": 252
+                    },
+                    {
+                        "x": 660,
+                        "y": 366.36559139784947
+                    },
+                    {
+                        "x": 1076,
+                        "y": 366.36559139784947
+                    },
+                    {
+                        "x": 1114.6881720430106,
+                        "y": 366.36559139784947
+                    }
+                ],
+                "source": {
+                    "instanceId": "daf645ae-25f3-434c-854c-bfb87b3b73e2",
+                    "itemName": "Base",
+                    "portName": "init_out"
+                },
+                "target": {
+                    "instanceId": "c95c8f7f-9c82-4535-be8e-78a7b8e3e16f",
+                    "itemName": "Rev4",
+                    "portName": "init_in"
+                }
+            }
+        ],
+        "displayName": "DefaultProject",
+        "subsystemPorts": [
+        ]
+    }
+}
