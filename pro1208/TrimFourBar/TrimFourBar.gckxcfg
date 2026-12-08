@@ -65,7 +65,7 @@
                                     "0": {
                                         "attrs": {
                                             "title": "ASWC",
-                                            "uuid": "f1fef881-7365-4bfa-8ec2-4e95bf975f19"
+                                            "uuid": "8bd6b2c5-1a85-474d-b635-c6f9d1546a4b"
                                         },
                                         "children": {
                                             "InnerEntityVars": {
@@ -141,7 +141,7 @@
                                             "runnables": {
                                                 "0": {
                                                     "attrs": {
-                                                        "interBehaviorUuid": "6c5a5371-4bc2-47b1-97ac-6eea2249d1c9",
+                                                        "interBehaviorUuid": "6260c6fc-0ffc-49be-919d-e9fbdece9cfa",
                                                         "title": "运行实体(Runables)"
                                                     }
                                                 }
@@ -320,7 +320,7 @@
                 "typeSemantics": {
                     "attrs": {
                         "baselineArxml": "",
-                        "internalBehaviorId": "6c5a5371-4bc2-47b1-97ac-6eea2249d1c9",
+                        "internalBehaviorId": "6260c6fc-0ffc-49be-919d-e9fbdece9cfa",
                         "version": "1"
                     },
                     "children": {
@@ -448,6 +448,20 @@
         ]
     },
     "gckontrolExt": {
+        "codeStyle": {
+            "format": {
+                "braceStyle": "KNR",
+                "indentType": "Space",
+                "indentWidth": 4
+            },
+            "naming": {
+                "calibCase": "None",
+                "constMacroFormat": "$N",
+                "globalVarFormat": "$N",
+                "macroCase": "None",
+                "maxLength": 31
+            }
+        },
         "dataTypeMapping": {
             "enabled": false,
             "entries": [
@@ -509,7 +523,8 @@
             ]
         },
         "enableSafeMode": false,
-        "formatVersion": 1
+        "formatVersion": 1,
+        "typeNamingScheme": "GckTypedef"
     },
     "general": {
         "codeMode": "debug",

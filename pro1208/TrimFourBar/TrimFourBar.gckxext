@@ -2,8 +2,8 @@
     "entries": {
         "$root/model": {
             "canvasSize": {
-                "height": 616,
-                "width": 1478
+                "height": 693,
+                "width": 1551
             },
             "gckontrolExt": {
                 "parameterExports": [
@@ -51,8 +51,8 @@
             "regions": [
             ],
             "view": {
-                "scale": 0.79,
-                "scrollX": 0,
+                "scale": 0.93,
+                "scrollX": 70,
                 "scrollY": 0
             }
         },
